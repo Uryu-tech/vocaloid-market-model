@@ -7,6 +7,7 @@ src/voca_market.egg-info/dependency_links.txt
 src/voca_market.egg-info/top_level.txt
 src/voca_market/data/__init__.py
 src/voca_market/data/fetch_metadata.py
+src/voca_market/data/normalize_vocals.py
 src/voca_market/data/song_loader.py
 src/voca_market/domain/__init__.py
 src/voca_market/domain/song.py
