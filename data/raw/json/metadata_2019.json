@@ -1,0 +1,2165 @@
+[
+  {
+    "song_id": 222749,
+    "title": "乙女解剖",
+    "rank": 1,
+    "score": 926,
+    "producer": [
+      "DECO*27",
+      "emon(Tes.)",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/7zwCIz-Ohn4/hqdefault.jpg",
+    "publishDate": "2019-01-18T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "7CPBcUBlIYg",
+    "niconico_id": "sm34470195",
+    "duration": 230,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 246033,
+    "title": "Gimme×Gimme",
+    "rank": 2,
+    "score": 854,
+    "producer": [
+      "八王子P",
+      "Giga"
+    ],
+    "vocal": [
+      "初音ミク V4 (English)",
+      "鏡音リン V4 (English)",
+      "初音ミク V4X (Dark)",
+      "鏡音リン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ERo-sPa1a5g/hqdefault.jpg",
+    "publishDate": "2019-08-28T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "sQAZy98PD28",
+    "niconico_id": "sm35866152",
+    "duration": 220,
+    "max_bpm": 105.0,
+    "min_bpm": 105.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 221277,
+    "title": "ビターチョコデコレーション",
+    "rank": 3,
+    "score": 801,
+    "producer": [
+      "syudou"
+    ],
+    "vocal": [
+      "初音ミク Append (Soft)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/XCyKJD6uQyg/hqdefault.jpg",
+    "publishDate": "2019-01-04T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm34425299",
+    "youtube_id": "fp0ZrNP3PO8",
+    "duration": 197,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 260566,
+    "title": "マジカルドクター",
+    "rank": 4,
+    "score": 778,
+    "producer": [
+      "MARETU"
+    ],
+    "vocal": [
+      "初音ミク V4X (Original)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Y0EcKR05Ac4/hqdefault.jpg",
+    "publishDate": "2019-11-17T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "30RXzpjhXwA",
+    "niconico_id": "sm36142547",
+    "duration": 220,
+    "max_bpm": 204.0,
+    "min_bpm": 136.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 260455,
+    "title": "しう",
+    "rank": 5,
+    "score": 768,
+    "producer": [
+      "MARETU"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LCOItseOsFE/hqdefault.jpg",
+    "publishDate": "2019-11-09T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35928733",
+    "youtube_id": "fHre5cVcKeM",
+    "duration": 278,
+    "max_bpm": 120.0,
+    "min_bpm": 120.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 263327,
+    "title": "春嵐",
+    "rank": 6,
+    "score": 707,
+    "producer": [
+      "john"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/pUH9vCsvq08/hqdefault.jpg",
+    "publishDate": "2019-12-07T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm36053074",
+    "youtube_id": "ECQj6StN6tU",
+    "duration": 154,
+    "max_bpm": 140.0,
+    "min_bpm": 140.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 256954,
+    "title": "ジターバグ",
+    "rank": 7,
+    "score": 663,
+    "producer": [
+      "栗山夕璃",
+      "端倉鑛"
+    ],
+    "vocal": [
+      "初音ミク",
+      "MEIKO V3 (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/3rAblF_p704/hqdefault.jpg",
+    "publishDate": "2019-10-13T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35808124",
+    "youtube_id": "ohspikSyGrI",
+    "duration": 209,
+    "max_bpm": 264.0,
+    "min_bpm": 264.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 251400,
+    "title": "リングの熾天使",
+    "rank": 8,
+    "score": 612,
+    "producer": [
+      "Mitchie M"
+    ],
+    "vocal": [
+      "初音ミク",
+      "鏡音リン",
+      "KAITO V3 (Unknown)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/lWuJRRCTHrg/hqdefault.jpg",
+    "publishDate": "2019-08-29T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "6dBGgU_0ytw",
+    "niconico_id": "sm35588807",
+    "duration": 229,
+    "max_bpm": 175.0,
+    "min_bpm": 175.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 232031,
+    "title": "ハイパーリアリティショウ",
+    "rank": 9,
+    "score": 604,
+    "producer": [
+      "鬱P"
+    ],
+    "vocal": [
+      "初音ミク V4X (Solid)",
+      "初音ミク V4X (Original)",
+      "初音ミク V4 (English)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Z4LiNMCTV20/hqdefault.jpg",
+    "publishDate": "2019-04-04T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "meeo7NwW7rE",
+    "niconico_id": "sm34908739",
+    "duration": 238,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 248865,
+    "title": "ジェヘナ",
+    "rank": 10,
+    "score": 567,
+    "producer": [
+      "wotaku",
+      "ANGL"
+    ],
+    "vocal": [
+      "初音ミク V4X (Original)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/7Y9sJvLI3Po/hqdefault.jpg",
+    "publishDate": "2019-08-09T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35507640",
+    "youtube_id": "QfAMr554Odo",
+    "duration": 246,
+    "max_bpm": 128.0,
+    "min_bpm": 128.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 230406,
+    "title": "アンドロイドガール",
+    "rank": 11,
+    "score": 528,
+    "producer": [
+      "DECO*27",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/uFRPeiAEO0M/hqdefault.jpg",
+    "publishDate": "2019-05-02T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "64sNGHCINBo",
+    "niconico_id": "sm35070488",
+    "duration": 216,
+    "max_bpm": 192.0,
+    "min_bpm": 192.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 256450,
+    "title": "YY",
+    "rank": 12,
+    "score": 524,
+    "producer": [
+      "23.exe"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/TcHvEFxk_78/hqdefault.jpg",
+    "publishDate": "2019-10-09T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "oHcb47kdS60",
+    "niconico_id": "sm35791694",
+    "duration": 194,
+    "max_bpm": 123.0,
+    "min_bpm": 123.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 257182,
+    "title": "アルティメットセンパイ",
+    "rank": 13,
+    "score": 499,
+    "producer": [
+      "ピノキオピー"
+    ],
+    "vocal": [
+      "女声1 (AquesTalk)",
+      "初音ミク V4X (Dark)",
+      "初音ミク V4X (Solid)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/MnJq5kSn-GY/hqdefault.jpg",
+    "publishDate": "2019-10-16T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "oJxBluli1zY",
+    "niconico_id": "sm35818693",
+    "duration": 219,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 219729,
+    "title": "内臓ありますか",
+    "rank": 14,
+    "score": 497,
+    "producer": [
+      "ピノキオピー"
+    ],
+    "vocal": [
+      "女声1 (AquesTalk)",
+      "初音ミク V4X (Solid)",
+      "初音ミク V4X (Soft)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/GSpwTvYgFrM/hqdefault.jpg",
+    "publishDate": "2019-01-22T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "8jbMNZa-xh8",
+    "niconico_id": "sm34509853",
+    "duration": 206,
+    "max_bpm": 125.0,
+    "min_bpm": 125.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 259741,
+    "title": "IMAWANOKIWA",
+    "rank": 15,
+    "score": 494,
+    "producer": [
+      "いよわ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/OVwCr2MESfo/hqdefault.jpg",
+    "publishDate": "2019-11-10T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "_Gw6cP0zQW4",
+    "niconico_id": "sm35933131",
+    "duration": 256,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 251219,
+    "title": "ゴキブリの味",
+    "rank": 16,
+    "score": 492,
+    "producer": [
+      "MARETU"
+    ],
+    "vocal": [
+      "初音ミク V4X (Dark)",
+      "初音ミク V4X (Original)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Hmc41Zsb2Ns/hqdefault.jpg",
+    "publishDate": "2019-08-24T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "WuQy9nC-uZw",
+    "niconico_id": "sm35584107",
+    "duration": 270,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 251205,
+    "title": "トラフィック・ジャム",
+    "rank": 17,
+    "score": 487,
+    "producer": [
+      "煮ル果実"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/oUevY6uH4Qg/hqdefault.jpg",
+    "publishDate": "2019-08-12T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35586514",
+    "youtube_id": "ASpYFGqD6D4",
+    "duration": 240,
+    "max_bpm": 130.0,
+    "min_bpm": 130.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 249416,
+    "title": "バツ猫",
+    "rank": 18,
+    "score": 467,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/mMscN_Xa8qw/hqdefault.jpg",
+    "publishDate": "2019-08-14T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35536936",
+    "youtube_id": "iV66tCDmeMc",
+    "duration": 209,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 265022,
+    "title": "ジャンキーナイトタウンオーケストラ",
+    "rank": 19,
+    "score": 466,
+    "producer": [
+      "すりぃ"
+    ],
+    "vocal": [
+      "鏡音レン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/E1PGiyRjqkU/hqdefault.jpg",
+    "publishDate": "2019-12-20T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm36109943",
+    "youtube_id": "bAm5v3U0KAA",
+    "duration": 213,
+    "max_bpm": 145.0,
+    "min_bpm": 145.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 249746,
+    "title": "パノプティコン",
+    "rank": 20,
+    "score": 452,
+    "producer": [
+      "r-906"
+    ],
+    "vocal": [
+      "初音ミク V4X (Original)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/_-Vd0ZGB-lo/hqdefault.jpg",
+    "publishDate": "2019-08-17T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35553134",
+    "youtube_id": "iDpsq6u-mmU",
+    "duration": 255,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 256042,
+    "title": "アンクローズ・ヒューマン",
+    "rank": 21,
+    "score": 379,
+    "producer": [
+      "カジャ",
+      "ねじ式",
+      "cillia"
+    ],
+    "vocal": [
+      "初音ミク V4X (Solid)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/OeadMRojh18/hqdefault.jpg",
+    "publishDate": "2019-10-05T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35755698",
+    "youtube_id": "OeadMRojh18",
+    "duration": 288,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 234901,
+    "title": "ブレス・ユア・ブレス",
+    "rank": 22,
+    "score": 379,
+    "producer": [
+      "和田たけあき"
+    ],
+    "vocal": [
+      "初音ミク Append (Solid)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/a-Nf3QUFkOU/hqdefault.jpg",
+    "publishDate": "2019-05-31T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "7GUrRL3OuME",
+    "niconico_id": "sm35199769",
+    "duration": 256,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 224386,
+    "title": "Alice in N.Y.",
+    "rank": 23,
+    "score": 369,
+    "producer": [
+      "ひとしずくP",
+      "やま△"
+    ],
+    "vocal": [
+      "IA",
+      "MAYU",
+      "鏡音レン V4X (Unknown)",
+      "鏡音リン V4X (Unknown)",
+      "初音ミク V4X (Unknown)",
+      "MEIKO V3 (Unknown)",
+      "KAITO V3 (Unknown)",
+      "巡音ルカ V4X (Unknown)",
+      "V4 GUMI (Unknown)",
+      "V4 神威がくぽ (Unknown)",
+      "初音ミク V3 (Unknown)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Rg5r1k-pZGU/hqdefault.jpg",
+    "publishDate": "2019-04-03T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm34903038",
+    "youtube_id": "nAH492VNySs",
+    "duration": 233,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 251475,
+    "title": "暗殺プリンセス ",
+    "rank": 24,
+    "score": 343,
+    "producer": [
+      "Mitchie M"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/xgO-uGH7tho/hqdefault.jpg",
+    "publishDate": "2019-10-30T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "XrPBtCbr7bU",
+    "niconico_id": "sm35878313",
+    "duration": 204,
+    "max_bpm": 155.0,
+    "min_bpm": 155.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 230400,
+    "title": "サイコグラム",
+    "rank": 25,
+    "score": 341,
+    "producer": [
+      "DECO*27",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/VE4wegMHIMk/hqdefault.jpg",
+    "publishDate": "2019-05-22T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "v_Bav_lrBRM",
+    "niconico_id": "sm35513173",
+    "duration": 225,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 261802,
+    "title": "ルマ",
+    "rank": 26,
+    "score": 333,
+    "producer": [
+      "かいりきベア"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/XfUao0_54yM/hqdefault.jpg",
+    "publishDate": "2019-11-23T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "J2TWTrhq9oA",
+    "niconico_id": "sm35992766",
+    "duration": 188,
+    "max_bpm": 154.0,
+    "min_bpm": 154.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 225814,
+    "title": "ヲズワルド",
+    "rank": 27,
+    "score": 321,
+    "producer": [
+      "煮ル果実"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/mVjyVppveGY/hqdefault.jpg",
+    "publishDate": "2019-02-10T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm34595420",
+    "youtube_id": "mVjyVppveGY",
+    "duration": 292,
+    "max_bpm": 138.99,
+    "min_bpm": 138.99,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 262740,
+    "title": "幽霊東京",
+    "rank": 28,
+    "score": 313,
+    "producer": [
+      "Ayase"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/lWl5viCqGSc/hqdefault.jpg",
+    "publishDate": "2019-12-03T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm36036629",
+    "youtube_id": "-dFUJMWi3Q8",
+    "duration": 204,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 244291,
+    "title": "恋の恋による恋のための恋",
+    "rank": 29,
+    "score": 306,
+    "producer": [
+      "ピノキオピー"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/QvO8kcWFFT0/hqdefault.jpg",
+    "publishDate": "2019-07-01T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "lGXiYIXeRsw",
+    "niconico_id": "sm35340226",
+    "duration": 236,
+    "max_bpm": 135.0,
+    "min_bpm": 135.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 250551,
+    "title": "オートファジー",
+    "rank": 30,
+    "score": 302,
+    "producer": [
+      "柊キライ"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/iBFa98VMh2A/hqdefault.jpg",
+    "publishDate": "2019-08-19T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35562199",
+    "youtube_id": "ewXMKZ7QbeM",
+    "duration": 217,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 230389,
+    "title": "スクランブル交際",
+    "rank": 31,
+    "score": 294,
+    "producer": [
+      "DECO*27",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/nj82E1_70sQ/hqdefault.jpg",
+    "publishDate": "2019-03-22T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "DCo_LJO8-BE",
+    "niconico_id": "sm34812268",
+    "duration": 187,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 253320,
+    "title": "ルーマー",
+    "rank": 32,
+    "score": 288,
+    "producer": [
+      "ポリスピカデリー"
+    ],
+    "vocal": [
+      "V3 GUMI (English)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/DWwFK2gjwa8/hqdefault.jpg",
+    "publishDate": "2019-09-13T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "ZXg26n_ii7k",
+    "niconico_id": "sm35669777",
+    "duration": 179,
+    "max_bpm": 140.0,
+    "min_bpm": 140.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 249605,
+    "title": "オルターエゴ",
+    "rank": 33,
+    "score": 284,
+    "producer": [
+      "Misumi"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/DlIREQyaxu8/hqdefault.jpg",
+    "publishDate": "2019-08-16T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "OmyU8dsl_Kw",
+    "niconico_id": "sm35546354",
+    "duration": 224,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 265018,
+    "title": "ネガティブ進化論",
+    "rank": 34,
+    "score": 282,
+    "producer": [
+      "DECO*27",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク",
+      "しほ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/UrqEy_arieg/hqdefault.jpg",
+    "publishDate": "2019-12-20T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "MIkgjqo3LEc",
+    "niconico_id": "sm36093941",
+    "duration": 192,
+    "max_bpm": 144.0,
+    "min_bpm": 144.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 236223,
+    "title": "わたあめ",
+    "rank": 35,
+    "score": 273,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/JUGHD_YWOe4/hqdefault.jpg",
+    "publishDate": "2019-04-30T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "YO1qo9jNUco",
+    "niconico_id": "sm35048877",
+    "duration": 246,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 239350,
+    "title": "シャボン",
+    "rank": 36,
+    "score": 263,
+    "producer": [
+      "栗山夕璃",
+      "端倉鑛"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/UHRlXm_tV8o/hqdefault.jpg",
+    "publishDate": "2019-05-29T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "eSE-dNSyIfw",
+    "niconico_id": "sm35191636",
+    "duration": 229,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 303535,
+    "title": "ゴー・トゥ・大都会",
+    "rank": 37,
+    "score": 263,
+    "producer": [
+      "月裏",
+      "ニャン・トンロン"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Uc4NBh_kCL4/hqdefault.jpg",
+    "publishDate": "2019-12-19T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm36106155",
+    "youtube_id": "xfGOV5krV0M",
+    "duration": 173,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 245178,
+    "title": "dogdog",
+    "rank": 38,
+    "score": 262,
+    "producer": [
+      "虻瀬犬"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/mGGjRtSZrMo/hqdefault.jpg",
+    "publishDate": "2019-07-13T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35394639",
+    "youtube_id": "giCNT8mR3_U",
+    "duration": 350,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 257185,
+    "title": "偏食",
+    "rank": 39,
+    "score": 260,
+    "producer": [
+      "香椎モイミ"
+    ],
+    "vocal": [
+      "初音ミク V4X (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/1PVzKoQI3TU/hqdefault.jpg",
+    "publishDate": "2019-10-15T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35811410",
+    "youtube_id": "zSnz87MaZfA",
+    "duration": 228,
+    "max_bpm": 180.0,
+    "min_bpm": 180.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 263129,
+    "title": "ひみつの小学生",
+    "rank": 40,
+    "score": 255,
+    "producer": [
+      "稲葉曇"
+    ],
+    "vocal": [
+      "歌愛ユキ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/wdUCRDvFv3Q/hqdefault.jpg",
+    "publishDate": "2019-12-04T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm36042320",
+    "youtube_id": "KNZbaP3bhk0",
+    "duration": 204,
+    "max_bpm": 185.0,
+    "min_bpm": 185.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 248895,
+    "title": "絶対にチョコミントを食べるアオイチャン",
+    "rank": 41,
+    "score": 254,
+    "producer": [
+      "GYARI"
+    ],
+    "vocal": [
+      "琴葉葵",
+      "琴葉茜"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/pfkBYHFZAt8/hqdefault.jpg",
+    "publishDate": "2019-08-09T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35512935",
+    "youtube_id": "WEgsPVFyhGU",
+    "duration": 356,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 265411,
+    "title": "豚になってyeah yeah",
+    "rank": 42,
+    "score": 249,
+    "producer": [
+      "Neru"
+    ],
+    "vocal": [
+      "鏡音レン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Z9DXOZUbmJ4/hqdefault.jpg",
+    "publishDate": "2019-12-31T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "VuoL-ngBEPY",
+    "niconico_id": "sm36675694",
+    "duration": 186,
+    "max_bpm": 115.0,
+    "min_bpm": 115.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 260548,
+    "title": "Scattered Glass",
+    "rank": 43,
+    "score": 244,
+    "producer": [
+      "cillia"
+    ],
+    "vocal": [
+      "鳴花ミコト"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/2Tv1t-8VAmI/hqdefault.jpg",
+    "publishDate": "2019-11-10T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "2Tv1t-8VAmI",
+    "niconico_id": "sm35934228",
+    "duration": 254,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 239349,
+    "title": "学校を休んだ日のこと",
+    "rank": 44,
+    "score": 240,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/9Lve8kzgdgA/hqdefault.jpg",
+    "publishDate": "2019-05-29T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35192038",
+    "youtube_id": "7Y2evroMijs",
+    "duration": 244,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 233555,
+    "title": "キルマー",
+    "rank": 45,
+    "score": 239,
+    "producer": [
+      "煮ル果実"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/bmPoZ1BPcNY/hqdefault.jpg",
+    "publishDate": "2019-11-22T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35980813",
+    "youtube_id": "ZGCryMbbL-k",
+    "duration": 211,
+    "max_bpm": 171.0,
+    "min_bpm": 171.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 231791,
+    "title": "コールボーイ",
+    "rank": 46,
+    "score": 237,
+    "producer": [
+      "syudou"
+    ],
+    "vocal": [
+      "初音ミク Append (Soft)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/FXnzOGTEcuc/hqdefault.jpg",
+    "publishDate": "2019-04-13T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm34963017",
+    "youtube_id": "suiCGyc4FGU",
+    "duration": 208,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 262809,
+    "title": "神様、わたしの性別間違えてます。",
+    "rank": 47,
+    "score": 234,
+    "producer": [
+      "SLAVE.V-V-R"
+    ],
+    "vocal": [
+      "心華 V4 日本語版 (Natural)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/CPspt5Kmufk/hqdefault.jpg",
+    "publishDate": "2019-12-01T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "kuT_VLDfvm8",
+    "niconico_id": "sm36025394",
+    "duration": 265,
+    "max_bpm": 178.0,
+    "min_bpm": 178.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 258717,
+    "title": "Dear Hypnos",
+    "rank": 48,
+    "score": 229,
+    "producer": [
+      "EZFG"
+    ],
+    "vocal": [
+      "鏡音レン V4X (Power)",
+      "鏡音レン V4X (Cold)",
+      "鏡音リン V4X (Power)",
+      "鏡音リン V4X (Sweet)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/RYsbNNRcnqc/hqdefault.jpg",
+    "publishDate": "2019-10-26T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35862963",
+    "youtube_id": "e8-DXNTFFig",
+    "duration": 278,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 248325,
+    "title": "うらめしヤッホー",
+    "rank": 49,
+    "score": 216,
+    "producer": [
+      "和田たけあき"
+    ],
+    "vocal": [
+      "音街ウナ Spicy"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/7pcOCZlSuO0/hqdefault.jpg",
+    "publishDate": "2019-08-04T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "wy9Qg_8qfeY",
+    "niconico_id": "sm35489203",
+    "duration": 186,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 261660,
+    "title": "ぽかぽかの星",
+    "rank": 50,
+    "score": 215,
+    "producer": [
+      "はるまきごはん"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LxC0kD-GuBQ/hqdefault.jpg",
+    "publishDate": "2019-12-21T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "O4mIfTqx8kg",
+    "niconico_id": "sm36109927",
+    "duration": 250,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 258419,
+    "title": "アンチサイクロン",
+    "rank": 51,
+    "score": 212,
+    "producer": [
+      "稲葉曇"
+    ],
+    "vocal": [
+      "歌愛ユキ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/2_93SNGYgYs/hqdefault.jpg",
+    "publishDate": "2019-11-04T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "sqnMEq0vdq0",
+    "niconico_id": "sm35909360",
+    "duration": 193,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 239803,
+    "title": "Highway Lover",
+    "rank": 52,
+    "score": 211,
+    "producer": [
+      "みきとP"
+    ],
+    "vocal": [
+      "巡音ルカ V4X (Soft)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/6-fw8BVYazA/hqdefault.jpg",
+    "publishDate": "2019-05-31T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35197580",
+    "youtube_id": "6-fw8BVYazA",
+    "duration": 274,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 250763,
+    "title": "!",
+    "rank": 53,
+    "score": 205,
+    "producer": [
+      "x髥莏"
+    ],
+    "vocal": [
+      "唄音ウタ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/BoJ0pfhMmfU/hqdefault.jpg",
+    "publishDate": "2019-08-15T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "z5Vh3SNLtzg",
+    "niconico_id": "sm36721158",
+    "duration": 146,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 243645,
+    "title": "だめにんげんだ!",
+    "rank": 54,
+    "score": 204,
+    "producer": [
+      "薄塩指数"
+    ],
+    "vocal": [
+      "重音テト"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/c-SOJsITLLs/hqdefault.jpg",
+    "publishDate": "2019-06-25T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35310774",
+    "youtube_id": "MZMbRSgQ5Dc",
+    "duration": 236,
+    "max_bpm": 179.0,
+    "min_bpm": 179.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 232181,
+    "title": "ロンリーユニバース",
+    "rank": 55,
+    "score": 198,
+    "producer": [
+      "Aqu3ra"
+    ],
+    "vocal": [
+      "初音ミク",
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/VHgiGuVdLEA/hqdefault.jpg",
+    "publishDate": "2019-04-06T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "lTNIkVrosLw",
+    "niconico_id": "sm34923750",
+    "duration": 223,
+    "max_bpm": 113.0,
+    "min_bpm": 113.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 225610,
+    "title": "ロジカ",
+    "rank": 56,
+    "score": 195,
+    "producer": [
+      "かいりきベア"
+    ],
+    "vocal": [
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/eiU-ZZ_hwTc/hqdefault.jpg",
+    "publishDate": "2019-02-08T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "eXJjJux2hUA",
+    "niconico_id": "sm34583356",
+    "duration": 239,
+    "max_bpm": 150.0,
+    "min_bpm": 150.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 228577,
+    "title": "闇祭",
+    "rank": 57,
+    "score": 193,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/qV6q_87qx3Q/hqdefault.jpg",
+    "publishDate": "2019-03-06T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "E4UF9sn4soA",
+    "niconico_id": "sm34734606",
+    "duration": 225,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 255287,
+    "title": "ヤミツキ",
+    "rank": 58,
+    "score": 190,
+    "producer": [
+      "MARETU"
+    ],
+    "vocal": [
+      "初音ミク V4X (Original)",
+      "初音ミク V4X (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/7uiKC1P7__U/hqdefault.jpg",
+    "publishDate": "2019-09-26T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "0Y1WXPejxDQ",
+    "niconico_id": "sm35659266",
+    "duration": 192,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 245816,
+    "title": "厭世ロック",
+    "rank": 59,
+    "score": 189,
+    "producer": [
+      "広瀬ある"
+    ],
+    "vocal": [
+      "初音ミク V4X (Solid)",
+      "鏡音リン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/u5fgM--99I4/hqdefault.jpg",
+    "publishDate": "2019-07-12T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "-2h09PU9L8w",
+    "niconico_id": "sm35391231",
+    "duration": 258,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 245614,
+    "title": "夏の雨の日の思い出",
+    "rank": 60,
+    "score": 189,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/6hrUbFyzfrQ/hqdefault.jpg",
+    "publishDate": "2019-07-15T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35403500",
+    "youtube_id": "QpjYXEVvnJw",
+    "duration": 261,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 260197,
+    "title": "愛を探して",
+    "rank": 61,
+    "score": 187,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/5NnWQOXMpao/hqdefault.jpg",
+    "publishDate": "2019-11-14T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "-yQDPS0NqZk",
+    "duration": 277,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 230782,
+    "title": "クーネル・エンゲイザー",
+    "rank": 62,
+    "score": 186,
+    "producer": [
+      "電ǂ鯨"
+    ],
+    "vocal": [
+      "琴葉葵",
+      "根音ネネ",
+      "ストピくん",
+      "琴葉茜 (VOICEROID2)",
+      "Lina"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/sGNOLLOfFwM/hqdefault.jpg",
+    "publishDate": "2019-02-07T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "DDS-KmmF6z4",
+    "niconico_id": "sm34594493",
+    "duration": 236,
+    "max_bpm": 170.0,
+    "min_bpm": 170.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 246719,
+    "title": "ウィーニーウォーカー",
+    "rank": 63,
+    "score": 182,
+    "producer": [
+      "youまん"
+    ],
+    "vocal": [
+      "v4 flower",
+      "V4 GUMI (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/wHCJFQQFbPM/hqdefault.jpg",
+    "publishDate": "2019-07-25T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35447255",
+    "youtube_id": "wHCJFQQFbPM",
+    "duration": 247,
+    "max_bpm": 200.0,
+    "min_bpm": 200.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 215656,
+    "title": "アイ",
+    "rank": 64,
+    "score": 179,
+    "producer": [
+      "DECO*27",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/RHqOdDG3Jjg/hqdefault.jpg",
+    "publishDate": "2019-01-23T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "ENfkqqnWGxA",
+    "niconico_id": "so34511360",
+    "duration": 271,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 221861,
+    "title": "Chaotic Love Revolution",
+    "rank": 65,
+    "score": 179,
+    "producer": [
+      "ポリスピカデリー"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/cqj6B7crEOA/hqdefault.jpg",
+    "publishDate": "2019-02-21T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "cqj6B7crEOA",
+    "niconico_id": "sm34657797",
+    "duration": 267,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 260818,
+    "title": "‌-----",
+    "rank": 66,
+    "score": 177,
+    "producer": [
+      "x0o0x_"
+    ],
+    "vocal": [
+      "唄音ウタ",
+      "x0o0x_"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/0WUJSe21Xu8/hqdefault.jpg",
+    "publishDate": "2019-11-02T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35895931",
+    "youtube_id": "0WUJSe21Xu8",
+    "duration": 234,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 258206,
+    "title": "Brand New Day",
+    "rank": 67,
+    "score": 173,
+    "producer": [
+      "いるかアイス"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/2KrCmAWrrKI/hqdefault.jpg",
+    "publishDate": "2019-10-27T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "hOXFfGoHpXA",
+    "niconico_id": "sm37894731",
+    "duration": 271,
+    "max_bpm": 185.0,
+    "min_bpm": 185.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 248687,
+    "title": "とんねる大冒険",
+    "rank": 68,
+    "score": 172,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ejDXgdC0QRM/hqdefault.jpg",
+    "publishDate": "2019-08-06T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "0jR4OV4ZNp4",
+    "niconico_id": "sm35502397",
+    "duration": 248,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 259743,
+    "title": "赤色が怖い",
+    "rank": 69,
+    "score": 170,
+    "producer": [
+      "いよわ"
+    ],
+    "vocal": [
+      "初音ミク",
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/01pSi0_Jp9s/hqdefault.jpg",
+    "publishDate": "2019-11-17T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "01pSi0_Jp9s",
+    "duration": 240,
+    "max_bpm": 177.0,
+    "min_bpm": 177.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 236272,
+    "title": "ラストリゾート",
+    "rank": 70,
+    "score": 168,
+    "producer": [
+      "Ayase"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/eZ0E3Rkv0NA/hqdefault.jpg",
+    "publishDate": "2019-04-30T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "pbvghdehgkk",
+    "niconico_id": "sm35051597",
+    "duration": 189,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 243895,
+    "title": "再会",
+    "rank": 71,
+    "score": 166,
+    "producer": [
+      "はるまきごはん"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Ot7-fdhdD6I/hqdefault.jpg",
+    "publishDate": "2019-06-29T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35330510",
+    "youtube_id": "RjU0k0tVApI",
+    "duration": 240,
+    "max_bpm": 137.0,
+    "min_bpm": 137.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 238590,
+    "title": "わたしは禁忌",
+    "rank": 72,
+    "score": 165,
+    "producer": [
+      "いよわ"
+    ],
+    "vocal": [
+      "初音ミク",
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/al263xnknLE/hqdefault.jpg",
+    "publishDate": "2019-05-24T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35168302",
+    "youtube_id": "Xd2SQ0pK2aU",
+    "duration": 194,
+    "max_bpm": 120.0,
+    "min_bpm": 120.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 220959,
+    "title": "Never Die",
+    "rank": 73,
+    "score": 165,
+    "producer": [
+      "ゆよゆっぺ"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LrOQMyT4iZY/hqdefault.jpg",
+    "publishDate": "2019-01-30T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm34552092",
+    "youtube_id": "LrOQMyT4iZY",
+    "duration": 215,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 224381,
+    "title": "夜行性ハイズ",
+    "rank": 74,
+    "score": 164,
+    "producer": [
+      "DECO*27",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/WXl1ZPk--Zs/hqdefault.jpg",
+    "publishDate": "2019-02-01T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "Z_A4IZ7RFXs",
+    "niconico_id": "sm34554538",
+    "duration": 237,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 230399,
+    "title": "シンセカイ案内所",
+    "rank": 75,
+    "score": 162,
+    "producer": [
+      "DECO*27",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/MeJDOXsCFgw/hqdefault.jpg",
+    "publishDate": "2019-05-22T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "rG8qJ42dWVU",
+    "niconico_id": "sm35675654",
+    "duration": 258,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 257941,
+    "title": "はらぺこなんです!!",
+    "rank": 76,
+    "score": 156,
+    "producer": [
+      "cosMo@暴走P"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/L1ByttunrDs/hqdefault.jpg",
+    "publishDate": "2019-10-20T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35840371",
+    "youtube_id": "HGCKibCZ21M",
+    "duration": 187,
+    "max_bpm": 222.0,
+    "min_bpm": 222.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 262347,
+    "title": "心象カスケード",
+    "rank": 77,
+    "score": 154,
+    "producer": [
+      "koyori"
+    ],
+    "vocal": [
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/VxeUab5kWjg/hqdefault.jpg",
+    "publishDate": "2019-11-27T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm36010222",
+    "youtube_id": "JU7mirlujLA",
+    "duration": 227,
+    "max_bpm": 167.0,
+    "min_bpm": 167.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 228773,
+    "title": "すーぱーぬこになれんかった",
+    "rank": 78,
+    "score": 154,
+    "producer": [
+      "まふまふ"
+    ],
+    "vocal": [
+      "鏡音レン V4X (Power)",
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/KkmFgOvttrk/hqdefault.jpg",
+    "publishDate": "2019-03-20T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "KkmFgOvttrk",
+    "niconico_id": "sm34914124",
+    "duration": 225,
+    "max_bpm": 190.0,
+    "min_bpm": 190.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 238587,
+    "title": "そこに命はありますか。",
+    "rank": 79,
+    "score": 153,
+    "producer": [
+      "DIVELA"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Fb1_fpuYX1I/hqdefault.jpg",
+    "publishDate": "2019-05-24T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "AhvaR7A0tVw",
+    "niconico_id": "sm35145654",
+    "duration": 258,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 225133,
+    "title": "昨日はすべて返される",
+    "rank": 80,
+    "score": 149,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/JqjC_LArLiA/hqdefault.jpg",
+    "publishDate": "2019-02-07T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "QilGe-4_jww",
+    "niconico_id": "sm34592215",
+    "duration": 215,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 233739,
+    "title": "rabbit",
+    "rank": 81,
+    "score": 148,
+    "producer": [
+      "john"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/2ALF_3aUgJA/hqdefault.jpg",
+    "publishDate": "2019-04-17T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm34986872",
+    "youtube_id": "TS1chUkrAwo",
+    "duration": 146,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 253145,
+    "title": "アーライピー",
+    "rank": 82,
+    "score": 148,
+    "producer": [
+      "youまん"
+    ],
+    "vocal": [
+      "V4 GUMI (Power)",
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/4VJ7AreNlOk/hqdefault.jpg",
+    "publishDate": "2019-09-12T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35671183",
+    "youtube_id": "4VJ7AreNlOk",
+    "duration": 219,
+    "max_bpm": 270.0,
+    "min_bpm": 270.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 261262,
+    "title": "親愛なるあなたは火葬",
+    "rank": 83,
+    "score": 145,
+    "producer": [
+      "虻瀬犬"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/jDos7axCazU/hqdefault.jpg",
+    "publishDate": "2019-11-16T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35962353",
+    "youtube_id": "ESJrDwQHezU",
+    "duration": 257,
+    "max_bpm": 188.0,
+    "min_bpm": 188.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 228774,
+    "title": "狂者の行進",
+    "rank": 84,
+    "score": 144,
+    "producer": [
+      "164"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/jsQPB3Q5m44/hqdefault.jpg",
+    "publishDate": "2019-05-03T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "jsQPB3Q5m44",
+    "niconico_id": "sm35055978",
+    "duration": 266,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 239528,
+    "title": "とりあえずアナタがいなくなるまえに",
+    "rank": 85,
+    "score": 143,
+    "producer": [
+      "椎名もた",
+      "KTG"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/iBr2-EiPnW0/hqdefault.jpg",
+    "publishDate": "2019-07-09T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "w3KMDcjzdzQ",
+    "niconico_id": "sm35385342",
+    "duration": 240,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 506330,
+    "title": "るるちゃんの自殺配信",
+    "rank": 86,
+    "score": 142,
+    "producer": [
+      "の子"
+    ],
+    "vocal": [],
+    "thumbnail": "https://i1.ytimg.com/vi/hc0ZDaAZQT0/hqdefault.jpg",
+    "publishDate": "2019-11-01T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "TxEHAQ7-bms",
+    "duration": 242,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 233997,
+    "title": "あやしい業者じゃありません",
+    "rank": 87,
+    "score": 139,
+    "producer": [
+      "じーざすP"
+    ],
+    "vocal": [
+      "鏡音リン",
+      "鏡音レン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/JH0uJt7f8qk/hqdefault.jpg",
+    "publishDate": "2019-05-17T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35135065",
+    "youtube_id": "dgw2tt3V9J4",
+    "duration": 189,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 237319,
+    "title": "CHO-DARI-",
+    "rank": 88,
+    "score": 139,
+    "producer": [
+      "23.exe"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/DU1HjAPvHG8/hqdefault.jpg",
+    "publishDate": "2019-05-10T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "6CPZJjiG3Ig",
+    "niconico_id": "sm35104272",
+    "duration": 160,
+    "max_bpm": 160.0,
+    "min_bpm": 160.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 230398,
+    "title": "人質交換",
+    "rank": 89,
+    "score": 138,
+    "producer": [
+      "DECO*27",
+      "emon(Tes.)"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/d_svmw65Mgk/hqdefault.jpg",
+    "publishDate": "2019-05-22T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35359469",
+    "youtube_id": "0Pqu9Uui94Y",
+    "duration": 186,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 232574,
+    "title": "ノイローゼ",
+    "rank": 90,
+    "score": 137,
+    "producer": [
+      "栗山夕璃",
+      "端倉鑛"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/romqp_SB4tU/hqdefault.jpg",
+    "publishDate": "2019-04-08T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "romqp_SB4tU",
+    "niconico_id": "sm34932948",
+    "duration": 204,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 249598,
+    "title": "無辜のあなた",
+    "rank": 91,
+    "score": 135,
+    "producer": [
+      "いよわ"
+    ],
+    "vocal": [
+      "初音ミク",
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/HPPp1cb5rcc/hqdefault.jpg",
+    "publishDate": "2019-08-16T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35543930",
+    "youtube_id": "HPPp1cb5rcc",
+    "duration": 298,
+    "max_bpm": 106.0,
+    "min_bpm": 106.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 258069,
+    "title": "Childhood",
+    "rank": 92,
+    "score": 135,
+    "producer": [
+      "ムシぴ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/9oxw7S0Cogw/hqdefault.jpg",
+    "publishDate": "2019-10-21T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "-P7dJmoK7p8",
+    "niconico_id": "sm35848956",
+    "duration": 237,
+    "max_bpm": 138.0,
+    "min_bpm": 138.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 246672,
+    "title": "宴",
+    "rank": 93,
+    "score": 134,
+    "producer": [
+      "john"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LctLOhm2CqU/hqdefault.jpg",
+    "publishDate": "2019-07-24T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35442268",
+    "youtube_id": "O0hTNPwg4Zk",
+    "duration": 171,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 258338,
+    "title": "Someday'z Coming",
+    "rank": 94,
+    "score": 133,
+    "producer": [
+      "書店太郎"
+    ],
+    "vocal": [
+      "巡音ルカ",
+      "巡音ルカ V4X English (Straight)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/XzkB7RbePCI/hqdefault.jpg",
+    "publishDate": "2019-10-23T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35853157",
+    "youtube_id": "FLKngemXp_Q",
+    "duration": 294,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 226313,
+    "title": "着火er",
+    "rank": 95,
+    "score": 132,
+    "producer": [
+      "EZFG"
+    ],
+    "vocal": [
+      "KYO",
+      "巡音ルカ V4X (Hard)",
+      "巡音ルカ V4X (Soft)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/5IiD6Cc-HrQ/hqdefault.jpg",
+    "publishDate": "2019-02-11T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm34612337",
+    "youtube_id": "CBwQ55SZs4o",
+    "duration": 195,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 234902,
+    "title": "Jump for Joy",
+    "rank": 96,
+    "score": 130,
+    "producer": [
+      "EasyPop"
+    ],
+    "vocal": [
+      "巡音ルカ V4X (Hard)",
+      "初音ミク V4X (Original)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/QlfXsuPEJ8s/hqdefault.jpg",
+    "publishDate": "2019-06-13T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "QlfXsuPEJ8s",
+    "niconico_id": "sm35253049",
+    "duration": 222,
+    "max_bpm": 126.0,
+    "min_bpm": 126.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 246802,
+    "title": "常世の気まぐれ",
+    "rank": 97,
+    "score": 127,
+    "producer": [
+      "koyori"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/V4lX8JCxpl0/hqdefault.jpg",
+    "publishDate": "2019-07-26T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "VAJlGj-JWnQ",
+    "niconico_id": "sm35450338",
+    "duration": 214,
+    "max_bpm": 129.0,
+    "min_bpm": 129.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 244334,
+    "title": "Ice breaker",
+    "rank": 98,
+    "score": 126,
+    "producer": [
+      "ねじ式"
+    ],
+    "vocal": [
+      "結月ゆかり",
+      "IA"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/JoGjfkJ8_UM/hqdefault.jpg",
+    "publishDate": "2019-07-02T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35344830",
+    "youtube_id": "7DMjstXO7Go",
+    "duration": 244,
+    "max_bpm": 126.0,
+    "min_bpm": 126.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 246358,
+    "title": "SAKURA",
+    "rank": 99,
+    "score": 125,
+    "producer": [
+      "Clean Tears"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/UDjeGjcFolA/hqdefault.jpg",
+    "publishDate": "2019-07-21T00:00:00Z",
+    "year": 2019,
+    "youtube_id": "gGlSopQkK5g",
+    "niconico_id": "sm35431143",
+    "duration": 451,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 246785,
+    "title": "シビュラ",
+    "rank": 100,
+    "score": 124,
+    "producer": [
+      "wotaku"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/B8DEBwvkfbM/hqdefault.jpg",
+    "publishDate": "2019-07-26T00:00:00Z",
+    "year": 2019,
+    "niconico_id": "sm35441133",
+    "youtube_id": "oWBSyKGmfmQ",
+    "duration": 225,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  }
+]

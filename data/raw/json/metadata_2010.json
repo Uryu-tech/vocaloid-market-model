@@ -1,0 +1,2097 @@
+[
+  {
+    "song_id": 1501,
+    "title": "ローリンガール",
+    "rank": 1,
+    "score": 3452,
+    "producer": [
+      "wowaka"
+    ],
+    "vocal": [
+      "初音ミク",
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/vnw8zURAxkU/hqdefault.jpg",
+    "publishDate": "2010-02-14T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm9714351",
+    "youtube_id": "vnw8zURAxkU",
+    "duration": 196,
+    "max_bpm": 195.0,
+    "min_bpm": 195.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 368,
+    "title": "マトリョシカ",
+    "rank": 2,
+    "score": 2641,
+    "producer": [
+      "ハチ"
+    ],
+    "vocal": [
+      "初音ミク",
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/HOz-9FzIDf0/hqdefault.jpg",
+    "publishDate": "2010-08-19T00:00:00Z",
+    "year": 2010,
+    "youtube_id": "13OUbaozM9o",
+    "niconico_id": "sm11809611",
+    "duration": 201,
+    "max_bpm": 205.0,
+    "min_bpm": 205.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 20,
+    "title": "ワールズエンド・ダンスホール",
+    "rank": 3,
+    "score": 2136,
+    "producer": [
+      "wowaka"
+    ],
+    "vocal": [
+      "初音ミク",
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ZB75e7vzX0I/hqdefault.jpg",
+    "publishDate": "2010-05-18T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm10759623",
+    "youtube_id": "ZB75e7vzX0I",
+    "duration": 218,
+    "max_bpm": 171.0,
+    "min_bpm": 171.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1381,
+    "title": "モザイクロール",
+    "rank": 4,
+    "score": 1485,
+    "producer": [
+      "DECO*27"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/DnLFVUi3oOU/hqdefault.jpg",
+    "publishDate": "2010-07-15T00:00:00Z",
+    "year": 2010,
+    "youtube_id": "IK3Z0RIIvY8",
+    "niconico_id": "sm11398357",
+    "duration": 182,
+    "max_bpm": 148.0,
+    "min_bpm": 148.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 4980,
+    "title": "Leia",
+    "rank": 5,
+    "score": 1259,
+    "producer": [
+      "ゆよゆっぺ"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/NPU0O5mUJbs/hqdefault.jpg",
+    "publishDate": "2010-12-31T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm13185918",
+    "youtube_id": "NPU0O5mUJbs",
+    "duration": 240,
+    "max_bpm": 190.0,
+    "min_bpm": 190.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 8735,
+    "title": "深海少女",
+    "rank": 6,
+    "score": 1209,
+    "producer": [
+      "ゆうゆ"
+    ],
+    "vocal": [
+      "初音ミク",
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/2CwBFr-Eoxg/hqdefault.jpg",
+    "publishDate": "2010-09-01T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11956364",
+    "youtube_id": "46ULnljsIlE",
+    "duration": 218,
+    "max_bpm": 137.0,
+    "min_bpm": 137.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 373,
+    "title": "秘密警察",
+    "rank": 7,
+    "score": 1050,
+    "producer": [
+      "ぶりるP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/_XB3PxNZpT4/hqdefault.jpg",
+    "publishDate": "2010-11-09T00:00:00Z",
+    "year": 2010,
+    "youtube_id": "yAtLEITw-ks",
+    "niconico_id": "sm12695779",
+    "duration": 211,
+    "max_bpm": 200.0,
+    "min_bpm": 200.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2978,
+    "title": "パンダヒーロー",
+    "rank": 8,
+    "score": 1016,
+    "producer": [
+      "ハチ"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/0RU_05zpETo/hqdefault.jpg",
+    "publishDate": "2010-11-14T00:00:00Z",
+    "year": 2010,
+    "youtube_id": "9lvCbU3vVx0",
+    "niconico_id": "sm13386216",
+    "duration": 227,
+    "max_bpm": 95.0,
+    "min_bpm": 95.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1268,
+    "title": "弱虫モンブラン",
+    "rank": 9,
+    "score": 872,
+    "producer": [
+      "DECO*27"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/B-A2eYlbrwQ/hqdefault.jpg",
+    "publishDate": "2010-04-14T00:00:00Z",
+    "year": 2010,
+    "youtube_id": "E3PwXHzOHL4",
+    "niconico_id": "sm10393864",
+    "duration": 238,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 4129,
+    "title": "メランコリック",
+    "rank": 10,
+    "score": 857,
+    "producer": [
+      "Junky"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/86_kvUqhY-A/hqdefault.jpg",
+    "publishDate": "2010-04-19T00:00:00Z",
+    "year": 2010,
+    "youtube_id": "86_kvUqhY-A",
+    "niconico_id": "sm10444862",
+    "duration": 219,
+    "max_bpm": 140.0,
+    "min_bpm": 140.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 12443,
+    "title": "ネトゲ廃人シュプレヒコール",
+    "rank": 11,
+    "score": 853,
+    "producer": [
+      "さつき が てんこもり"
+    ],
+    "vocal": [
+      "初音ミク",
+      "Unknown vocalist(s)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/WdAy_55dxqA/hqdefault.jpg",
+    "publishDate": "2010-10-15T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12441199",
+    "youtube_id": "I3cETfu08w4",
+    "duration": 294,
+    "max_bpm": 175.0,
+    "min_bpm": 175.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 3177,
+    "title": "ハッピーシンセサイザ",
+    "rank": 12,
+    "score": 827,
+    "producer": [
+      "EasyPop"
+    ],
+    "vocal": [
+      "巡音ルカ",
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/xOKplMgHxxA/hqdefault.jpg",
+    "publishDate": "2010-11-22T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "1290426543",
+    "youtube_id": "yyomPcUd9Gg",
+    "duration": 237,
+    "max_bpm": 127.0,
+    "min_bpm": 127.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1383,
+    "title": "Sweet Devil",
+    "rank": 13,
+    "score": 768,
+    "producer": [
+      "八王子P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/97CWvcA7iPo/hqdefault.jpg",
+    "publishDate": "2010-02-14T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm9711503",
+    "youtube_id": "97CWvcA7iPo",
+    "duration": 237,
+    "max_bpm": 132.0,
+    "min_bpm": 132.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2904,
+    "title": "こっち向いて Baby",
+    "rank": 14,
+    "score": 763,
+    "producer": [
+      "ryo"
+    ],
+    "vocal": [
+      "初音ミク Append (Unknown)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/E_LJXhQLwrk/hqdefault.jpg",
+    "publishDate": "2010-07-02T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "so11251970",
+    "duration": 211,
+    "max_bpm": 185.0,
+    "min_bpm": 185.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1277,
+    "title": "ヴェノマニア公の狂気",
+    "rank": 15,
+    "score": 736,
+    "producer": [
+      "mothy"
+    ],
+    "vocal": [
+      "神威がくぽ",
+      "MEIKO",
+      "GUMI",
+      "KAITO",
+      "初音ミク",
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/AfWElTI6HMc/hqdefault.jpg",
+    "publishDate": "2010-07-26T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11519178",
+    "youtube_id": "AfWElTI6HMc",
+    "duration": 278,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 1024,
+    "title": "キャットフード",
+    "rank": 16,
+    "score": 727,
+    "producer": [
+      "doriko"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/9aOBfAq7Ra4/hqdefault.jpg",
+    "publishDate": "2010-11-17T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12774972",
+    "youtube_id": "U1FN0igMZh4",
+    "duration": 286,
+    "max_bpm": 174.0,
+    "min_bpm": 174.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 7042,
+    "title": "ゴチャゴチャうるせー！",
+    "rank": 17,
+    "score": 714,
+    "producer": [
+      "オワタP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/-bt0IP16PZI/hqdefault.jpg",
+    "publishDate": "2010-10-01T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12294498",
+    "youtube_id": "dAhtupTJcPg",
+    "duration": 162,
+    "max_bpm": 220.0,
+    "min_bpm": 220.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1359,
+    "title": "トリノコシティ",
+    "rank": 18,
+    "score": 697,
+    "producer": [
+      "40mP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/yIQDGwyJpSo/hqdefault.jpg",
+    "publishDate": "2010-07-29T00:00:00Z",
+    "year": 2010,
+    "youtube_id": "yIQDGwyJpSo",
+    "niconico_id": "sm11559163",
+    "duration": 203,
+    "max_bpm": 135.0,
+    "min_bpm": 135.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 3390,
+    "title": "Blackjack",
+    "rank": 19,
+    "score": 678,
+    "producer": [
+      "ゆちゃP"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/yIc8j0oMAW8/hqdefault.jpg",
+    "publishDate": "2010-11-03T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12640192",
+    "youtube_id": "OSQWw5gWJm8",
+    "duration": 158,
+    "max_bpm": 228.0,
+    "min_bpm": 228.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2716,
+    "title": "え？あぁ、そう。",
+    "rank": 20,
+    "score": 669,
+    "producer": [
+      "蝶々P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/JWiH4evMVPQ/hqdefault.jpg",
+    "publishDate": "2010-03-22T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm10122021",
+    "duration": 197,
+    "max_bpm": 192.0,
+    "min_bpm": 192.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 4322,
+    "title": "おちゃめ機能 -Full ver.-",
+    "rank": 21,
+    "score": 653,
+    "producer": [
+      "ゴジマジＰ"
+    ],
+    "vocal": [
+      "重音テト"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/AG8KkBzO7vM/hqdefault.jpg",
+    "publishDate": "2010-03-28T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12276096",
+    "duration": 250,
+    "max_bpm": 150.0,
+    "min_bpm": 150.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 3312,
+    "title": "白い雪のプリンセスは",
+    "rank": 22,
+    "score": 632,
+    "producer": [
+      "のぼる↑"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/aPb-MTcpNbE/hqdefault.jpg",
+    "publishDate": "2010-02-22T00:00:00Z",
+    "year": 2010,
+    "youtube_id": "aPb-MTcpNbE",
+    "niconico_id": "sm9797269",
+    "duration": 264,
+    "max_bpm": 200.0,
+    "min_bpm": 200.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 382,
+    "title": "秘蜜〜黒の誓い〜",
+    "rank": 23,
+    "score": 614,
+    "producer": [
+      "ひとしずくP"
+    ],
+    "vocal": [
+      "鏡音リン",
+      "鏡音レン",
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/zrdSQrxRKgw/hqdefault.jpg",
+    "publishDate": "2010-04-05T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm10282629",
+    "youtube_id": "dyrIPbfD7D8",
+    "duration": 257,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 1797,
+    "title": "glow",
+    "rank": 24,
+    "score": 591,
+    "producer": [
+      "keeno"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/6BHNFYk6w-M/hqdefault.jpg",
+    "publishDate": "2010-06-28T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11209477",
+    "duration": 283,
+    "max_bpm": 85.01,
+    "min_bpm": 85.01,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2980,
+    "title": "リンネ",
+    "rank": 25,
+    "score": 590,
+    "producer": [
+      "ハチ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/EahYs-8tTjQ/hqdefault.jpg",
+    "publishDate": "2010-07-07T00:00:00Z",
+    "year": 2010,
+    "youtube_id": "tTksX77aUCM",
+    "niconico_id": "sm11468381",
+    "duration": 263,
+    "max_bpm": 115.0,
+    "min_bpm": 115.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2905,
+    "title": "Yellow",
+    "rank": 26,
+    "score": 574,
+    "producer": [
+      "kz"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/tvnlgjquZ3Y/hqdefault.jpg",
+    "publishDate": "2010-07-02T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "so11251947",
+    "duration": 200,
+    "max_bpm": 127.0,
+    "min_bpm": 127.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1416,
+    "title": "ハロ／ハワユ",
+    "rank": 27,
+    "score": 573,
+    "producer": [
+      "ナノウ"
+    ],
+    "vocal": [
+      "初音ミク Append (Soft)",
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/-M4sAQYi6r4/hqdefault.jpg",
+    "publishDate": "2010-07-07T00:00:00Z",
+    "year": 2010,
+    "youtube_id": "vNG6tKM7OWI",
+    "niconico_id": "sm11448603",
+    "duration": 288,
+    "max_bpm": 95.0,
+    "min_bpm": 95.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 372,
+    "title": "アンチクロロベンゼン",
+    "rank": 28,
+    "score": 565,
+    "producer": [
+      "オワタP"
+    ],
+    "vocal": [
+      "鏡音リン",
+      "鏡音レン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/9mOzdi0XIlc/hqdefault.jpg",
+    "publishDate": "2010-09-19T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12154467",
+    "youtube_id": "fXZGht6ZEJs",
+    "duration": 198,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 1354,
+    "title": "タイムマシン",
+    "rank": 29,
+    "score": 552,
+    "producer": [
+      "40mP",
+      "1640mP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/EgOWe9ByNaE/hqdefault.jpg",
+    "publishDate": "2010-09-13T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12098837",
+    "youtube_id": "EgOWe9ByNaE",
+    "duration": 250,
+    "max_bpm": 126.0,
+    "min_bpm": 126.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 8215,
+    "title": "初音ミクの激唱（LONG VERSION）",
+    "rank": 30,
+    "score": 517,
+    "producer": [
+      "cosMo@暴走P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/c3QzL4-bHd4/hqdefault.jpg",
+    "publishDate": "2010-07-09T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11328911",
+    "duration": 300,
+    "max_bpm": 200.0,
+    "min_bpm": 200.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 13339,
+    "title": "-ERROR",
+    "rank": 31,
+    "score": 515,
+    "producer": [
+      "niki"
+    ],
+    "vocal": [
+      "Lily"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/jvoW9lJdirk/hqdefault.jpg",
+    "publishDate": "2010-09-13T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12099561",
+    "youtube_id": "2hYQ13wX4Dg",
+    "duration": 240,
+    "max_bpm": 200.0,
+    "min_bpm": 200.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 4715,
+    "title": "指切り",
+    "rank": 32,
+    "score": 512,
+    "producer": [
+      "すこっぷ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/KmZEK3iHVyI/hqdefault.jpg",
+    "publishDate": "2010-04-28T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm10533832",
+    "youtube_id": "KmZEK3iHVyI",
+    "duration": 163,
+    "max_bpm": 195.0,
+    "min_bpm": 195.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 123,
+    "title": "Nyanyanyanyanyanyanya!",
+    "rank": 33,
+    "score": 506,
+    "producer": [
+      "daniwell"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Til6kcoY0Yk/hqdefault.jpg",
+    "publishDate": "2010-07-25T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11509720",
+    "duration": 227,
+    "max_bpm": 142.0,
+    "min_bpm": 142.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 82,
+    "title": "ブラックゴールド",
+    "rank": 34,
+    "score": 496,
+    "producer": [
+      "otetsu"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/UP5aUdsOvy4/hqdefault.jpg",
+    "publishDate": "2010-12-20T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm13080943",
+    "youtube_id": "w_R8aryk6Jo",
+    "duration": 253,
+    "max_bpm": 250.0,
+    "min_bpm": 250.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 3388,
+    "title": "壊セ壊セ",
+    "rank": 35,
+    "score": 493,
+    "producer": [
+      "E.L.V.N"
+    ],
+    "vocal": [
+      "MEIKO"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ovAGYYPtS1w/hqdefault.jpg",
+    "publishDate": "2010-12-17T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm13047806",
+    "youtube_id": "ovAGYYPtS1w",
+    "duration": 220,
+    "max_bpm": 116.0,
+    "min_bpm": 116.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 13981,
+    "title": "キャンディアディクトフルコォス",
+    "rank": 36,
+    "score": 485,
+    "producer": [
+      "マチゲリータ"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/TxKThY7kGMo/hqdefault.jpg",
+    "publishDate": "2010-06-21T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11140951",
+    "duration": 227,
+    "max_bpm": 85.0,
+    "min_bpm": 85.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1598,
+    "title": "悪徳のジャッジメント",
+    "rank": 37,
+    "score": 482,
+    "producer": [
+      "mothy"
+    ],
+    "vocal": [
+      "KAITO"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/cmErk2wkWYQ/hqdefault.jpg",
+    "publishDate": "2010-12-22T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm14731092",
+    "youtube_id": "cmErk2wkWYQ",
+    "duration": 301,
+    "max_bpm": 140.0,
+    "min_bpm": 140.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 7801,
+    "title": "Calc.",
+    "rank": 38,
+    "score": 470,
+    "producer": [
+      "ジミーサムP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/oidKy7khp8o/hqdefault.jpg",
+    "publishDate": "2010-08-11T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12050471",
+    "duration": 236,
+    "max_bpm": 172.0,
+    "min_bpm": 172.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 445,
+    "title": "オトナのオモチャ",
+    "rank": 39,
+    "score": 467,
+    "producer": [
+      "鬱P"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/BTnnaczC84k/hqdefault.jpg",
+    "publishDate": "2010-06-18T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11104903",
+    "youtube_id": "BTnnaczC84k",
+    "duration": 278,
+    "max_bpm": 140.0,
+    "min_bpm": 140.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 4478,
+    "title": "Knife",
+    "rank": 40,
+    "score": 453,
+    "producer": [
+      "れるりり"
+    ],
+    "vocal": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Absugp8fk8M/hqdefault.jpg",
+    "publishDate": "2010-08-14T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12324543",
+    "youtube_id": "Absugp8fk8M",
+    "duration": 278,
+    "max_bpm": 110.0,
+    "min_bpm": 110.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2607,
+    "title": "DYE",
+    "rank": 41,
+    "score": 440,
+    "producer": [
+      "AVTechNO!"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/_HlF-2K1WhQ/hqdefault.jpg",
+    "publishDate": "2010-02-01T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "nm9571705",
+    "youtube_id": "_HlF-2K1WhQ",
+    "duration": 230,
+    "max_bpm": 158.0,
+    "min_bpm": 158.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 8142,
+    "title": "悪いことはしちゃいけないよ",
+    "rank": 42,
+    "score": 431,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/WgKn9W33z38/hqdefault.jpg",
+    "publishDate": "2010-10-03T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "nm12307811",
+    "youtube_id": "WgKn9W33z38",
+    "duration": 231,
+    "max_bpm": 135.0,
+    "min_bpm": 135.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1137,
+    "title": "死にたがり",
+    "rank": 43,
+    "score": 429,
+    "producer": [
+      "梨本うい"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/HYJfAqd9Uxw/hqdefault.jpg",
+    "publishDate": "2010-02-23T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm9809880",
+    "duration": 172,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 525,
+    "title": "そらのサカナ",
+    "rank": 44,
+    "score": 407,
+    "producer": [
+      "椎名もた"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/VqtCFvaBi5Y/hqdefault.jpg",
+    "publishDate": "2010-09-14T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12110052",
+    "duration": 272,
+    "max_bpm": 162.0,
+    "min_bpm": 162.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1366,
+    "title": "リリリリ★バーニングナイト",
+    "rank": 45,
+    "score": 402,
+    "producer": [
+      "samfree"
+    ],
+    "vocal": [
+      "Lily"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LE7SMY7vz14/hqdefault.jpg",
+    "publishDate": "2010-08-25T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11884641",
+    "duration": 242,
+    "max_bpm": 165.0,
+    "min_bpm": 165.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2920,
+    "title": "カラフル×メロディ",
+    "rank": 46,
+    "score": 394,
+    "producer": [
+      "doriko",
+      "OSTER project"
+    ],
+    "vocal": [
+      "初音ミク",
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/kFb7lucds-k/hqdefault.jpg",
+    "publishDate": "2010-07-02T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "so11251950",
+    "duration": 190,
+    "max_bpm": 185.0,
+    "min_bpm": 185.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 559,
+    "title": "からくり卍ばーすと",
+    "rank": 47,
+    "score": 393,
+    "producer": [
+      "ひとしずくP"
+    ],
+    "vocal": [
+      "鏡音レン Append (Power)",
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LrVh8ken6D4/hqdefault.jpg",
+    "publishDate": "2010-12-31T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm13313111",
+    "youtube_id": "eFG6kTO5sdE",
+    "duration": 270,
+    "max_bpm": 89.0,
+    "min_bpm": 89.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 376,
+    "title": "マイリスダメー！",
+    "rank": 48,
+    "score": 385,
+    "producer": [
+      "ライブP"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/jPhHBzCmckQ/hqdefault.jpg",
+    "publishDate": "2010-04-19T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm10443906",
+    "youtube_id": "J037o2VC0wU",
+    "duration": 236,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 560,
+    "title": "魔女",
+    "rank": 49,
+    "score": 378,
+    "producer": [
+      "すずきP"
+    ],
+    "vocal": [
+      "巡音ルカ",
+      "神威がくぽ",
+      "初音ミク",
+      "鏡音レン",
+      "鏡音リン",
+      "KAITO",
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/7iZjUE_RM1g/hqdefault.jpg",
+    "publishDate": "2010-09-05T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm14835645",
+    "youtube_id": "7iZjUE_RM1g",
+    "duration": 298,
+    "max_bpm": 137.0,
+    "min_bpm": 137.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 41089,
+    "title": "だいじょおぶ！！",
+    "rank": 50,
+    "score": 369,
+    "producer": [
+      "cannabanoid",
+      "大丈夫P"
+    ],
+    "vocal": [
+      "鏡音リン",
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/fuYmjcIpIfI/hqdefault.jpg",
+    "publishDate": "2010-07-25T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11517973",
+    "duration": 202,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 441,
+    "title": "害虫",
+    "rank": 51,
+    "score": 367,
+    "producer": [
+      "鬱P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/adXq9ChdKiA/hqdefault.jpg",
+    "publishDate": "2010-04-23T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm10481957",
+    "youtube_id": "adXq9ChdKiA",
+    "duration": 234,
+    "max_bpm": 95.0,
+    "min_bpm": 95.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 32167,
+    "title": "トリコロール・エア・ライン",
+    "rank": 52,
+    "score": 361,
+    "producer": [
+      "あつぞうくん"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/UPhq3BA7zLU/hqdefault.jpg",
+    "publishDate": "2010-01-02T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm9269975",
+    "duration": 205,
+    "max_bpm": 110.0,
+    "min_bpm": 110.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 18091,
+    "title": "hp",
+    "rank": 53,
+    "score": 359,
+    "producer": [
+      "nakano4"
+    ],
+    "vocal": [
+      "雪歌ユフ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/L0Suh8qLvEU/hqdefault.jpg",
+    "publishDate": "2010-09-11T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12071713",
+    "youtube_id": "L0Suh8qLvEU",
+    "duration": 203,
+    "max_bpm": 120.0,
+    "min_bpm": 120.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 33022,
+    "title": "The Face",
+    "rank": 54,
+    "score": 342,
+    "producer": [
+      "大丈夫P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/qsVd_t3_Xek/hqdefault.jpg",
+    "publishDate": "2010-11-13T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12733982",
+    "duration": 145,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 54534,
+    "title": "全てのVOC@LOIDに宣戦布告",
+    "rank": 55,
+    "score": 335,
+    "producer": [
+      "ミナツキトーカ"
+    ],
+    "vocal": [
+      "健音テイ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/d1_ks6mEosI/hqdefault.jpg",
+    "publishDate": "2010-06-19T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11118039",
+    "duration": 353,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 438643,
+    "title": "フリージア",
+    "rank": 56,
+    "score": 329,
+    "producer": [
+      "ex-Dr. WILLY"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://nicovideo.cdn.nimg.jp/thumbnails/10653757/10653757",
+    "publishDate": "2010-05-08T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm10653757",
+    "duration": 280,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 12056,
+    "title": "MEGANE",
+    "rank": 57,
+    "score": 326,
+    "producer": [
+      "Ultra-Noob"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/cEyyVhlRGfg/hqdefault.jpg",
+    "publishDate": "2010-01-20T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "nm9440139",
+    "youtube_id": "cEyyVhlRGfg",
+    "duration": 307,
+    "max_bpm": 120.0,
+    "min_bpm": 120.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 237486,
+    "title": "自殺少女",
+    "rank": 58,
+    "score": 324,
+    "producer": [
+      "大丈夫P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/q_hfqZGUMt8/hqdefault.jpg",
+    "publishDate": "2010-03-23T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm10126282",
+    "duration": 376,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 34,
+    "title": "ポーカーフェイス",
+    "rank": 59,
+    "score": 324,
+    "producer": [
+      "ゆちゃP"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/n54u3v3wnho/hqdefault.jpg",
+    "publishDate": "2010-11-29T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12894209",
+    "youtube_id": "oG1HskXQZDI",
+    "duration": 201,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 13340,
+    "title": "+REVERSE",
+    "rank": 60,
+    "score": 319,
+    "producer": [
+      "niki"
+    ],
+    "vocal": [
+      "Lily"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Q3w6iXn9FB4/hqdefault.jpg",
+    "publishDate": "2010-09-18T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12145049",
+    "youtube_id": "88FOVn-SmeU",
+    "duration": 170,
+    "max_bpm": 120.0,
+    "min_bpm": 120.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2530,
+    "title": "パンツ脱げるもん！",
+    "rank": 61,
+    "score": 319,
+    "producer": [
+      "ちょむP"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/jN5CYnaZk6w/hqdefault.jpg",
+    "publishDate": "2010-05-09T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm10977110",
+    "youtube_id": "jN5CYnaZk6w",
+    "duration": 225,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 1273,
+    "title": "むかしむかしのきょうのぼく",
+    "rank": 62,
+    "score": 316,
+    "producer": [
+      "DECO*27"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/2zVX3wQVMU4/hqdefault.jpg",
+    "publishDate": "2010-11-24T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12850213",
+    "youtube_id": "AdIDgMiKoys",
+    "duration": 286,
+    "max_bpm": 130.0,
+    "min_bpm": 130.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2746,
+    "title": "嘘つきベティ",
+    "rank": 63,
+    "score": 315,
+    "producer": [
+      "PolyphonicBranch"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/lZK78oM8SoU/hqdefault.jpg",
+    "publishDate": "2010-07-19T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm15874914",
+    "youtube_id": "lZK78oM8SoU",
+    "duration": 232,
+    "max_bpm": 160.0,
+    "min_bpm": 160.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1723,
+    "title": "ARiA",
+    "rank": 64,
+    "score": 307,
+    "producer": [
+      "とくP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/sp75u8Qvwfc/hqdefault.jpg",
+    "publishDate": "2010-03-03T00:00:00Z",
+    "year": 2010,
+    "youtube_id": "sp75u8Qvwfc",
+    "niconico_id": "sm10544006",
+    "duration": 310,
+    "max_bpm": 172.0,
+    "min_bpm": 172.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 434,
+    "title": "THE DYING MESSAGE",
+    "rank": 65,
+    "score": 307,
+    "producer": [
+      "鬱P"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/-8K4yEBvv14/hqdefault.jpg",
+    "publishDate": "2010-08-03T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11615812",
+    "youtube_id": "-8K4yEBvv14",
+    "duration": 276,
+    "max_bpm": 100.0,
+    "min_bpm": 100.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1436,
+    "title": "ネコネコ☆スーパーフィーバーナイト",
+    "rank": 66,
+    "score": 304,
+    "producer": [
+      "samfree"
+    ],
+    "vocal": [
+      "猫村いろは"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/nysrxe0LgUs/hqdefault.jpg",
+    "publishDate": "2010-10-22T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12517264",
+    "duration": 203,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 505473,
+    "title": "1972s Broken Toys",
+    "rank": 67,
+    "score": 304,
+    "producer": [
+      "dronemania"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/orJp18udQaw/hqdefault.jpg",
+    "publishDate": "2010-07-06T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11301409",
+    "duration": 145,
+    "max_bpm": 100.0,
+    "min_bpm": 100.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 366848,
+    "title": "哂う似蛭",
+    "rank": 68,
+    "score": 298,
+    "producer": [
+      "Utero",
+      "荒木若干"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/rkMiP27SA_k/hqdefault.jpg",
+    "publishDate": "2010-03-29T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "nm10202839",
+    "duration": 228,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 1443,
+    "title": "ピコピコ☆レジェンドオブザナイト",
+    "rank": 69,
+    "score": 294,
+    "producer": [
+      "samfree"
+    ],
+    "vocal": [
+      "歌手音ピコ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/l6kYYrOnwSI/hqdefault.jpg",
+    "publishDate": "2010-12-08T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12973212",
+    "duration": 243,
+    "max_bpm": 165.0,
+    "min_bpm": 165.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 471623,
+    "title": "愛を歌うという事",
+    "rank": 70,
+    "score": 287,
+    "producer": [
+      "マカラファP"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/hznGO0k1KK0/hqdefault.jpg",
+    "publishDate": "2010-11-19T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12790730",
+    "duration": 295,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 247888,
+    "title": "いなにわ",
+    "rank": 71,
+    "score": 272,
+    "producer": [
+      "ポッジーニ"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/9wAPJJ3VBl0/hqdefault.jpg",
+    "publishDate": "2010-10-19T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12483186",
+    "youtube_id": "9wAPJJ3VBl0",
+    "duration": 160,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 438636,
+    "title": "Irritate",
+    "rank": 72,
+    "score": 266,
+    "producer": [
+      "BELLINI"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/3mvTp8EbFMQ/hqdefault.jpg",
+    "publishDate": "2010-04-03T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm10258798",
+    "duration": 167,
+    "max_bpm": 130.0,
+    "min_bpm": 130.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 99164,
+    "title": "標本少女",
+    "rank": 73,
+    "score": 266,
+    "producer": [
+      "キヨズミ"
+    ],
+    "vocal": [
+      "神威がくぽ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Lb6Mw_2JPNo/hqdefault.jpg",
+    "publishDate": "2010-07-31T00:00:00Z",
+    "year": 2010,
+    "youtube_id": "Lb6Mw_2JPNo",
+    "niconico_id": "nm11576944",
+    "duration": 320,
+    "max_bpm": 155.0,
+    "min_bpm": 155.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 505481,
+    "title": "K",
+    "rank": 74,
+    "score": 262,
+    "producer": [
+      "Utero",
+      "野良ネコ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/JYlDZYKQFYs/hqdefault.jpg",
+    "publishDate": "2010-03-28T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "nm10186453",
+    "duration": 86,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 1925,
+    "title": "ボクを忘れた空想紀行",
+    "rank": 75,
+    "score": 258,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/jXKandjXu1c/hqdefault.jpg",
+    "publishDate": "2010-09-14T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "nm12105235",
+    "youtube_id": "jXKandjXu1c",
+    "duration": 235,
+    "max_bpm": 130.0,
+    "min_bpm": 130.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 381,
+    "title": "Pane dhiria",
+    "rank": 76,
+    "score": 257,
+    "producer": [
+      "新城P"
+    ],
+    "vocal": [
+      "KAITO"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/-ZhcF8QJyEo/hqdefault.jpg",
+    "publishDate": "2010-01-19T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "nm9437578",
+    "youtube_id": "-ZhcF8QJyEo",
+    "duration": 172,
+    "max_bpm": 135.0,
+    "min_bpm": 135.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 177,
+    "title": "kyrie eleison",
+    "rank": 77,
+    "score": 255,
+    "producer": [
+      "オカメP"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/xs9TqpTOzZI/hqdefault.jpg",
+    "publishDate": "2010-09-01T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11963748",
+    "duration": 357,
+    "max_bpm": 90.0,
+    "min_bpm": 90.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2811,
+    "title": "白ノ娘",
+    "rank": 78,
+    "score": 253,
+    "producer": [
+      "mothy"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LMIsQWvgEUM/hqdefault.jpg",
+    "publishDate": "2010-01-06T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm9305683",
+    "youtube_id": "y8PRmXIjVr0",
+    "duration": 481,
+    "max_bpm": 90.0,
+    "min_bpm": 90.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 104608,
+    "title": "ナイフが錆びて折れる前に",
+    "rank": 79,
+    "score": 251,
+    "producer": [
+      "マカラファP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/5hkcLMQZwBs/hqdefault.jpg",
+    "publishDate": "2010-08-19T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11802937",
+    "duration": 204,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 505907,
+    "title": "おふろ",
+    "rank": 80,
+    "score": 250,
+    "producer": [
+      "nagimiso"
+    ],
+    "vocal": [
+      "巡音ルカ",
+      "女声1 (SofTalk)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/5nU8fpCNmq4/hqdefault.jpg",
+    "publishDate": "2010-01-30T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm9540258",
+    "duration": 156,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 12057,
+    "title": "ダンサーインザダーク",
+    "rank": 81,
+    "score": 247,
+    "producer": [
+      "fatmanP"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/k2OyhIlJ2UQ/hqdefault.jpg",
+    "publishDate": "2010-06-16T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11086161",
+    "duration": 247,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 6099,
+    "title": "心拍数♯0822",
+    "rank": 82,
+    "score": 244,
+    "producer": [
+      "蝶々P"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/GQvQXWJCgoM/hqdefault.jpg",
+    "publishDate": "2010-08-21T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11834233",
+    "duration": 321,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 9006,
+    "title": "くたばれPTA",
+    "rank": 83,
+    "score": 238,
+    "producer": [
+      "梨本うい"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/3rlRtna6T-M/hqdefault.jpg",
+    "publishDate": "2010-05-26T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm10851396",
+    "youtube_id": "Zn5JDug6LLY",
+    "duration": 189,
+    "max_bpm": 112.0,
+    "min_bpm": 112.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 11723,
+    "title": "ALICE iN BLACK MARKET",
+    "rank": 84,
+    "score": 236,
+    "producer": [
+      "LIQ"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)",
+      "初音ミク Append (Solid)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Yppk4jt0yo4/hqdefault.jpg",
+    "publishDate": "2010-09-14T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12107146",
+    "duration": 262,
+    "max_bpm": 88.0,
+    "min_bpm": 88.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1621,
+    "title": "Blue",
+    "rank": 85,
+    "score": 234,
+    "producer": [
+      "ゆよゆっぺ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/lUTshRTL5og/hqdefault.jpg",
+    "publishDate": "2010-01-04T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm9294724",
+    "youtube_id": "lUTshRTL5og",
+    "duration": 198,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 1647,
+    "title": "会いたい",
+    "rank": 86,
+    "score": 227,
+    "producer": [
+      "Dios/シグナルP"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Uft-xL23qvQ/hqdefault.jpg",
+    "publishDate": "2010-08-03T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11713594",
+    "youtube_id": "0w7tow86jR4",
+    "duration": 299,
+    "max_bpm": 105.0,
+    "min_bpm": 105.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 11587,
+    "title": "鬼彼女",
+    "rank": 87,
+    "score": 227,
+    "producer": [
+      "星威"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/9k11ZfUy8ls/hqdefault.jpg",
+    "publishDate": "2010-11-13T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12737013",
+    "duration": 256,
+    "max_bpm": 101.0,
+    "min_bpm": 101.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 438647,
+    "title": "幻想回廊",
+    "rank": 88,
+    "score": 225,
+    "producer": [
+      "ex-Dr. WILLY"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/aHukMlJD3rk/hqdefault.jpg",
+    "publishDate": "2010-01-24T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm9486724",
+    "duration": 210,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 1133,
+    "title": "Corruption Garden",
+    "rank": 89,
+    "score": 224,
+    "producer": [
+      "Caz"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/qjU2fJAlbpw/hqdefault.jpg",
+    "publishDate": "2010-02-24T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm9829636",
+    "duration": 186,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 1803,
+    "title": "Heart Beats",
+    "rank": 90,
+    "score": 222,
+    "producer": [
+      "emon(Tes.)"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/3ggtL33azcI/hqdefault.jpg",
+    "publishDate": "2010-06-20T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11134936",
+    "youtube_id": "hezSekOHUBY",
+    "duration": 298,
+    "max_bpm": 128.0,
+    "min_bpm": 128.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 8973,
+    "title": "おひめさまになりたいのッ！",
+    "rank": 91,
+    "score": 222,
+    "producer": [
+      "OSTER project"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/-oh4deCOYYk/hqdefault.jpg",
+    "publishDate": "2010-12-26T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm13136668",
+    "youtube_id": "-oh4deCOYYk",
+    "duration": 267,
+    "max_bpm": 135.0,
+    "min_bpm": 135.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 6185,
+    "title": "ロストエンファウンド",
+    "rank": 92,
+    "score": 221,
+    "producer": [
+      "sasakure.UK"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)",
+      "初音ミク Append (Sweet)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/xBriHlaZwJM/hqdefault.jpg",
+    "publishDate": "2010-07-08T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11323864",
+    "duration": 301,
+    "max_bpm": 92.0,
+    "min_bpm": 92.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1044,
+    "title": "Child’s Garden",
+    "rank": 93,
+    "score": 218,
+    "producer": [
+      "otetsu"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Wy1fwYLC6BY/hqdefault.jpg",
+    "publishDate": "2010-01-30T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "so13818899",
+    "youtube_id": "tmMCRXAEBqU",
+    "duration": 266,
+    "max_bpm": 120.0,
+    "min_bpm": 120.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 472606,
+    "title": "桜花乱舞",
+    "rank": 94,
+    "score": 216,
+    "producer": [
+      "マカラファP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/4RNl9cZ2UlQ/hqdefault.jpg",
+    "publishDate": "2010-03-11T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm9984540",
+    "duration": 218,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 2988,
+    "title": "ワンダーランドと羊の歌",
+    "rank": 95,
+    "score": 215,
+    "producer": [
+      "ハチ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/wjau2XZEH4A/hqdefault.jpg",
+    "publishDate": "2010-07-03T00:00:00Z",
+    "year": 2010,
+    "youtube_id": "jBNgkPRCres",
+    "niconico_id": "sm11264170",
+    "duration": 289,
+    "max_bpm": 107.0,
+    "min_bpm": 107.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 17707,
+    "title": "Ladies First",
+    "rank": 96,
+    "score": 214,
+    "producer": [
+      "OSTER project"
+    ],
+    "vocal": [
+      "初音ミク",
+      "巡音ルカ",
+      "Sweet Ann"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/b8nF8X2kO5k/hqdefault.jpg",
+    "publishDate": "2010-05-17T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm10752593",
+    "duration": 331,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 15732,
+    "title": "ツギハギ惨毒",
+    "rank": 97,
+    "score": 214,
+    "producer": [
+      "マチゲリータ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/QgrEYyDZ1xU/hqdefault.jpg",
+    "publishDate": "2010-02-21T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm9792113",
+    "duration": 256,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 8645,
+    "title": "繰り返し一粒",
+    "rank": 98,
+    "score": 213,
+    "producer": [
+      "猫虫P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/c8CS5mdBV38/hqdefault.jpg",
+    "publishDate": "2010-10-30T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm12589203",
+    "duration": 251,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 5393,
+    "title": "どうぶつ占い",
+    "rank": 99,
+    "score": 212,
+    "producer": [
+      "すこっぷ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/GR4rouMj_Mg/hqdefault.jpg",
+    "publishDate": "2010-08-11T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm11714132",
+    "youtube_id": "UJljXKf-feA",
+    "duration": 295,
+    "max_bpm": 138.0,
+    "min_bpm": 138.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 469684,
+    "title": "パチモン",
+    "rank": 100,
+    "score": 212,
+    "producer": [
+      "マカラファP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/7W3b1glG8QU/hqdefault.jpg",
+    "publishDate": "2010-09-29T00:00:00Z",
+    "year": 2010,
+    "niconico_id": "sm18395605",
+    "duration": 225,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  }
+]

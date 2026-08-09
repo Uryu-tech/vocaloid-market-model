@@ -1,0 +1,2039 @@
+[
+  {
+    "song_id": 1322,
+    "title": "メルト",
+    "rank": 1,
+    "score": 1710,
+    "producer": [
+      "ryo"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/BDDYKsNRW3k/hqdefault.jpg",
+    "publishDate": "2007-12-07T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1715919",
+    "duration": 256,
+    "max_bpm": 170.0,
+    "min_bpm": 170.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1355,
+    "title": "みくみくにしてあげる♪【してやんよ】",
+    "rank": 2,
+    "score": 819,
+    "producer": [
+      "ika_mo"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/HYxWRTPn9vM/hqdefault.jpg",
+    "publishDate": "2007-09-20T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1097445",
+    "youtube_id": "HYxWRTPn9vM",
+    "duration": 99,
+    "max_bpm": 160.0,
+    "min_bpm": 160.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 3658,
+    "title": "ミラクルペイント",
+    "rank": 3,
+    "score": 733,
+    "producer": [
+      "OSTER project"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/gqPWXe0dCC4/hqdefault.jpg",
+    "publishDate": "2007-11-22T00:00:00Z",
+    "year": 2007,
+    "youtube_id": "gqPWXe0dCC4",
+    "niconico_id": "sm1588476",
+    "duration": 260,
+    "max_bpm": 107.0,
+    "min_bpm": 107.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2734,
+    "title": "melody...",
+    "rank": 4,
+    "score": 480,
+    "producer": [
+      "mikuru396"
+    ],
+    "vocal": [
+      "初音ミク",
+      "Zarvox"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/SjqjJvMEodI/hqdefault.jpg",
+    "publishDate": "2007-10-27T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1381337",
+    "duration": 270,
+    "max_bpm": 142.0,
+    "min_bpm": 142.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2442,
+    "title": "ストロボナイツ",
+    "rank": 5,
+    "score": 414,
+    "producer": [
+      "kz"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/l62uUZqz0Z8/hqdefault.jpg",
+    "publishDate": "2007-11-30T00:00:00Z",
+    "year": 2007,
+    "youtube_id": "98FXzJzk8d4",
+    "niconico_id": "sm1657814",
+    "duration": 345,
+    "max_bpm": 130.0,
+    "min_bpm": 130.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 9000,
+    "title": "忘却心中",
+    "rank": 6,
+    "score": 399,
+    "producer": [
+      "OPA"
+    ],
+    "vocal": [
+      "MEIKO"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/R8F8xpkffB8/hqdefault.jpg",
+    "publishDate": "2007-10-18T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1304245",
+    "youtube_id": "LkPXirgtsyc",
+    "duration": 255,
+    "max_bpm": 180.0,
+    "min_bpm": 180.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 7235,
+    "title": "私の時間",
+    "rank": 7,
+    "score": 365,
+    "producer": [
+      "くちばしP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/e4Yo0bntsvM/hqdefault.jpg",
+    "publishDate": "2007-10-22T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1340413",
+    "youtube_id": "e4Yo0bntsvM",
+    "duration": 269,
+    "max_bpm": 145.0,
+    "min_bpm": 145.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 10767,
+    "title": "White Letter",
+    "rank": 8,
+    "score": 322,
+    "producer": [
+      "GonGoss"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/PfzDHtab7Bo/hqdefault.jpg",
+    "publishDate": "2007-09-09T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1028001",
+    "youtube_id": "OHL2xJX7jzM",
+    "duration": 166,
+    "max_bpm": 128.0,
+    "min_bpm": 128.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2440,
+    "title": "ファインダー",
+    "rank": 9,
+    "score": 258,
+    "producer": [
+      "kz"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Hh0dqDK9yEM/hqdefault.jpg",
+    "publishDate": "2007-12-31T00:00:00Z",
+    "year": 2007,
+    "youtube_id": "w5K6HGO5Ob8",
+    "niconico_id": "sm1952223",
+    "duration": 327,
+    "max_bpm": 127.0,
+    "min_bpm": 127.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2923,
+    "title": "金の聖夜霜雪に朽ちて",
+    "rank": 10,
+    "score": 249,
+    "producer": [
+      "デッドボールP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Z05MHD3TSsA/hqdefault.jpg",
+    "publishDate": "2007-12-18T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1807929",
+    "youtube_id": "Z05MHD3TSsA",
+    "duration": 246,
+    "max_bpm": 185.0,
+    "min_bpm": 185.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 8230,
+    "title": "永久に続く五線譜",
+    "rank": 11,
+    "score": 211,
+    "producer": [
+      "デッドボールP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/p1sh68qk4Nk/hqdefault.jpg",
+    "publishDate": "2007-11-29T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1647289",
+    "youtube_id": "p1sh68qk4Nk",
+    "duration": 240,
+    "max_bpm": 156.0,
+    "min_bpm": 156.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 108735,
+    "title": "ハト",
+    "rank": 12,
+    "score": 205,
+    "producer": [
+      "秦野P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/gEXd4gHb2Y8/hqdefault.jpg",
+    "publishDate": "2007-12-20T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1817563",
+    "duration": 232,
+    "max_bpm": 100.0,
+    "min_bpm": 100.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 30163,
+    "title": "ドキドキ☆百合学園",
+    "rank": 13,
+    "score": 182,
+    "producer": [
+      "めたはあP"
+    ],
+    "vocal": [
+      "初音ミク",
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/3HAhrurq-_0/hqdefault.jpg",
+    "publishDate": "2007-12-27T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1878189",
+    "duration": 132,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 18376,
+    "title": "tower of sunz",
+    "rank": 14,
+    "score": 180,
+    "producer": [
+      "すんｚりヴぇｒP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/oXqO0ShTWI8/hqdefault.jpg",
+    "publishDate": "2007-10-15T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1282363",
+    "duration": 472,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 295872,
+    "title": "初音ミクの消失",
+    "rank": 15,
+    "score": 167,
+    "producer": [
+      "cosMo@暴走P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/jtk6Y8odvXI/hqdefault.jpg",
+    "publishDate": "2007-11-08T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1476648",
+    "duration": 110,
+    "max_bpm": 240.0,
+    "min_bpm": 240.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 230750,
+    "title": "えれくとりっく・えんじぇぅ",
+    "rank": 16,
+    "score": 162,
+    "producer": [
+      "ヤスオ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/MqqYV_r2x84/hqdefault.jpg",
+    "publishDate": "2007-09-28T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1160330",
+    "duration": 118,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 4316,
+    "title": "俺のロードローラーだッ！",
+    "rank": 17,
+    "score": 160,
+    "producer": [
+      "名誉会長P"
+    ],
+    "vocal": [
+      "鏡音リン",
+      "鏡音レン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/2jMD_CSDjUc/hqdefault.jpg",
+    "publishDate": "2007-12-29T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1937901",
+    "duration": 181,
+    "max_bpm": 119.0,
+    "min_bpm": 119.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 3027,
+    "title": "Innocence",
+    "rank": 18,
+    "score": 160,
+    "producer": [
+      "KazuP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://nicovideo.cdn.nimg.jp/thumbnails/1811770/1811770",
+    "publishDate": "2007-12-19T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1811770",
+    "duration": 140,
+    "max_bpm": 125.0,
+    "min_bpm": 125.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 5635,
+    "title": "子猫のパヤパヤ",
+    "rank": 19,
+    "score": 158,
+    "producer": [
+      "ワンカップP"
+    ],
+    "vocal": [
+      "初音ミク",
+      "MEIKO"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/QInOWiCYW8M/hqdefault.jpg",
+    "publishDate": "2007-10-21T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1336409",
+    "duration": 225,
+    "max_bpm": 162.0,
+    "min_bpm": 162.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 5547,
+    "title": "Dreaming Leaf ‐ユメミルコトノハ‐",
+    "rank": 20,
+    "score": 138,
+    "producer": [
+      "OSTER project"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Idoi6TbICXI/hqdefault.jpg",
+    "publishDate": "2007-10-08T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1235385",
+    "duration": 265,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 100671,
+    "title": "Packaged",
+    "rank": 21,
+    "score": 132,
+    "producer": [
+      "kz"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/VmP7KGD65y4/hqdefault.jpg",
+    "publishDate": "2007-09-22T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1111376",
+    "duration": 163,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 5839,
+    "title": "白の季節",
+    "rank": 22,
+    "score": 131,
+    "producer": [
+      "ゆうゆ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/GGn_mvSl9IU/hqdefault.jpg",
+    "publishDate": "2007-11-29T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1646686",
+    "duration": 237,
+    "max_bpm": 152.0,
+    "min_bpm": 152.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 3018,
+    "title": "ほんとは分かってる",
+    "rank": 23,
+    "score": 113,
+    "producer": [
+      "フナコシP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/1dB8in_QRrw/hqdefault.jpg",
+    "publishDate": "2007-12-16T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1789851",
+    "duration": 217,
+    "max_bpm": 130.0,
+    "min_bpm": 130.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 11767,
+    "title": "コンビニ",
+    "rank": 24,
+    "score": 111,
+    "producer": [
+      "cokesi"
+    ],
+    "vocal": [
+      "初音ミク",
+      "Speak & Spell"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/4XBO1do6ylU/hqdefault.jpg",
+    "publishDate": "2007-12-30T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1908098",
+    "duration": 265,
+    "max_bpm": 150.0,
+    "min_bpm": 150.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 5349,
+    "title": "きみをわすれない",
+    "rank": 25,
+    "score": 79,
+    "producer": [
+      "ryo"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LRkiAE9ATWQ/hqdefault.jpg",
+    "publishDate": "2007-11-30T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1656992",
+    "duration": 325,
+    "max_bpm": 90.0,
+    "min_bpm": 90.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 730922,
+    "title": "星のカケラ",
+    "rank": 26,
+    "score": 79,
+    "producer": [
+      "平沢栄司"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/HeIwuwSaw4s/hqdefault.jpg",
+    "publishDate": "2007-08-17T00:00:00Z",
+    "year": 2007,
+    "duration": 52,
+    "max_bpm": 109.0,
+    "min_bpm": 109.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 278377,
+    "title": "みくみく菌にご注意♪",
+    "rank": 27,
+    "score": 77,
+    "producer": [
+      "はやや"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "http://nicovideo.cdn.nimg.jp/thumbnails/1426337/1426337",
+    "publishDate": "2007-11-02T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1426337",
+    "duration": 101,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 249466,
+    "title": "恋スルVOC@LOID",
+    "rank": 28,
+    "score": 76,
+    "producer": [
+      "OSTER project"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/EPvD4awhPmQ/hqdefault.jpg",
+    "publishDate": "2007-09-13T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1049371",
+    "duration": 299,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 5238,
+    "title": "PICO＠LUV (☆彡とvとAIのウタ。)",
+    "rank": 29,
+    "score": 76,
+    "producer": [
+      "sasakure.UK"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/dd1aBvsqZ4k/hqdefault.jpg",
+    "publishDate": "2007-12-28T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1885027",
+    "duration": 154,
+    "max_bpm": 105.0,
+    "min_bpm": 105.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 10505,
+    "title": "氷結のディスコ",
+    "rank": 30,
+    "score": 75,
+    "producer": [
+      "kiichi"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/TJYrAQ-wRKw/hqdefault.jpg",
+    "publishDate": "2007-12-23T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1845377",
+    "youtube_id": "TJYrAQ-wRKw",
+    "duration": 261,
+    "max_bpm": 143.0,
+    "min_bpm": 143.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 19120,
+    "title": "Forgotten...",
+    "rank": 31,
+    "score": 74,
+    "producer": [
+      "オレP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/L_5zlhrjcCc/hqdefault.jpg",
+    "publishDate": "2007-12-13T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1762073",
+    "duration": 375,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 160826,
+    "title": "R-Side",
+    "rank": 32,
+    "score": 73,
+    "producer": [
+      "Unknown producer(s)"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/HjSag1mPRVY/hqdefault.jpg",
+    "publishDate": "2007-12-18T00:00:00Z",
+    "year": 2007,
+    "duration": 62,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 10517,
+    "title": "Miktronica",
+    "rank": 33,
+    "score": 72,
+    "producer": [
+      "kiichi"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/GrlJ5TSGDrQ/hqdefault.jpg",
+    "publishDate": "2007-11-29T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1652213",
+    "youtube_id": "GrlJ5TSGDrQ",
+    "duration": 236,
+    "max_bpm": 116.0,
+    "min_bpm": 116.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 1541,
+    "title": "初音ミクの暴走",
+    "rank": 34,
+    "score": 69,
+    "producer": [
+      "cosMo@暴走P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/pgO68nhQI5w/hqdefault.jpg",
+    "publishDate": "2007-10-22T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1342044",
+    "duration": 97,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 18563,
+    "title": "The Thought to Tell",
+    "rank": 35,
+    "score": 68,
+    "producer": [
+      "shu-t"
+    ],
+    "vocal": [
+      "MEIKO"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/gz_T4ARGli0/hqdefault.jpg",
+    "publishDate": "2007-11-29T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1651965",
+    "youtube_id": "gz_T4ARGli0",
+    "duration": 459,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 7385,
+    "title": "ピンクスパイダー",
+    "rank": 36,
+    "score": 63,
+    "producer": [
+      "トラボルタ"
+    ],
+    "vocal": [
+      "鏡音リン",
+      "鏡音レン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/teIV6LvY0L8/hqdefault.jpg",
+    "publishDate": "2007-12-30T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1905453",
+    "youtube_id": "teIV6LvY0L8",
+    "duration": 222,
+    "max_bpm": 100.0,
+    "min_bpm": 100.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2436,
+    "title": "椛",
+    "rank": 37,
+    "score": 63,
+    "producer": [
+      "かじゅきP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/vvxjgxdTSAc/hqdefault.jpg",
+    "publishDate": "2007-10-21T00:00:00Z",
+    "year": 2007,
+    "youtube_id": "vvxjgxdTSAc",
+    "niconico_id": "sm1327130",
+    "duration": 240,
+    "max_bpm": 119.0,
+    "min_bpm": 119.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2434,
+    "title": "シューティング☆スター",
+    "rank": 38,
+    "score": 62,
+    "producer": [
+      "かじゅきP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/W7nXRNSJMoE/hqdefault.jpg",
+    "publishDate": "2007-09-23T00:00:00Z",
+    "year": 2007,
+    "youtube_id": "W7nXRNSJMoE",
+    "niconico_id": "sm1120232",
+    "duration": 197,
+    "max_bpm": 130.0,
+    "min_bpm": 130.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 2431,
+    "title": "Anthem",
+    "rank": 39,
+    "score": 58,
+    "producer": [
+      "kz"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LqYeYzKA4c4/hqdefault.jpg",
+    "publishDate": "2007-12-31T00:00:00Z",
+    "year": 2007,
+    "youtube_id": "LqYeYzKA4c4",
+    "duration": 252,
+    "max_bpm": 125.0,
+    "min_bpm": 125.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 608419,
+    "title": "エイリアン　―他の誰かになりたい―",
+    "rank": 40,
+    "score": 57,
+    "producer": [
+      "万年青"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/_UEtZd6OK9I/hqdefault.jpg",
+    "publishDate": "2007-12-11T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1750731",
+    "youtube_id": "_UEtZd6OK9I",
+    "duration": 251,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 3738,
+    "title": "Dragoon",
+    "rank": 41,
+    "score": 57,
+    "producer": [
+      "Clean Tears"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/wmvL6lBoe2U/hqdefault.jpg",
+    "publishDate": "2007-11-14T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1526931",
+    "duration": 287,
+    "max_bpm": 135.0,
+    "min_bpm": 135.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 233756,
+    "title": "ウチのミクが壊れて、エロくてバカになっちゃったよ。",
+    "rank": 42,
+    "score": 57,
+    "producer": [
+      "sequence_wizerd"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/2FoALACzvFE/hqdefault.jpg",
+    "publishDate": "2007-10-21T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1329614",
+    "duration": 106,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 33407,
+    "title": "逆襲のMEIKO",
+    "rank": 43,
+    "score": 56,
+    "producer": [
+      "BingoBongoP"
+    ],
+    "vocal": [
+      "MEIKO"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/z5ioz7i6inc/hqdefault.jpg",
+    "publishDate": "2007-09-30T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1171660",
+    "youtube_id": "z5ioz7i6inc",
+    "duration": 294,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 295858,
+    "title": "SING＆SMILE",
+    "rank": 44,
+    "score": 51,
+    "producer": [
+      "Re:nG"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://nicovideo.cdn.nimg.jp/thumbnails/1567942/1567942",
+    "publishDate": "2007-11-19T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1567942",
+    "duration": 109,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 95876,
+    "title": "Palila",
+    "rank": 45,
+    "score": 48,
+    "producer": [
+      "Kagem"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/XTioNFW8Vzc/hqdefault.jpg",
+    "publishDate": "2007-12-29T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1893715",
+    "duration": 121,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 8228,
+    "title": "月花ノ姫歌",
+    "rank": 46,
+    "score": 48,
+    "producer": [
+      "ちえ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/f42KnYrQuQw/hqdefault.jpg",
+    "publishDate": "2007-12-26T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1876850",
+    "duration": 205,
+    "max_bpm": 152.0,
+    "min_bpm": 152.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 5354,
+    "title": "つないだ手",
+    "rank": 47,
+    "score": 46,
+    "producer": [
+      "mikuru396"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/HvHPWNApnXw/hqdefault.jpg",
+    "publishDate": "2007-12-24T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1856176",
+    "duration": 407,
+    "max_bpm": 162.0,
+    "min_bpm": 162.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 90446,
+    "title": "電気羊の夢",
+    "rank": 48,
+    "score": 46,
+    "producer": [
+      "kiichi"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/wyTrS_Qej_Q/hqdefault.jpg",
+    "publishDate": "2007-12-11T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1747513",
+    "youtube_id": "wyTrS_Qej_Q",
+    "duration": 293,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 5269,
+    "title": "てむてららる ちょむちょめぷ",
+    "rank": 49,
+    "score": 44,
+    "producer": [
+      "daniwell"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ev3Nin1-Lok/hqdefault.jpg",
+    "publishDate": "2007-12-17T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1796373",
+    "duration": 318,
+    "max_bpm": 140.0,
+    "min_bpm": 140.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 549189,
+    "title": "ガチャガチャきゅ～と・ふぃぎゅ@メイト",
+    "rank": 50,
+    "score": 44,
+    "producer": [
+      "柏森進"
+    ],
+    "vocal": [
+      "み～こ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/d1qILv7Jp98/hqdefault.jpg",
+    "publishDate": "2007-04-27T00:00:00Z",
+    "year": 2007,
+    "youtube_id": "Jb99A-QnBMg",
+    "duration": 93,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 56716,
+    "title": "Haruna",
+    "rank": 51,
+    "score": 44,
+    "producer": [
+      "haruna808"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ZUFFZ9mjPnM/hqdefault.jpg",
+    "publishDate": "2007-10-08T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1236371",
+    "duration": 230,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 99723,
+    "title": "LOVE-C＠LL B∀CK",
+    "rank": 52,
+    "score": 43,
+    "producer": [
+      "爆音P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/XcqHm6twGtQ/hqdefault.jpg",
+    "publishDate": "2007-09-18T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1087309",
+    "youtube_id": "XcqHm6twGtQ",
+    "duration": 283,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 1439,
+    "title": "桜のような恋でした",
+    "rank": 53,
+    "score": 43,
+    "producer": [
+      "samfree"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/iiXcHeTskv4/hqdefault.jpg",
+    "publishDate": "2007-12-13T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1766090",
+    "duration": 280,
+    "max_bpm": 83.0,
+    "min_bpm": 83.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 224639,
+    "title": "リンリンシグナル",
+    "rank": 54,
+    "score": 42,
+    "producer": [
+      "Dios/シグナルP"
+    ],
+    "vocal": [
+      "鏡音リン",
+      "鏡音レン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/jNwqYEVPbAY/hqdefault.jpg",
+    "publishDate": "2007-12-27T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1881448",
+    "youtube_id": "jNwqYEVPbAY",
+    "duration": 103,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 242801,
+    "title": "P@r@dox Love (Bomb Classic club mix)",
+    "rank": 55,
+    "score": 42,
+    "producer": [
+      "爆音P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/iOhmrwdXKjE/hqdefault.jpg",
+    "publishDate": "2007-09-02T00:00:00Z",
+    "year": 2007,
+    "youtube_id": "iOhmrwdXKjE",
+    "niconico_id": "sm1889932",
+    "duration": 283,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 183706,
+    "title": "pops",
+    "rank": 56,
+    "score": 40,
+    "producer": [
+      "平沢栄司"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/MU0P8bsa9eQ/hqdefault.jpg",
+    "publishDate": "2007-08-28T00:00:00Z",
+    "year": 2007,
+    "youtube_id": "MU0P8bsa9eQ",
+    "duration": 68,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 9019,
+    "title": "箱入り娘",
+    "rank": 57,
+    "score": 40,
+    "producer": [
+      "しばやん"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/_-cmKDP8lno/hqdefault.jpg",
+    "publishDate": "2007-12-29T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm2076266",
+    "youtube_id": "_-cmKDP8lno",
+    "duration": 218,
+    "max_bpm": 170.0,
+    "min_bpm": 170.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 33098,
+    "title": "リンリンリンってしてくりん",
+    "rank": 58,
+    "score": 39,
+    "producer": [
+      "ジェバンニP"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/RZQXT-vEo3A/hqdefault.jpg",
+    "publishDate": "2007-12-28T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1880255",
+    "youtube_id": "RZQXT-vEo3A",
+    "duration": 112,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 33685,
+    "title": "嘘ついてるの",
+    "rank": 59,
+    "score": 39,
+    "producer": [
+      "フナコシP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/qgA5E3F7gEY/hqdefault.jpg",
+    "publishDate": "2007-11-12T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1518089",
+    "duration": 259,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 19075,
+    "title": "no_limit",
+    "rank": 60,
+    "score": 39,
+    "producer": [
+      "hazyP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/T07DN1KvOiU/hqdefault.jpg",
+    "publishDate": "2007-11-02T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1431355",
+    "duration": 158,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 9833,
+    "title": "おしえて!だぁりん",
+    "rank": 61,
+    "score": 38,
+    "producer": [
+      "ソレナンテP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/iaZYvoVuBL4/hqdefault.jpg",
+    "publishDate": "2007-09-19T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1091180",
+    "duration": 119,
+    "max_bpm": 150.0,
+    "min_bpm": 150.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 626098,
+    "title": "I'm a dreamer. ～Virtual Live Concert～",
+    "rank": 62,
+    "score": 38,
+    "producer": [
+      "HT"
+    ],
+    "vocal": [
+      "MEIKO"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/umylfbA9Qsw/hqdefault.jpg",
+    "publishDate": "2007-07-17T00:00:00Z",
+    "year": 2007,
+    "duration": 239,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 5546,
+    "title": "おやすみのうた ",
+    "rank": 63,
+    "score": 37,
+    "producer": [
+      "OSTER project"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/22OsKkQRT4o/hqdefault.jpg",
+    "publishDate": "2007-11-01T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1424947",
+    "youtube_id": "22OsKkQRT4o",
+    "duration": 215,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 9277,
+    "title": "Voice",
+    "rank": 64,
+    "score": 35,
+    "producer": [
+      "19's Sound Factory"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/i73S8xesi3w/hqdefault.jpg",
+    "publishDate": "2007-12-26T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1871197",
+    "duration": 237,
+    "max_bpm": 90.0,
+    "min_bpm": 90.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 228685,
+    "title": "初音ミクに自作テクノ？テクノポップ？",
+    "rank": 65,
+    "score": 34,
+    "producer": [
+      "マチゲリータ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/cDS1RUVxHLg/hqdefault.jpg",
+    "publishDate": "2007-09-20T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1100254",
+    "duration": 279,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 33233,
+    "title": "バーボンハウスへようこそ",
+    "rank": 66,
+    "score": 33,
+    "producer": [
+      "GonGoss"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LpPhq0pDV6M/hqdefault.jpg",
+    "publishDate": "2007-12-28T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1886501",
+    "youtube_id": "LpPhq0pDV6M",
+    "duration": 221,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 7582,
+    "title": "アド・アストラ",
+    "rank": 67,
+    "score": 33,
+    "producer": [
+      "うたたP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Rw4OgY1AHZQ/hqdefault.jpg",
+    "publishDate": "2007-12-18T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1805485",
+    "duration": 538,
+    "max_bpm": 142.0,
+    "min_bpm": 142.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 13886,
+    "title": "アクリル",
+    "rank": 68,
+    "score": 32,
+    "producer": [
+      "sansuiP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LlXODhRxUA8/hqdefault.jpg",
+    "publishDate": "2007-12-07T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1712229",
+    "duration": 185,
+    "max_bpm": 120.0,
+    "min_bpm": 120.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 183705,
+    "title": "かくれんぼ",
+    "rank": 69,
+    "score": 32,
+    "producer": [
+      "クロキヨースケ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/02qT9MZux0U/hqdefault.jpg",
+    "publishDate": "2007-08-24T00:00:00Z",
+    "year": 2007,
+    "youtube_id": "02qT9MZux0U",
+    "duration": 124,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 19063,
+    "title": "呪いの世界",
+    "rank": 70,
+    "score": 31,
+    "producer": [
+      "コーホーP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LduLbMVubQo/hqdefault.jpg",
+    "publishDate": "2007-11-03T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1435028",
+    "duration": 131,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 483091,
+    "title": "続・既成事実",
+    "rank": 71,
+    "score": 30,
+    "producer": [
+      "デッドボールP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/RmLAL5RYljc/hqdefault.jpg",
+    "publishDate": "2007-12-23T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1849905",
+    "duration": 244,
+    "max_bpm": 86.0,
+    "min_bpm": 86.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 6485,
+    "title": "Chocolate☆Magic -ドキドキ大作戦-",
+    "rank": 72,
+    "score": 30,
+    "producer": [
+      "OSTER project"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ASEi_aARYaU/hqdefault.jpg",
+    "publishDate": "2007-09-26T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1142881",
+    "duration": 118,
+    "max_bpm": 119.0,
+    "min_bpm": 119.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 7838,
+    "title": "ミクたんのテーマ",
+    "rank": 73,
+    "score": 30,
+    "producer": [
+      "OSTER project"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ryOwCXsk4w8/hqdefault.jpg",
+    "publishDate": "2007-09-17T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1080789",
+    "duration": 21,
+    "max_bpm": 120.0,
+    "min_bpm": 120.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 301379,
+    "title": "桜の季節 short.ver",
+    "rank": 74,
+    "score": 29,
+    "producer": [
+      "ゆうゆ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://nicovideo.cdn.nimg.jp/thumbnails/1396971/1396971",
+    "publishDate": "2007-10-28T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1396971",
+    "duration": 121,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 98174,
+    "title": "Frogging Dance",
+    "rank": 75,
+    "score": 29,
+    "producer": [
+      "鼻毛P"
+    ],
+    "vocal": [
+      "初音ミク",
+      "KAITO"
+    ],
+    "thumbnail": "https://nicovideo.cdn.nimg.jp/thumbnails/1771019/1771019",
+    "publishDate": "2007-12-14T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1771019",
+    "duration": 243,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 9451,
+    "title": "Tender Wind",
+    "rank": 76,
+    "score": 29,
+    "producer": [
+      "samfree"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LzTGqVTyCOs/hqdefault.jpg",
+    "publishDate": "2007-11-30T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1654618",
+    "duration": 113,
+    "max_bpm": 136.0,
+    "min_bpm": 136.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 5817,
+    "title": "Shooting Star Prologue",
+    "rank": 77,
+    "score": 28,
+    "producer": [
+      "SOSOSO"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/8LOOk5EX-RE/hqdefault.jpg",
+    "publishDate": "2007-11-28T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1642994",
+    "youtube_id": "8LOOk5EX-RE",
+    "duration": 253,
+    "max_bpm": 111.0,
+    "min_bpm": 111.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 9033,
+    "title": "初音ミクのうた",
+    "rank": 78,
+    "score": 28,
+    "producer": [
+      "だいすけP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/oddxw-h4EoE/hqdefault.jpg",
+    "publishDate": "2007-11-22T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1589380",
+    "duration": 260,
+    "max_bpm": 120.0,
+    "min_bpm": 120.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 19064,
+    "title": "闇の唄",
+    "rank": 79,
+    "score": 28,
+    "producer": [
+      "コーホーP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Dk6ewUugUcU/hqdefault.jpg",
+    "publishDate": "2007-11-03T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1441494",
+    "duration": 228,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 60086,
+    "title": "Ｐ．Ｍ．Ｍ．Ｒ　～pretty missile miku rockets～",
+    "rank": 80,
+    "score": 28,
+    "producer": [
+      "ちゃぁ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/vJ-2Iaoh2lY/hqdefault.jpg",
+    "publishDate": "2007-10-04T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1203942",
+    "duration": 220,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 611409,
+    "title": "自己責任のうた",
+    "rank": 81,
+    "score": 26,
+    "producer": [
+      "万年青"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/DqjZgqiLL7o/hqdefault.jpg",
+    "publishDate": "2007-12-28T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1881791",
+    "youtube_id": "DqjZgqiLL7o",
+    "duration": 181,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 9453,
+    "title": "CHAIN",
+    "rank": 82,
+    "score": 26,
+    "producer": [
+      "samfree"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/WEE818LgIMk/hqdefault.jpg",
+    "publishDate": "2007-12-26T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1877308",
+    "duration": 301,
+    "max_bpm": 172.0,
+    "min_bpm": 172.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 18541,
+    "title": "EX-GIRL",
+    "rank": 83,
+    "score": 26,
+    "producer": [
+      "くちばしP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/rDSwy9yechw/hqdefault.jpg",
+    "publishDate": "2007-12-30T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1904506",
+    "youtube_id": "rDSwy9yechw",
+    "duration": 209,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 7842,
+    "title": "恋愛ボーカロイド",
+    "rank": 84,
+    "score": 26,
+    "producer": [
+      "Dog tails"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/GeoAE6hplOU/hqdefault.jpg",
+    "publishDate": "2007-09-25T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1142180",
+    "duration": 256,
+    "max_bpm": 134.0,
+    "min_bpm": 134.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 210973,
+    "title": "伝えたいきもち",
+    "rank": 85,
+    "score": 26,
+    "producer": [
+      "ぽこたんP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/YMBhas8dBBQ/hqdefault.jpg",
+    "publishDate": "2007-09-29T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1162860",
+    "duration": 250,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 682872,
+    "title": "もってけ！セーラーふく",
+    "rank": 86,
+    "score": 26,
+    "producer": [
+      "神前暁"
+    ],
+    "vocal": [],
+    "thumbnail": "https://i1.ytimg.com/vi/Z76CwMfAGj0/hqdefault.jpg",
+    "publishDate": "2007-05-23T00:00:00Z",
+    "year": 2007,
+    "youtube_id": "lAaU7EO_8AA",
+    "duration": 254,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 2697,
+    "title": "色の無い街",
+    "rank": 87,
+    "score": 25,
+    "producer": [
+      "OzaShin"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/TsXowl76WGo/hqdefault.jpg",
+    "publishDate": "2007-12-03T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1681054",
+    "duration": 227,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 108949,
+    "title": "同じように",
+    "rank": 88,
+    "score": 24,
+    "producer": [
+      "hatiku",
+      "IGASIO"
+    ],
+    "vocal": [
+      "初音ミク",
+      "KAITO"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/hOUzz61W-2s/hqdefault.jpg",
+    "publishDate": "2007-12-24T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1853527",
+    "duration": 253,
+    "max_bpm": 117.0,
+    "min_bpm": 117.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 101518,
+    "title": "護法少女ソワカちゃん",
+    "rank": 89,
+    "score": 24,
+    "producer": [
+      "kihirohito"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/KtZllWfwITs/hqdefault.jpg",
+    "publishDate": "2007-10-08T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1235394",
+    "youtube_id": "KtZllWfwITs",
+    "duration": 190,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 19070,
+    "title": "御楽シミ界",
+    "rank": 90,
+    "score": 23,
+    "producer": [
+      "コーホーP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Oz_4U3tQkLo/hqdefault.jpg",
+    "publishDate": "2007-12-30T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1906411",
+    "duration": 311,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 60090,
+    "title": "いやな歌",
+    "rank": 91,
+    "score": 23,
+    "producer": [
+      "ちゃぁ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/wRQQJjqimgY/hqdefault.jpg",
+    "publishDate": "2007-11-30T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1659233",
+    "duration": 161,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 588460,
+    "title": "卑怯戦隊うろたんだー",
+    "rank": 92,
+    "score": 23,
+    "producer": [
+      "シンP"
+    ],
+    "vocal": [
+      "KAITO",
+      "MEIKO",
+      "初音ミク"
+    ],
+    "thumbnail": "https://nicovideo.cdn.nimg.jp/thumbnails/1600705/1600705",
+    "publishDate": "2007-11-23T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1600705",
+    "duration": 269,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 5816,
+    "title": "あなたがいるから -Monitor of Love-",
+    "rank": 93,
+    "score": 22,
+    "producer": [
+      "SOSOSO"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/uXe01Rl7u-8/hqdefault.jpg",
+    "publishDate": "2007-11-20T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1577502",
+    "youtube_id": "uXe01Rl7u-8",
+    "duration": 293,
+    "max_bpm": 110.0,
+    "min_bpm": 110.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 160828,
+    "title": "チマミレア",
+    "rank": 94,
+    "score": 22,
+    "producer": [
+      "sansuiP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/MURgiYSDwE0/hqdefault.jpg",
+    "publishDate": "2007-12-01T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1667256",
+    "duration": 188,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 597934,
+    "title": "Daybreak",
+    "rank": 95,
+    "score": 22,
+    "producer": [
+      "samfree"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://nicovideo.cdn.nimg.jp/thumbnails/1651267/1651267",
+    "publishDate": "2007-11-29T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1651267",
+    "duration": 116,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 526576,
+    "title": "Exclusive Message",
+    "rank": 96,
+    "score": 22,
+    "producer": [
+      "MOONRIYA"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/dWF96iJEz8E/hqdefault.jpg",
+    "publishDate": "2007-09-01T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1435851",
+    "duration": 293,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 292307,
+    "title": "既成事実 -暫定版-",
+    "rank": 97,
+    "score": 21,
+    "producer": [
+      "デッドボールP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/KoRpNHdKyP8/hqdefault.jpg",
+    "publishDate": "2007-09-27T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1155685",
+    "duration": 96,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 19132,
+    "title": "Wingless Angel",
+    "rank": 98,
+    "score": 21,
+    "producer": [
+      "レンジャクP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/FduakHNAkVw/hqdefault.jpg",
+    "publishDate": "2007-11-01T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1419949",
+    "duration": 300,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 60089,
+    "title": "ミクイズム",
+    "rank": 99,
+    "score": 21,
+    "producer": [
+      "ちゃぁ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://nicovideo.cdn.nimg.jp/thumbnails/1453990/1453990",
+    "publishDate": "2007-11-05T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1453990",
+    "duration": 235,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 996,
+    "title": "アンドロイド Voc@loid ～I am not a robot～",
+    "rank": 100,
+    "score": 20,
+    "producer": [
+      "猫野こめっと"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/MyW3iIGJObY/hqdefault.jpg",
+    "publishDate": "2007-12-29T00:00:00Z",
+    "year": 2007,
+    "niconico_id": "sm1920032",
+    "duration": 217,
+    "max_bpm": 167.0,
+    "min_bpm": 167.0,
+    "bpm_source": "vocadb"
+  }
+]

@@ -1,0 +1,2149 @@
+[
+  {
+    "song_id": 15662,
+    "title": "ODDS&ENDS",
+    "rank": 1,
+    "score": 1724,
+    "producer": [
+      "ryo"
+    ],
+    "vocal": [
+      "初音ミク Append (Unknown)",
+      "Tia"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/iOFZKwv_LfA/hqdefault.jpg",
+    "publishDate": "2012-08-14T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "6OmwKZ9r07o",
+    "duration": 354,
+    "max_bpm": 192.0,
+    "min_bpm": 192.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 13351,
+    "title": "ありふれたせかいせいふく",
+    "rank": 2,
+    "score": 1598,
+    "producer": [
+      "ピノキオピー"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/8Z3TbMBfDM0/hqdefault.jpg",
+    "publishDate": "2012-06-18T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "zwMSLPpdhPw",
+    "niconico_id": "sm18131841",
+    "duration": 205,
+    "max_bpm": 150.0,
+    "min_bpm": 150.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 11219,
+    "title": "六兆年と一夜物語",
+    "rank": 3,
+    "score": 1484,
+    "producer": [
+      "kemu"
+    ],
+    "vocal": [
+      "IA"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Om3MTou2kPg/hqdefault.jpg",
+    "publishDate": "2012-04-11T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17520775",
+    "youtube_id": "XWD1SC-cRBA",
+    "duration": 221,
+    "max_bpm": 186.0,
+    "min_bpm": 186.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 13260,
+    "title": "こちら、幸福安心委員会です。",
+    "rank": 4,
+    "score": 1463,
+    "producer": [
+      "うたたP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/kzUmM-uQVOM/hqdefault.jpg",
+    "publishDate": "2012-06-15T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18100389",
+    "youtube_id": "T4MNOlqgROA",
+    "duration": 274,
+    "max_bpm": 128.0,
+    "min_bpm": 128.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 9032,
+    "title": "細菌汚染",
+    "rank": 5,
+    "score": 1076,
+    "producer": [
+      "かにみそP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/tktcOUi-x-A/hqdefault.jpg",
+    "publishDate": "2012-02-03T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm16866804",
+    "youtube_id": "AbRVk7lIhac",
+    "duration": 233,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 13086,
+    "title": "愛Dee",
+    "rank": 6,
+    "score": 1005,
+    "producer": [
+      "Mitchie M"
+    ],
+    "vocal": [
+      "初音ミク",
+      "巡音ルカ",
+      "初音ミク Append (Soft)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/8I0H1dXQxEo/hqdefault.jpg",
+    "publishDate": "2012-06-09T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18047788",
+    "youtube_id": "CudvA_ryyjY",
+    "duration": 287,
+    "max_bpm": 128.0,
+    "min_bpm": 128.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 17189,
+    "title": "脳漿炸裂ガール",
+    "rank": 7,
+    "score": 985,
+    "producer": [
+      "れるりり"
+    ],
+    "vocal": [
+      "GUMI",
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Ey_NHZNYTeE/hqdefault.jpg",
+    "publishDate": "2012-03-13T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19133907",
+    "youtube_id": "Ey_NHZNYTeE",
+    "duration": 191,
+    "max_bpm": 155.0,
+    "min_bpm": 155.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 18718,
+    "title": "ギガンティックO.T.N",
+    "rank": 8,
+    "score": 980,
+    "producer": [
+      "Giga"
+    ],
+    "vocal": [
+      "鏡音レン Append (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/uLqDlcT140Y/hqdefault.jpg",
+    "publishDate": "2012-12-08T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19532707",
+    "youtube_id": "3S2H8ekJrbU",
+    "duration": 202,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 8676,
+    "title": "とても痛い痛がりたい",
+    "rank": 9,
+    "score": 965,
+    "producer": [
+      "EZFG"
+    ],
+    "vocal": [
+      "VY2",
+      "VY1V3"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/O81HImHMASc/hqdefault.jpg",
+    "publishDate": "2012-01-09T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm16658127",
+    "duration": 196,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 16441,
+    "title": "WAVE",
+    "rank": 10,
+    "score": 876,
+    "producer": [
+      "niki"
+    ],
+    "vocal": [
+      "Lily"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Tjoq6bhKyHg/hqdefault.jpg",
+    "publishDate": "2012-09-22T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18945135",
+    "youtube_id": "Lv1OFPu1v0E",
+    "duration": 195,
+    "max_bpm": 130.0,
+    "min_bpm": 130.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 15785,
+    "title": "いーあるふぁんくらぶ",
+    "rank": 11,
+    "score": 855,
+    "producer": [
+      "みきとP"
+    ],
+    "vocal": [
+      "GUMI",
+      "鏡音リン",
+      "aka"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/1HLjnNEaD2A/hqdefault.jpg",
+    "publishDate": "2012-08-15T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18623327",
+    "youtube_id": "at91UAVFMUE",
+    "duration": 238,
+    "max_bpm": 145.0,
+    "min_bpm": 145.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 8682,
+    "title": "Bad ∞ End ∞ Night",
+    "rank": 12,
+    "score": 836,
+    "producer": [
+      "ひとしずくP",
+      "やま△"
+    ],
+    "vocal": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "KAITO",
+      "MEIKO",
+      "GUMI",
+      "神威がくぽ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/WDUA7z3703g/hqdefault.jpg",
+    "publishDate": "2012-01-15T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm16702635",
+    "youtube_id": "hMYZgovCW0s",
+    "duration": 253,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 18479,
+    "title": "独りんぼエンヴィー",
+    "rank": 13,
+    "score": 790,
+    "producer": [
+      "koyori"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/PXZmn1nf-7Q/hqdefault.jpg",
+    "publishDate": "2012-11-29T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19466301",
+    "youtube_id": "p5AprZsHRGw",
+    "duration": 202,
+    "max_bpm": 132.0,
+    "min_bpm": 132.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 17673,
+    "title": "威風堂々",
+    "rank": 14,
+    "score": 777,
+    "producer": [
+      "梅とら"
+    ],
+    "vocal": [
+      "IA",
+      "鏡音リン",
+      "初音ミク",
+      "巡音ルカ",
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/xGNQOqtGU_E/hqdefault.jpg",
+    "publishDate": "2012-10-29T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19233263",
+    "youtube_id": "xGNQOqtGU_E",
+    "duration": 200,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 14480,
+    "title": "39",
+    "rank": 15,
+    "score": 764,
+    "producer": [
+      "DECO*27",
+      "sasakure.UK"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ecU_uJRzhfk/hqdefault.jpg",
+    "publishDate": "2012-07-27T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "sbPUmI4rgsY",
+    "niconico_id": "1341499584",
+    "duration": 220,
+    "max_bpm": 172.0,
+    "min_bpm": 172.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 16061,
+    "title": "Sadistic.Music∞Factory",
+    "rank": 16,
+    "score": 739,
+    "producer": [
+      "cosMo@暴走P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/uhVqF55BRNM/hqdefault.jpg",
+    "publishDate": "2012-08-27T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18729289",
+    "duration": 162,
+    "max_bpm": 165.0,
+    "min_bpm": 165.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 10468,
+    "title": "馬鹿はアノマリーに憧れる",
+    "rank": 17,
+    "score": 719,
+    "producer": [
+      "鬱P"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/yT-N525Xzgo/hqdefault.jpg",
+    "publishDate": "2012-03-24T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17345186",
+    "youtube_id": "O6qCa31cQHg",
+    "duration": 265,
+    "max_bpm": 136.0,
+    "min_bpm": 136.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 15389,
+    "title": "ぽっかんカラー",
+    "rank": 18,
+    "score": 705,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "兎眠りおん"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/a-nTCawDhII/hqdefault.jpg",
+    "publishDate": "2012-01-11T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm16669743",
+    "youtube_id": "RWj1BV3oDR8",
+    "duration": 209,
+    "max_bpm": 140.0,
+    "min_bpm": 140.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 15047,
+    "title": "Weekender Girl",
+    "rank": 19,
+    "score": 700,
+    "producer": [
+      "kz",
+      "八王子P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/06d8SwcSm_Q/hqdefault.jpg",
+    "publishDate": "2012-08-23T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "VX2ev7YpKrM",
+    "duration": 212,
+    "max_bpm": 132.0,
+    "min_bpm": 132.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 11807,
+    "title": "セツナトリップ",
+    "rank": 20,
+    "score": 682,
+    "producer": [
+      "Last Note.",
+      "ラスノ",
+      "Last Note. T"
+    ],
+    "vocal": [
+      "V3 GUMI (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/EBd1dk0kLTs/hqdefault.jpg",
+    "publishDate": "2012-05-03T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17720979",
+    "youtube_id": "wHG9Nt_ZhXs",
+    "duration": 249,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 435103,
+    "title": "気取屋商売",
+    "rank": 21,
+    "score": 639,
+    "producer": [
+      "syudou"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LDTL7Rpqqi8/hqdefault.jpg",
+    "publishDate": "2012-08-12T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18596932",
+    "duration": 232,
+    "max_bpm": 162.0,
+    "min_bpm": 82.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 18841,
+    "title": "Reboot",
+    "rank": 22,
+    "score": 615,
+    "producer": [
+      "ジミーサムP"
+    ],
+    "vocal": [
+      "巡音ルカ",
+      "初音ミク",
+      "寒音ジミ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/_UpaQzCP8bY/hqdefault.jpg",
+    "publishDate": "2012-12-13T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19570813",
+    "youtube_id": "_UpaQzCP8bY",
+    "duration": 271,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 11593,
+    "title": "shake it！",
+    "rank": 23,
+    "score": 613,
+    "producer": [
+      "emon(Tes.)"
+    ],
+    "vocal": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/WxexMGe83No/hqdefault.jpg",
+    "publishDate": "2012-04-21T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17608134",
+    "youtube_id": "ePcZoyHpF1Q",
+    "duration": 240,
+    "max_bpm": 130.0,
+    "min_bpm": 130.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 19060,
+    "title": "システマティック・ラヴ",
+    "rank": 24,
+    "score": 593,
+    "producer": [
+      "かめりあ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/_JPm6z7F3Co/hqdefault.jpg",
+    "publishDate": "2012-12-20T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19626042",
+    "youtube_id": "_JPm6z7F3Co",
+    "duration": 300,
+    "max_bpm": 136.0,
+    "min_bpm": 136.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 9376,
+    "title": "二次元ドリームフィーバー",
+    "rank": 25,
+    "score": 586,
+    "producer": [
+      "PolyphonicBranch"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/o8l0SC84AVc/hqdefault.jpg",
+    "publishDate": "2012-02-14T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm16973327",
+    "youtube_id": "9g78-aa08Oc",
+    "duration": 198,
+    "max_bpm": 240.0,
+    "min_bpm": 180.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 86800,
+    "title": "イワシがつちからはえてくるんだ",
+    "rank": 26,
+    "score": 584,
+    "producer": [
+      "ころんば"
+    ],
+    "vocal": [
+      "重音テト",
+      "ころんば4号",
+      "Pumpking the Testloid",
+      "ネウマフ",
+      "草声ネム",
+      "未ていなんだ",
+      "カクロイッド ・サグアロ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/e_Qb1UP002c/hqdefault.jpg",
+    "publishDate": "2012-12-22T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19635778",
+    "duration": 170,
+    "max_bpm": 135.0,
+    "min_bpm": 135.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 9784,
+    "title": "トキヲ・ファンカ",
+    "rank": 27,
+    "score": 576,
+    "producer": [
+      "takamatt"
+    ],
+    "vocal": [
+      "V3 GUMI (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/bcLYdxMusHc/hqdefault.jpg",
+    "publishDate": "2012-02-05T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "6dUVy8viHf4",
+    "niconico_id": "sm20973557",
+    "duration": 344,
+    "max_bpm": 120.0,
+    "min_bpm": 120.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 9553,
+    "title": "アカツキアライヴァル",
+    "rank": 28,
+    "score": 566,
+    "producer": [
+      "Last Note.",
+      "ラスノ",
+      "Last Note. T"
+    ],
+    "vocal": [
+      "初音ミク",
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/m3VV0bahY08/hqdefault.jpg",
+    "publishDate": "2012-02-24T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17064620",
+    "youtube_id": "m3VV0bahY08",
+    "duration": 285,
+    "max_bpm": 125.0,
+    "min_bpm": 125.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 11502,
+    "title": "Assault Mirage",
+    "rank": 29,
+    "score": 561,
+    "producer": [
+      "Nhato",
+      "Taishi"
+    ],
+    "vocal": [
+      "IA",
+      "蒼姫ラピス",
+      "破壊音マイコ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/U06RFg9UGWI/hqdefault.jpg",
+    "publishDate": "2012-04-18T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17586462",
+    "duration": 206,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 17678,
+    "title": "しんでしまうとはなさけない！",
+    "rank": 30,
+    "score": 541,
+    "producer": [
+      "じーざすP"
+    ],
+    "vocal": [
+      "鏡音リン Append (Power)",
+      "鏡音レン Append (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/XZnmfDByGWU/hqdefault.jpg",
+    "publishDate": "2012-11-07T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm20331479",
+    "youtube_id": "CEVAB43UXxk",
+    "duration": 251,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 38255,
+    "title": "パレットには君がいっぱい",
+    "rank": 31,
+    "score": 531,
+    "producer": [
+      "椎名もた"
+    ],
+    "vocal": [
+      "初音ミク Append (Vivid)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/3F5n2KC6mkU/hqdefault.jpg",
+    "publishDate": "2012-11-01T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19254569",
+    "youtube_id": "Z152wNln2HA",
+    "duration": 218,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 14435,
+    "title": "吉原ラメント",
+    "rank": 32,
+    "score": 509,
+    "producer": [
+      "小山乃舞世",
+      "亜沙"
+    ],
+    "vocal": [
+      "重音テト"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/NKYqJ3UvjIk/hqdefault.jpg",
+    "publishDate": "2012-07-19T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "NKYqJ3UvjIk",
+    "niconico_id": "sm18395392",
+    "duration": 234,
+    "max_bpm": 96.0,
+    "min_bpm": 96.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 17832,
+    "title": "てんしょう　しょうてんしょう",
+    "rank": 33,
+    "score": 487,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/WhRBeW8IOgs/hqdefault.jpg",
+    "publishDate": "2012-11-08T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "usiYY3QLvbQ",
+    "niconico_id": "sm19307778",
+    "duration": 256,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 17602,
+    "title": "Party Junkie",
+    "rank": 34,
+    "score": 486,
+    "producer": [
+      "さつき が てんこもり"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/N0O1KQBhQSw/hqdefault.jpg",
+    "publishDate": "2012-10-31T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19251235",
+    "youtube_id": "DYFHiwKwt8k",
+    "duration": 268,
+    "max_bpm": 130.0,
+    "min_bpm": 130.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 15981,
+    "title": "Masked bitcH",
+    "rank": 35,
+    "score": 482,
+    "producer": [
+      "Giga"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/MdJCnnUV1mo/hqdefault.jpg",
+    "publishDate": "2012-08-22T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18684672",
+    "duration": 223,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 101264,
+    "title": "ワタシハダレ？",
+    "rank": 36,
+    "score": 482,
+    "producer": [
+      "本藤昇汰"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/DeOoyxIcT0Q/hqdefault.jpg",
+    "publishDate": "2012-03-29T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17390528",
+    "duration": 222,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 9194,
+    "title": "イカサマライフゲイム",
+    "rank": 37,
+    "score": 433,
+    "producer": [
+      "kemu"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/5Pbx04sT-sU/hqdefault.jpg",
+    "publishDate": "2012-02-08T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm16915126",
+    "youtube_id": "K7KrG-IUZVY",
+    "duration": 250,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 8290,
+    "title": "ゆめゆめ",
+    "rank": 38,
+    "score": 431,
+    "producer": [
+      "DECO*27"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/07r67gGbtLQ/hqdefault.jpg",
+    "publishDate": "2012-01-12T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "GHCZIh-AV_s",
+    "niconico_id": "so16679019",
+    "duration": 221,
+    "max_bpm": 160.0,
+    "min_bpm": 160.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 12754,
+    "title": "幸福な死を",
+    "rank": 39,
+    "score": 426,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/FaWZlXPwyKE/hqdefault.jpg",
+    "publishDate": "2012-05-30T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "30KzOS8QTLE",
+    "niconico_id": "sm17961470",
+    "duration": 286,
+    "max_bpm": 130.0,
+    "min_bpm": 130.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 8877,
+    "title": "塵塵呪詛",
+    "rank": 40,
+    "score": 418,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "IA"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/oYVLIB2Nnic/hqdefault.jpg",
+    "publishDate": "2012-01-27T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm16802077",
+    "youtube_id": "aSES5wsCuZo",
+    "duration": 226,
+    "max_bpm": 128.0,
+    "min_bpm": 128.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 13724,
+    "title": "Crazy ∞ nighT",
+    "rank": 41,
+    "score": 416,
+    "producer": [
+      "ひとしずくP",
+      "やま△"
+    ],
+    "vocal": [
+      "初音ミク",
+      "巡音ルカ",
+      "GUMI",
+      "神威がくぽ",
+      "鏡音リン",
+      "鏡音レン",
+      "KAITO",
+      "MEIKO"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/T-lcOKt8uas/hqdefault.jpg",
+    "publishDate": "2012-07-18T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "M7O11PAcAw4",
+    "niconico_id": "sm18382294",
+    "duration": 208,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 12518,
+    "title": "如月アテンション",
+    "rank": 42,
+    "score": 413,
+    "producer": [
+      "じん"
+    ],
+    "vocal": [
+      "IA"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/-y3BSoHOT9A/hqdefault.jpg",
+    "publishDate": "2012-05-26T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17930619",
+    "youtube_id": "x0494q7jdoM",
+    "duration": 245,
+    "max_bpm": 100.0,
+    "min_bpm": 100.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 16580,
+    "title": "ネガポジ＊コンティニューズ",
+    "rank": 43,
+    "score": 413,
+    "producer": [
+      "sasakure.UK"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/LdnlHz3qGrQ/hqdefault.jpg",
+    "publishDate": "2012-08-30T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "LdnlHz3qGrQ",
+    "duration": 191,
+    "max_bpm": 220.0,
+    "min_bpm": 220.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 15565,
+    "title": "マカロン",
+    "rank": 44,
+    "score": 403,
+    "producer": [
+      "ATOLS"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/nXqN519Z4Io/hqdefault.jpg",
+    "publishDate": "2012-08-10T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18579564",
+    "youtube_id": "DvdF__ETua8",
+    "duration": 197,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 14484,
+    "title": "チルドレンレコード",
+    "rank": 45,
+    "score": 402,
+    "producer": [
+      "じん"
+    ],
+    "vocal": [
+      "IA"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/8xR6zghZM1c/hqdefault.jpg",
+    "publishDate": "2012-07-21T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18406343",
+    "youtube_id": "8xR6zghZM1c",
+    "duration": 185,
+    "max_bpm": 104.0,
+    "min_bpm": 104.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 9734,
+    "title": "ジッタードール",
+    "rank": 46,
+    "score": 387,
+    "producer": [
+      "niki"
+    ],
+    "vocal": [
+      "Lily"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/tHYDGMt15dE/hqdefault.jpg",
+    "publishDate": "2012-02-25T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17072889",
+    "youtube_id": "uSORpQVu4gs",
+    "duration": 240,
+    "max_bpm": 180.0,
+    "min_bpm": 180.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 17196,
+    "title": "夕立のりぼん",
+    "rank": 47,
+    "score": 384,
+    "producer": [
+      "みきとP"
+    ],
+    "vocal": [
+      "MAYU"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/S-t2RgMpDvY/hqdefault.jpg",
+    "publishDate": "2012-11-07T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19302098",
+    "youtube_id": "u5NBCGyuXA4",
+    "duration": 228,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 18328,
+    "title": "嘘とぬいぐるみ",
+    "rank": 48,
+    "score": 384,
+    "producer": [
+      "Dixie Flatline"
+    ],
+    "vocal": [
+      "MAYU"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/BSXUz1RUE4g/hqdefault.jpg",
+    "publishDate": "2012-12-03T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19497806",
+    "youtube_id": "BSXUz1RUE4g",
+    "duration": 225,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 15691,
+    "title": "アマツキツネ",
+    "rank": 49,
+    "score": 382,
+    "producer": [
+      "まらしぃ"
+    ],
+    "vocal": [
+      "鏡音リン Append (Power)",
+      "けったろ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Fqz_s4sr-5M/hqdefault.jpg",
+    "publishDate": "2012-08-13T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18605244",
+    "youtube_id": "KWU_AsDv_cI",
+    "duration": 235,
+    "max_bpm": 190.0,
+    "min_bpm": 190.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 13615,
+    "title": "地球最後の告白を",
+    "rank": 50,
+    "score": 382,
+    "producer": [
+      "kemu"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/s8KBk8ZRH54/hqdefault.jpg",
+    "publishDate": "2012-06-26T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18198019",
+    "youtube_id": "SsyAsF9MAoQ",
+    "duration": 272,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 29524,
+    "title": "世界の淵で二人だけの舞踏会",
+    "rank": 51,
+    "score": 380,
+    "producer": [
+      "本藤昇汰"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/3LfnREutYPQ/hqdefault.jpg",
+    "publishDate": "2012-02-23T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17052573",
+    "duration": 226,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 16060,
+    "title": "永遠に幸せになる方法、見つけました。",
+    "rank": 52,
+    "score": 367,
+    "producer": [
+      "うたたP"
+    ],
+    "vocal": [
+      "初音ミク Append (Soft)",
+      "初音ミク Append (Solid)",
+      "初音ミク Append (Light)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ijI5Lkatfqk/hqdefault.jpg",
+    "publishDate": "2012-08-27T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18726752",
+    "youtube_id": "ijI5Lkatfqk",
+    "duration": 311,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 8601,
+    "title": "ドレミファロンド",
+    "rank": 53,
+    "score": 366,
+    "producer": [
+      "40mP"
+    ],
+    "vocal": [
+      "初音ミク",
+      "新社会人",
+      "シャノ",
+      "レミュー",
+      "伊東歌詞太郎",
+      "ちびた"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/bphS6_wayug/hqdefault.jpg",
+    "publishDate": "2012-01-17T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm16719809",
+    "youtube_id": "bphS6_wayug",
+    "duration": 200,
+    "max_bpm": 125.0,
+    "min_bpm": 125.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 14929,
+    "title": "夢のまにまに",
+    "rank": 54,
+    "score": 358,
+    "producer": [
+      "椎名もた"
+    ],
+    "vocal": [
+      "初音ミク Append (Sweet)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/yuD8aL0nE9A/hqdefault.jpg",
+    "publishDate": "2012-03-07T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18485900",
+    "youtube_id": "ImFO_oAtD8Y",
+    "duration": 298,
+    "max_bpm": 95.0,
+    "min_bpm": 95.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 18203,
+    "title": "チョコレイトオンナノコ",
+    "rank": 55,
+    "score": 353,
+    "producer": [
+      "鬱P"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/_GY-JgyxTBg/hqdefault.jpg",
+    "publishDate": "2012-12-19T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "c1JnIXwGyp0",
+    "duration": 243,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 12328,
+    "title": "そして君は月になった",
+    "rank": 56,
+    "score": 353,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/rbPsii3JukY/hqdefault.jpg",
+    "publishDate": "2012-04-18T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "3pa7im1exwU",
+    "niconico_id": "sm18184577",
+    "duration": 278,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 15394,
+    "title": "サマーアイドル",
+    "rank": 57,
+    "score": 348,
+    "producer": [
+      "OSTER project"
+    ],
+    "vocal": [
+      "初音ミク",
+      "鏡音リン",
+      "MEIKO",
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/kY6Xe4Au_sI/hqdefault.jpg",
+    "publishDate": "2012-08-08T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "9ob9IsFc8nI",
+    "niconico_id": "sm18562171",
+    "duration": 256,
+    "max_bpm": 180.0,
+    "min_bpm": 180.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 12476,
+    "title": "アイロニ",
+    "rank": 58,
+    "score": 342,
+    "producer": [
+      "すこっぷ"
+    ],
+    "vocal": [
+      "初音ミク Append (Soft)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/clPjNKWe6N0/hqdefault.jpg",
+    "publishDate": "2012-05-24T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17910036",
+    "youtube_id": "mvwXYYZhq6E",
+    "duration": 251,
+    "max_bpm": 90.0,
+    "min_bpm": 90.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 31244,
+    "title": "レコード・レド",
+    "rank": 59,
+    "score": 340,
+    "producer": [
+      "shr"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/wTQ5DBi0PpU/hqdefault.jpg",
+    "publishDate": "2012-04-20T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17598383",
+    "duration": 192,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 16589,
+    "title": "lllトゥルティンアンテナlll",
+    "rank": 60,
+    "score": 339,
+    "producer": [
+      "レタスP",
+      "Giga",
+      "おればななP"
+    ],
+    "vocal": [
+      "鏡音レン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/VfZOLgYpa6M/hqdefault.jpg",
+    "publishDate": "2012-09-25T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18972745",
+    "youtube_id": "dNvA0mPIO6g",
+    "duration": 227,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 18917,
+    "title": "ケッペキショウ",
+    "rank": 61,
+    "score": 332,
+    "producer": [
+      "すこっぷ"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/6kkSexCUzeA/hqdefault.jpg",
+    "publishDate": "2012-12-16T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19595505",
+    "youtube_id": "xPTzpXKy2ic",
+    "duration": 221,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 12908,
+    "title": "Reon",
+    "rank": 62,
+    "score": 324,
+    "producer": [
+      "ゆよゆっぺ"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/5DBrDD10Sdg/hqdefault.jpg",
+    "publishDate": "2012-06-04T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "5DBrDD10Sdg",
+    "niconico_id": "sm18006945",
+    "duration": 230,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 18641,
+    "title": "GLIDE",
+    "rank": 63,
+    "score": 310,
+    "producer": [
+      "niki"
+    ],
+    "vocal": [
+      "Lily"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/JhYUena5eTs/hqdefault.jpg",
+    "publishDate": "2012-12-05T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19511216",
+    "youtube_id": "wFHPCar3ESo",
+    "duration": 167,
+    "max_bpm": 130.0,
+    "min_bpm": 130.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 17492,
+    "title": "クサリ",
+    "rank": 64,
+    "score": 309,
+    "producer": [
+      "ミナツキトーカ"
+    ],
+    "vocal": [
+      "健音テイ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/2hj7q-_WViU/hqdefault.jpg",
+    "publishDate": "2012-11-03T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "2hj7q-_WViU",
+    "niconico_id": "sm20655926",
+    "duration": 346,
+    "max_bpm": 100.0,
+    "min_bpm": 98.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 17476,
+    "title": "キャラメルヘヴン",
+    "rank": 65,
+    "score": 308,
+    "producer": [
+      "Last Note."
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/auQyEWniIGA/hqdefault.jpg",
+    "publishDate": "2012-11-28T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm24725887",
+    "youtube_id": "LYS9m6C9ivw",
+    "duration": 244,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 18285,
+    "title": "一途な片思い、実らせたい小さな幸せ。",
+    "rank": 66,
+    "score": 308,
+    "producer": [
+      "うたたP"
+    ],
+    "vocal": [
+      "MAYU"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/P2eBHok71nA/hqdefault.jpg",
+    "publishDate": "2012-11-23T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "hcK7gbQvC-w",
+    "niconico_id": "sm19418883",
+    "duration": 251,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 15385,
+    "title": "赤ずきんの狼",
+    "rank": 67,
+    "score": 308,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ne3GcSQrNFQ/hqdefault.jpg",
+    "publishDate": "2012-08-11T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "ne3GcSQrNFQ",
+    "duration": 261,
+    "max_bpm": 100.0,
+    "min_bpm": 100.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 8900,
+    "title": "ネコミミアーカイブ",
+    "rank": 68,
+    "score": 306,
+    "producer": [
+      "糞田舎P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/7GxXhrePnA0/hqdefault.jpg",
+    "publishDate": "2012-01-28T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm16812983",
+    "youtube_id": "7GxXhrePnA0",
+    "duration": 209,
+    "max_bpm": 163.0,
+    "min_bpm": 163.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 13728,
+    "title": "再教育",
+    "rank": 69,
+    "score": 305,
+    "producer": [
+      "Neru"
+    ],
+    "vocal": [
+      "鏡音リン Append (Power)",
+      "鏡音レン Append (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/xauTD6nRMio/hqdefault.jpg",
+    "publishDate": "2012-08-01T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18783356",
+    "youtube_id": "kjXrI5i21YY",
+    "duration": 250,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 481736,
+    "title": "眠い眠い眠い",
+    "rank": 70,
+    "score": 304,
+    "producer": [
+      "syudou"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://tn.smilevideo.jp/smile?i=17301539",
+    "publishDate": "2012-03-20T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17301539",
+    "duration": 226,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 12322,
+    "title": "Strangers",
+    "rank": 71,
+    "score": 301,
+    "producer": [
+      "Heavenz"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/wgGD16NEArM/hqdefault.jpg",
+    "publishDate": "2012-04-18T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18307409",
+    "youtube_id": "iK9aGNuKmDQ",
+    "duration": 273,
+    "max_bpm": 186.0,
+    "min_bpm": 186.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 9976,
+    "title": "現実的論理主義者",
+    "rank": 72,
+    "score": 299,
+    "producer": [
+      "ゴボウメン"
+    ],
+    "vocal": [
+      "IA"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/FKGkbRmcjJw/hqdefault.jpg",
+    "publishDate": "2012-03-08T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17191781",
+    "youtube_id": "ZNlSvk_cw5M",
+    "duration": 269,
+    "max_bpm": 153.0,
+    "min_bpm": 153.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 8809,
+    "title": "心臓デモクラシー",
+    "rank": 73,
+    "score": 296,
+    "producer": [
+      "みきとP"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/tPo0LGsADCw/hqdefault.jpg",
+    "publishDate": "2012-01-23T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm16773398",
+    "youtube_id": "m-ZFn6HlIqo",
+    "duration": 231,
+    "max_bpm": 95.0,
+    "min_bpm": 95.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 416750,
+    "title": "please, DIE.",
+    "rank": 74,
+    "score": 290,
+    "producer": [
+      "tatsuro"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/8hlwxastXjE/hqdefault.jpg",
+    "publishDate": "2012-01-15T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm16705789",
+    "duration": 236,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 18323,
+    "title": "Love Logic",
+    "rank": 75,
+    "score": 283,
+    "producer": [
+      "daniwell"
+    ],
+    "vocal": [
+      "MAYU"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/-6oxY-quTOA/hqdefault.jpg",
+    "publishDate": "2012-12-05T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "4R-M2ErjtMw",
+    "niconico_id": "sm19643392",
+    "duration": 227,
+    "max_bpm": 184.0,
+    "min_bpm": 184.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 13960,
+    "title": "うたをうたうひと",
+    "rank": 76,
+    "score": 277,
+    "producer": [
+      "椎名もた"
+    ],
+    "vocal": [
+      "初音ミク Append (Sweet)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/eIHi3WTXwAo/hqdefault.jpg",
+    "publishDate": "2012-07-04T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18265164",
+    "youtube_id": "5nb966KZQB8",
+    "duration": 229,
+    "max_bpm": 100.0,
+    "min_bpm": 100.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 10042,
+    "title": "想像フォレスト",
+    "rank": 77,
+    "score": 276,
+    "producer": [
+      "じん"
+    ],
+    "vocal": [
+      "IA"
+    ],
+    "thumbnail": "https://nicovideo.cdn.nimg.jp/thumbnails/16846374/16846374",
+    "publishDate": "2012-01-31T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm16846374",
+    "duration": 252,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 10018,
+    "title": "paranoia",
+    "rank": 78,
+    "score": 274,
+    "producer": [
+      "つなまる"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/xxNuM4ZkFn8/hqdefault.jpg",
+    "publishDate": "2012-03-13T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17239967",
+    "youtube_id": "xxNuM4ZkFn8",
+    "duration": 231,
+    "max_bpm": 150.0,
+    "min_bpm": 150.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 12136,
+    "title": "カミサマネジマキ",
+    "rank": 79,
+    "score": 272,
+    "producer": [
+      "kemu"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/XMdIGSyFKCk/hqdefault.jpg",
+    "publishDate": "2012-04-28T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18511216",
+    "youtube_id": "iNFK8hvnlsg",
+    "duration": 225,
+    "max_bpm": 142.0,
+    "min_bpm": 142.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 16445,
+    "title": "テトテト☆インザワンダーナイト",
+    "rank": 80,
+    "score": 269,
+    "producer": [
+      "samfree"
+    ],
+    "vocal": [
+      "重音テト"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/eEqsfOMew6g/hqdefault.jpg",
+    "publishDate": "2012-10-10T00:00:00Z",
+    "year": 2012,
+    "duration": 209,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 15386,
+    "title": "君が死んでも許してあげるよ",
+    "rank": 81,
+    "score": 266,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ThOViq2fHqg/hqdefault.jpg",
+    "publishDate": "2012-08-11T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "kjZAY1g5IbI",
+    "niconico_id": "sm41684173",
+    "duration": 242,
+    "max_bpm": 137.0,
+    "min_bpm": 137.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 9424,
+    "title": "恋愛勇者",
+    "rank": 82,
+    "score": 263,
+    "producer": [
+      "Last Note.",
+      "Last Note. T",
+      "ラスノ"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/uJQDexvErwU/hqdefault.jpg",
+    "publishDate": "2012-01-20T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm16742993",
+    "youtube_id": "Dbs1dnyK5uk",
+    "duration": 271,
+    "max_bpm": 190.0,
+    "min_bpm": 190.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 18495,
+    "title": "放課後ストライド",
+    "rank": 83,
+    "score": 261,
+    "producer": [
+      "Last Note.",
+      "Last Note. T",
+      "ラスノ"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/KgM7mCrGbcY/hqdefault.jpg",
+    "publishDate": "2012-12-01T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19480453",
+    "youtube_id": "Pj-QQozEkd8",
+    "duration": 225,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 18847,
+    "title": "アイドルを咲かせ",
+    "rank": 84,
+    "score": 258,
+    "producer": [
+      "Mitchie M"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/9bnFEb3qrT0/hqdefault.jpg",
+    "publishDate": "2012-12-14T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "KbVFCe2p2HA",
+    "niconico_id": "sm19577010",
+    "duration": 238,
+    "max_bpm": 180.0,
+    "min_bpm": 180.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 13735,
+    "title": "magician's operation",
+    "rank": 85,
+    "score": 255,
+    "producer": [
+      "EZFG"
+    ],
+    "vocal": [
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/v_SaZ9nbGnU/hqdefault.jpg",
+    "publishDate": "2012-05-17T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17849759",
+    "youtube_id": "v_SaZ9nbGnU",
+    "duration": 203,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 8993,
+    "title": "淑女ベリィの作り方。",
+    "rank": 86,
+    "score": 248,
+    "producer": [
+      "マチゲリータ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/-TfSKvSZggs/hqdefault.jpg",
+    "publishDate": "2012-02-02T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "-TfSKvSZggs",
+    "niconico_id": "sm16852656",
+    "duration": 223,
+    "max_bpm": 140.0,
+    "min_bpm": 140.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 8945,
+    "title": "イアイア★ナイトオブデザイア",
+    "rank": 87,
+    "score": 246,
+    "producer": [
+      "samfree"
+    ],
+    "vocal": [
+      "IA"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/TVt92AWXJsU/hqdefault.jpg",
+    "publishDate": "2012-01-30T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm16829416",
+    "duration": 256,
+    "max_bpm": 162.0,
+    "min_bpm": 162.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 18320,
+    "title": "ぬいぐるみになりたい",
+    "rank": 88,
+    "score": 246,
+    "producer": [
+      "鬱P"
+    ],
+    "vocal": [
+      "MAYU"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/RpZT563FRW0/hqdefault.jpg",
+    "publishDate": "2012-12-05T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "RpZT563FRW0",
+    "duration": 276,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 203921,
+    "title": "on the rocks",
+    "rank": 89,
+    "score": 241,
+    "producer": [
+      "OSTER project"
+    ],
+    "vocal": [
+      "MEIKO Append (β)",
+      "KAITO Append Normal (β)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/W_CWcceCnHY/hqdefault.jpg",
+    "publishDate": "2012-03-08T00:00:00Z",
+    "year": 2012,
+    "duration": 263,
+    "max_bpm": 150.0,
+    "min_bpm": 150.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 18638,
+    "title": "仇返しシンドローム",
+    "rank": 90,
+    "score": 239,
+    "producer": [
+      "まふまふ"
+    ],
+    "vocal": [
+      "IA"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/6kjnqPnsYKY/hqdefault.jpg",
+    "publishDate": "2012-12-05T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19509983",
+    "duration": 183,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 105237,
+    "title": "おはヨーデル",
+    "rank": 91,
+    "score": 234,
+    "producer": [
+      "爆弾ポピー"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/IDsFMpfFW7k/hqdefault.jpg",
+    "publishDate": "2012-11-19T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm20286568",
+    "duration": 177,
+    "max_bpm": 150.0,
+    "min_bpm": 80.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 12300,
+    "title": "刹那プラス",
+    "rank": 92,
+    "score": 234,
+    "producer": [
+      "みきとP"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/S-o3MbJmYJc/hqdefault.jpg",
+    "publishDate": "2012-04-28T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17824282",
+    "youtube_id": "Kfuw3iiPbuA",
+    "duration": 241,
+    "max_bpm": 154.0,
+    "min_bpm": 154.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 14372,
+    "title": "モンキーダンスの洗脳術",
+    "rank": 93,
+    "score": 231,
+    "producer": [
+      "鬱P"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/cAc6YPTAf24/hqdefault.jpg",
+    "publishDate": "2012-07-17T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18376229",
+    "duration": 265,
+    "max_bpm": 140.0,
+    "min_bpm": 140.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 9947,
+    "title": "一心不乱",
+    "rank": 94,
+    "score": 230,
+    "producer": [
+      "梅とら"
+    ],
+    "vocal": [
+      "巡音ルカ",
+      "GUMI",
+      "初音ミク Append (Solid)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/GqUvxI-GE40/hqdefault.jpg",
+    "publishDate": "2012-03-03T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm17141425",
+    "duration": 199,
+    "max_bpm": 142.0,
+    "min_bpm": 142.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 10614,
+    "title": "コノハの世界事情",
+    "rank": 95,
+    "score": 230,
+    "producer": [
+      "じん"
+    ],
+    "vocal": [
+      "初音ミク",
+      "IA"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/8rqCABzT9Q8/hqdefault.jpg",
+    "publishDate": "2012-03-30T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "plQe6ixLG9Q",
+    "niconico_id": "sm17397763",
+    "duration": 185,
+    "max_bpm": 110.0,
+    "min_bpm": 110.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 14339,
+    "title": "Birthday Song for ミク",
+    "rank": 96,
+    "score": 228,
+    "producer": [
+      "Mitchie M"
+    ],
+    "vocal": [
+      "鏡音リン",
+      "鏡音レン",
+      "KAITO",
+      "MEIKO",
+      "巡音ルカ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/rmYU2ikxjpA/hqdefault.jpg",
+    "publishDate": "2012-07-20T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "rmYU2ikxjpA",
+    "niconico_id": "sm18396337",
+    "duration": 179,
+    "max_bpm": 105.0,
+    "min_bpm": 105.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 19058,
+    "title": "オレンジ",
+    "rank": 97,
+    "score": 225,
+    "producer": [
+      "トーマ"
+    ],
+    "vocal": [
+      "初音ミク Append (Sweet)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/QzKUlFczN-g/hqdefault.jpg",
+    "publishDate": "2012-12-20T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19625630",
+    "duration": 246,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 18921,
+    "title": "誰でもいいから付き合いたい",
+    "rank": 98,
+    "score": 222,
+    "producer": [
+      "卓球少年"
+    ],
+    "vocal": [
+      "鏡音レン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/eRqXpQD4rlw/hqdefault.jpg",
+    "publishDate": "2012-12-01T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm19480546",
+    "youtube_id": "QnvTJ5IoC5M",
+    "duration": 69,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 17472,
+    "title": "延命治療",
+    "rank": 99,
+    "score": 221,
+    "producer": [
+      "Neru"
+    ],
+    "vocal": [
+      "IA"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/8OpCkHWnSrA/hqdefault.jpg",
+    "publishDate": "2012-11-28T00:00:00Z",
+    "year": 2012,
+    "youtube_id": "shOtYRG8DlE",
+    "niconico_id": "sm19697286",
+    "duration": 211,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 16240,
+    "title": "ソレイユ -Soleil-",
+    "rank": 100,
+    "score": 221,
+    "producer": [
+      "トラボルタ"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/l-7C4ONbRlo/hqdefault.jpg",
+    "publishDate": "2012-09-11T00:00:00Z",
+    "year": 2012,
+    "niconico_id": "sm18857288",
+    "youtube_id": "6JpG5vGtf48",
+    "duration": 230,
+    "max_bpm": 67.0,
+    "min_bpm": 67.0,
+    "bpm_source": "vocadb"
+  }
+]

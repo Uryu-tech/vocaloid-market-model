@@ -12,12 +12,10 @@ def row_to_song(row):
         rank=row['rank'], 
         score=row['score'], 
         producer=row['producer'].split(';'), 
-        vocal=san_vocals(row['vocal']), 
-        duration=row['duration'], 
-        thumbnail_url=row['thumbnail'],
+        vocal=san_vocals(row['vocal']),  
+        audio_path=row['audio_path'],
+        thumbnail_path=row['thumbnail_path'],
         publish_date=pd.to_datetime(row['publishDate']),
-        niconico_id=row['niconico_id'],
-        youtube_id=row['youtube_id'],
         )    
     return song
 

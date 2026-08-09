@@ -1,0 +1,28 @@
+{
+  "run_at": "2026-08-06T19:34:33.434377+00:00",
+  "status": "OK",
+  "song_count": 100,
+  "issue_count": 0,
+  "inputs": {
+    "metadata_csv": "/workspace/data/master/metadata_master.csv",
+    "project_root": "/workspace",
+    "thumbnail_dir": "/workspace/data/raw/thumbnail/2007",
+    "audio_dir": "/workspace/data/raw/audio/2007",
+    "report_dir": "/workspace/outputs/media_validation/2007"
+  },
+  "settings": {
+    "year": 2007,
+    "expected_count": 100,
+    "min_thumbnail_bytes": 1024,
+    "min_audio_bytes": 10240,
+    "command_timeout": 120.0
+  },
+  "metadata_csv_sha256": "2bcffc34fd200a80ce6d04debc0eacd5eee405dab3f4083afe783a451b5cf2fa",
+  "software": {
+    "python": "3.12.13",
+    "Pillow": "12.3.0",
+    "ffprobe": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers",
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "issue_counts": {}
+}

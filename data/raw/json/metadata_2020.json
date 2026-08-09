@@ -1,0 +1,2167 @@
+[
+  {
+    "song_id": 288238,
+    "title": "ラグトレイン",
+    "rank": 1,
+    "score": 1818,
+    "producer": [
+      "稲葉曇"
+    ],
+    "vocal": [
+      "歌愛ユキ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/UnIhRpIT7nc/hqdefault.jpg",
+    "publishDate": "2020-07-16T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37198038",
+    "youtube_id": "rIfNbSk7kbE",
+    "duration": 251,
+    "max_bpm": 147.0,
+    "min_bpm": 147.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 271917,
+    "title": "ヴィラン",
+    "rank": 2,
+    "score": 867,
+    "producer": [
+      "てにをは"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/p9FJXfGHtDA/hqdefault.jpg",
+    "publishDate": "2020-02-07T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36332327",
+    "youtube_id": "8IoMbznF2OA",
+    "duration": 200,
+    "max_bpm": 202.0,
+    "min_bpm": 202.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 293286,
+    "title": "ダーリンダンス",
+    "rank": 3,
+    "score": 806,
+    "producer": [
+      "かいりきベア"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Rkrm5foi188/hqdefault.jpg",
+    "publishDate": "2020-08-30T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "b1zJC-bgBaQ",
+    "niconico_id": "sm37441963",
+    "duration": 208,
+    "max_bpm": 153.0,
+    "min_bpm": 153.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 290384,
+    "title": "KING",
+    "rank": 4,
+    "score": 690,
+    "producer": [
+      "Kanaria"
+    ],
+    "vocal": [
+      "V3 GUMI (English)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/cm-l2h6GB8Q/hqdefault.jpg",
+    "publishDate": "2020-08-02T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37287661",
+    "youtube_id": "JWT8vQ0PUIE",
+    "duration": 134,
+    "max_bpm": 166.0,
+    "min_bpm": 166.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 293881,
+    "title": "GETCHA!",
+    "rank": 5,
+    "score": 689,
+    "producer": [
+      "Giga",
+      "KIRA"
+    ],
+    "vocal": [
+      "初音ミク V3 (English)",
+      "V3 GUMI (English)",
+      "初音ミク V3 (Unknown)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/KRVFPPYcJUc/hqdefault.jpg",
+    "publishDate": "2020-09-03T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "6b_z2jrMbkU",
+    "niconico_id": "sm37467451",
+    "duration": 230,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 284993,
+    "title": "愛されなくても君がいる",
+    "rank": 6,
+    "score": 570,
+    "producer": [
+      "ピノキオピー"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ygY2qObZv24/hqdefault.jpg",
+    "publishDate": "2020-07-22T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "p5va3VZrkwE",
+    "niconico_id": "sm37223770",
+    "duration": 270,
+    "max_bpm": 150.0,
+    "min_bpm": 150.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 298528,
+    "title": "ラヴィット",
+    "rank": 7,
+    "score": 539,
+    "producer": [
+      "ピノキオピー"
+    ],
+    "vocal": [
+      "初音ミク V4X (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/--41OGPMurU/hqdefault.jpg",
+    "publishDate": "2020-10-16T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "esAaOVor-c0",
+    "niconico_id": "sm37674814",
+    "duration": 219,
+    "max_bpm": 145.0,
+    "min_bpm": 145.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 296597,
+    "title": "Ready Steady",
+    "rank": 8,
+    "score": 527,
+    "producer": [
+      "Giga"
+    ],
+    "vocal": [
+      "鏡音リン V4X (Power)",
+      "初音ミク V4X (Solid)",
+      "初音ミク V4X (Dark)",
+      "鏡音レン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/XAg1jDDG49Y/hqdefault.jpg",
+    "publishDate": "2020-09-30T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "Napi10U43q0",
+    "niconico_id": "sm37601066",
+    "duration": 211,
+    "max_bpm": 115.0,
+    "min_bpm": 115.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 276642,
+    "title": "potatoになっていく",
+    "rank": 9,
+    "score": 503,
+    "producer": [
+      "Neru"
+    ],
+    "vocal": [
+      "鏡音レン V4X (Power)",
+      "鏡音リン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Dun11cIEo9s/hqdefault.jpg",
+    "publishDate": "2020-03-30T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "tHPqJvV8RSs",
+    "niconico_id": "sm36594334",
+    "duration": 190,
+    "max_bpm": 116.0,
+    "min_bpm": 116.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 278267,
+    "title": "グッバイ宣言",
+    "rank": 10,
+    "score": 502,
+    "producer": [
+      "Chinozo"
+    ],
+    "vocal": [
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/dHXC_ahjtEE/hqdefault.jpg",
+    "publishDate": "2020-04-13T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36668789",
+    "youtube_id": "4dRcU7ulFpI",
+    "duration": 172,
+    "max_bpm": 170.0,
+    "min_bpm": 170.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 279848,
+    "title": "ボッカデラベリタ",
+    "rank": 11,
+    "score": 500,
+    "producer": [
+      "柊キライ"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/wp9Z2wZ-2bs/hqdefault.jpg",
+    "publishDate": "2020-04-26T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36731216",
+    "youtube_id": "Bi2NmoUIVsc",
+    "duration": 199,
+    "max_bpm": 170.0,
+    "min_bpm": 170.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 306287,
+    "title": "1000年生きてる",
+    "rank": 12,
+    "score": 498,
+    "producer": [
+      "いよわ"
+    ],
+    "vocal": [
+      "初音ミク",
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/3em-J9yYPAo/hqdefault.jpg",
+    "publishDate": "2020-12-11T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37944844",
+    "youtube_id": "oaM4Bc9eKMA",
+    "duration": 194,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 301147,
+    "title": "OGRE",
+    "rank": 13,
+    "score": 463,
+    "producer": [
+      "鬱P"
+    ],
+    "vocal": [
+      "初音ミク V4X (Original)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/N9-M-avUjO8/hqdefault.jpg",
+    "publishDate": "2020-11-06T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "86nHb1Erco0",
+    "niconico_id": "sm37777560",
+    "duration": 220,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 306251,
+    "title": "ラブカ？",
+    "rank": 14,
+    "score": 441,
+    "producer": [
+      "柊キライ"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/1Esz9ONM9X8/hqdefault.jpg",
+    "publishDate": "2020-12-11T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "Z8RoH_iR1M8",
+    "niconico_id": "sm37928776",
+    "duration": 186,
+    "max_bpm": 135.0,
+    "min_bpm": 120.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 290577,
+    "title": "ワーワーワールド",
+    "rank": 15,
+    "score": 430,
+    "producer": [
+      "Giga",
+      "Mitchie M"
+    ],
+    "vocal": [
+      "初音ミク",
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/okJ9Vk6owG8/hqdefault.jpg",
+    "publishDate": "2020-08-04T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "O-cDu6I-lws",
+    "niconico_id": "sm37301259",
+    "duration": 207,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 366767,
+    "title": "うっせぇわ",
+    "rank": 16,
+    "score": 397,
+    "producer": [
+      "syudou"
+    ],
+    "vocal": [
+      "Ado"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Qp3b-RXtz4w/hqdefault.jpg",
+    "publishDate": "2020-10-23T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "GtPLYvYeZ_4",
+    "niconico_id": "sm37761910",
+    "duration": 203,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 286106,
+    "title": "アイ情劣等生",
+    "rank": 17,
+    "score": 376,
+    "producer": [
+      "かいりきベア"
+    ],
+    "vocal": [
+      "鏡音リン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/eEuIHatfgkE/hqdefault.jpg",
+    "publishDate": "2020-06-27T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "gXf2l1BMmuk",
+    "niconico_id": "sm37081741",
+    "duration": 252,
+    "max_bpm": 199.0,
+    "min_bpm": 150.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 294035,
+    "title": "ネロイズム",
+    "rank": 18,
+    "score": 351,
+    "producer": [
+      "かいりきベア"
+    ],
+    "vocal": [
+      "鳴花ミコト"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/G9LXGvr7Nyc/hqdefault.jpg",
+    "publishDate": "2020-09-04T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "G9LXGvr7Nyc",
+    "niconico_id": "sm37467621",
+    "duration": 185,
+    "max_bpm": 184.0,
+    "min_bpm": 184.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 306270,
+    "title": "vivid",
+    "rank": 19,
+    "score": 350,
+    "producer": [
+      "ゆよゆっぺ",
+      "鬱P"
+    ],
+    "vocal": [
+      "初音ミク V4X (Dark)",
+      "巡音ルカ V4X (Soft)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/k48L7VD5Q5Q/hqdefault.jpg",
+    "publishDate": "2020-12-11T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37945176",
+    "youtube_id": "KwLY5_sGMLs",
+    "duration": 213,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 294412,
+    "title": "アイドル新鋭隊",
+    "rank": 20,
+    "score": 340,
+    "producer": [
+      "Mitchie M"
+    ],
+    "vocal": [
+      "MEIKO V3 (Unknown)",
+      "鏡音リン V4X (Unknown)",
+      "巡音ルカ V4X (Unknown)",
+      "初音ミク V3 (Unknown)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/4QL9tLfVFJg/hqdefault.jpg",
+    "publishDate": "2020-09-06T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "YP6XMr91nJ0",
+    "niconico_id": "sm37461424",
+    "duration": 234,
+    "max_bpm": 176.0,
+    "min_bpm": 176.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 299484,
+    "title": "ジャックポットサッドガール",
+    "rank": 21,
+    "score": 333,
+    "producer": [
+      "syudou"
+    ],
+    "vocal": [
+      "初音ミク Append (Soft)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/FxBdSFpA7SA/hqdefault.jpg",
+    "publishDate": "2020-10-22T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "Lt_hBp3jQ8c",
+    "niconico_id": "sm37716686",
+    "duration": 187,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 276128,
+    "title": "三日月ステップ",
+    "rank": 22,
+    "score": 330,
+    "producer": [
+      "r-906"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/YCoauaN_CMI/hqdefault.jpg",
+    "publishDate": "2020-03-26T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36572789",
+    "youtube_id": "8ckdKXdMK8A",
+    "duration": 186,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 294778,
+    "title": "デスロウ",
+    "rank": 23,
+    "score": 325,
+    "producer": [
+      "鬱P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/-tXpwt29GFM/hqdefault.jpg",
+    "publishDate": "2020-09-10T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "w9g2lLAkLK8",
+    "niconico_id": "sm37495112",
+    "duration": 265,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 273981,
+    "title": "きさらぎ駅",
+    "rank": 24,
+    "score": 313,
+    "producer": [
+      "x0o0x_"
+    ],
+    "vocal": [
+      "初音ミク",
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Rcsg3vWfnWw/hqdefault.jpg",
+    "publishDate": "2020-02-29T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "Rcsg3vWfnWw",
+    "duration": 133,
+    "max_bpm": 65.0,
+    "min_bpm": 65.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 289794,
+    "title": "鉄の処女と夢見がちなお姫さま",
+    "rank": 25,
+    "score": 286,
+    "producer": [
+      "じょるじん"
+    ],
+    "vocal": [
+      "鏡音リン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/vcayCUK62fc/hqdefault.jpg",
+    "publishDate": "2020-07-27T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37255725",
+    "youtube_id": "vHbFqdD7GRM",
+    "duration": 224,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 278747,
+    "title": "セカイはまだ始まってすらいない",
+    "rank": 26,
+    "score": 277,
+    "producer": [
+      "ピノキオピー"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/1s8NNPgdl5g/hqdefault.jpg",
+    "publishDate": "2020-04-17T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "vZWZm0MqN5M",
+    "niconico_id": "sm36685972",
+    "duration": 219,
+    "max_bpm": 138.0,
+    "min_bpm": 138.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 266933,
+    "title": "エバ",
+    "rank": 27,
+    "score": 273,
+    "producer": [
+      "柊キライ"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/z_RmuScgWOQ/hqdefault.jpg",
+    "publishDate": "2020-01-03T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36165193",
+    "youtube_id": "z_RmuScgWOQ",
+    "duration": 228,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 307608,
+    "title": "メンヘラじゃないもん！",
+    "rank": 28,
+    "score": 264,
+    "producer": [
+      "勇魚"
+    ],
+    "vocal": [
+      "初音ミク",
+      "音街ウナ Spicy"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/aT9C-znKxIw/hqdefault.jpg",
+    "publishDate": "2020-12-19T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "FmiKH2Tr4jQ",
+    "niconico_id": "sm37983849",
+    "duration": 196,
+    "max_bpm": 180.0,
+    "min_bpm": 180.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 282574,
+    "title": "Henceforth",
+    "rank": 29,
+    "score": 254,
+    "producer": [
+      "Orangestar"
+    ],
+    "vocal": [
+      "IA"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/L13gCEZJVRU/hqdefault.jpg",
+    "publishDate": "2020-05-21T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "tFOzj_EdH2k",
+    "niconico_id": "sm36898361",
+    "duration": 236,
+    "max_bpm": 158.0,
+    "min_bpm": 158.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 288301,
+    "title": "あねもねぐりっち",
+    "rank": 30,
+    "score": 253,
+    "producer": [
+      "とりぴよ"
+    ],
+    "vocal": [
+      "鳴花ヒメ",
+      "鳴花ミコト"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/5eFOdOadzP4/hqdefault.jpg",
+    "publishDate": "2020-07-17T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37197489",
+    "youtube_id": "5eFOdOadzP4",
+    "duration": 180,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 281811,
+    "title": "dull",
+    "rank": 31,
+    "score": 248,
+    "producer": [
+      "鬱P",
+      "ゆよゆっぺ"
+    ],
+    "vocal": [
+      "巡音ルカ",
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/NHkalYsyeu0/hqdefault.jpg",
+    "publishDate": "2020-05-13T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "7Dpu1HX-6Ac",
+    "niconico_id": "sm36854163",
+    "duration": 210,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 278776,
+    "title": "p.h.",
+    "rank": 32,
+    "score": 241,
+    "producer": [
+      "SEVENTHLINKS",
+      "窒素ちゃん"
+    ],
+    "vocal": [
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/AKQWRnZ_Fc0/hqdefault.jpg",
+    "publishDate": "2020-04-16T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "qjgSwdXIaP0",
+    "niconico_id": "sm36943926",
+    "duration": 156,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 290875,
+    "title": "恋する☆ビーム",
+    "rank": 33,
+    "score": 236,
+    "producer": [
+      "cillia"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/I25Cqlr5_Sc/hqdefault.jpg",
+    "publishDate": "2020-08-08T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "L7RlMS2PikQ",
+    "niconico_id": "sm37318847",
+    "duration": 265,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 306833,
+    "title": "404",
+    "rank": 34,
+    "score": 235,
+    "producer": [
+      "ピノキオピー"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/yduFuBC4whg/hqdefault.jpg",
+    "publishDate": "2020-12-13T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "0XxTbDECgz0",
+    "niconico_id": "sm37941756",
+    "duration": 210,
+    "max_bpm": 133.0,
+    "min_bpm": 133.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 291470,
+    "title": "シークレットひみつ",
+    "rank": 35,
+    "score": 234,
+    "producer": [
+      "ピノキオピー"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/UZXPxdJqPBA/hqdefault.jpg",
+    "publishDate": "2020-08-14T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37347192",
+    "youtube_id": "DafT9x-r4Js",
+    "duration": 218,
+    "max_bpm": 155.0,
+    "min_bpm": 155.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 300419,
+    "title": "依存香炉",
+    "rank": 36,
+    "score": 231,
+    "producer": [
+      "DECO*27",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/cJjqth04G1Q/hqdefault.jpg",
+    "publishDate": "2020-12-16T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "Qk547In7jAc",
+    "duration": 192,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 288898,
+    "title": "黄金数",
+    "rank": 37,
+    "score": 223,
+    "producer": [
+      "いよわ"
+    ],
+    "vocal": [
+      "初音ミク",
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/_YpcTBm15QU/hqdefault.jpg",
+    "publishDate": "2020-07-21T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "uYcORMdjKPk",
+    "niconico_id": "sm37222007",
+    "duration": 192,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 282724,
+    "title": "ヒガン",
+    "rank": 38,
+    "score": 221,
+    "producer": [
+      "john"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/TIokmMRp8OM/hqdefault.jpg",
+    "publishDate": "2020-05-22T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36902997",
+    "youtube_id": "9oIZmKLKnWQ",
+    "duration": 214,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 281763,
+    "title": "百鬼祭",
+    "rank": 39,
+    "score": 213,
+    "producer": [
+      "Kanaria"
+    ],
+    "vocal": [
+      "初音ミク V4X (Original)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Fk4FLklyPWk/hqdefault.jpg",
+    "publishDate": "2020-05-10T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36838810",
+    "youtube_id": "KM2DSyyijkw",
+    "duration": 192,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 278999,
+    "title": "ochatime",
+    "rank": 40,
+    "score": 209,
+    "producer": [
+      "23.exe"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/W1J2ZELm7Sw/hqdefault.jpg",
+    "publishDate": "2020-05-05T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37020733",
+    "youtube_id": "kt0Z9cujT_o",
+    "duration": 232,
+    "max_bpm": 168.0,
+    "min_bpm": 168.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 300353,
+    "title": "アンデッドアリス",
+    "rank": 41,
+    "score": 209,
+    "producer": [
+      "DECO*27",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク",
+      "しほ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/3CsQyaZOHhI/hqdefault.jpg",
+    "publishDate": "2020-10-30T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "e2-Z3ldzLhg",
+    "duration": 213,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 306267,
+    "title": "終焉逃避行",
+    "rank": 42,
+    "score": 207,
+    "producer": [
+      "柊マグネタイト"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/yVi3mhLr0uU/hqdefault.jpg",
+    "publishDate": "2020-12-11T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "Dvo8oZaA4Qo",
+    "niconico_id": "sm37946837",
+    "duration": 180,
+    "max_bpm": 147.0,
+    "min_bpm": 147.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 308151,
+    "title": "かるみあどーるず",
+    "rank": 43,
+    "score": 203,
+    "producer": [
+      "とりぴよ"
+    ],
+    "vocal": [
+      "鳴花ミコト",
+      "鳴花ヒメ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ziJLg8UJK7k/hqdefault.jpg",
+    "publishDate": "2020-12-25T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm38014902",
+    "youtube_id": "ziJLg8UJK7k",
+    "duration": 180,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 267225,
+    "title": "くろうばあないと",
+    "rank": 44,
+    "score": 198,
+    "producer": [
+      "いよわ"
+    ],
+    "vocal": [
+      "初音ミク",
+      "v flower",
+      "歌愛ユキ",
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/iFo-ie2lJvg/hqdefault.jpg",
+    "publishDate": "2020-01-04T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36179658",
+    "youtube_id": "sa8Shf7vrfM",
+    "duration": 237,
+    "max_bpm": 120.0,
+    "min_bpm": 120.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 280686,
+    "title": "alive",
+    "rank": 45,
+    "score": 195,
+    "producer": [
+      "市瀬るぽ"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/y7RfoyBJxCg/hqdefault.jpg",
+    "publishDate": "2020-04-27T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "xxaZ-sGKTYU",
+    "niconico_id": "sm37597218",
+    "duration": 210,
+    "max_bpm": 128.0,
+    "min_bpm": 128.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 291467,
+    "title": "needLe",
+    "rank": 46,
+    "score": 194,
+    "producer": [
+      "DECO*27",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/buoYwfZG4vQ/hqdefault.jpg",
+    "publishDate": "2020-08-14T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "viNruoTceiw",
+    "duration": 229,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 293567,
+    "title": "ディジーディジー",
+    "rank": 47,
+    "score": 193,
+    "producer": [
+      "端倉鑛",
+      "栗山夕璃",
+      "煮ル果実"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/5iymwRXrkZA/hqdefault.jpg",
+    "publishDate": "2020-09-01T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37447987",
+    "youtube_id": "caFo8AxCltk",
+    "duration": 213,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 268984,
+    "title": "ポジティブ・パレード",
+    "rank": 48,
+    "score": 188,
+    "producer": [
+      "DECO*27",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク",
+      "しほ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/zSfMHbogn00/hqdefault.jpg",
+    "publishDate": "2020-01-17T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "YkQpDEOyl8A",
+    "niconico_id": "sm36235479",
+    "duration": 185,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 275995,
+    "title": "シニカルナイトプラン",
+    "rank": 49,
+    "score": 187,
+    "producer": [
+      "Ayase"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/zyRt-nBM3dY/hqdefault.jpg",
+    "publishDate": "2020-03-24T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36563884",
+    "youtube_id": "zyRt-nBM3dY",
+    "duration": 200,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 279955,
+    "title": "Wonder of Wonder",
+    "rank": 50,
+    "score": 186,
+    "producer": [
+      "daniwell"
+    ],
+    "vocal": [
+      "初音ミク V3 (English)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ytWYjoqGdVE/hqdefault.jpg",
+    "publishDate": "2020-04-27T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36754965",
+    "youtube_id": "ytWYjoqGdVE",
+    "duration": 226,
+    "max_bpm": 150.0,
+    "min_bpm": 150.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 290231,
+    "title": "セカイ",
+    "rank": 51,
+    "score": 185,
+    "producer": [
+      "DECO*27",
+      "kemu",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/9vyIPWBeRes/hqdefault.jpg",
+    "publishDate": "2020-07-31T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "DSvIm-jDQkc",
+    "duration": 258,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 286994,
+    "title": "カゼマチグサ",
+    "rank": 52,
+    "score": 180,
+    "producer": [
+      "稲葉曇"
+    ],
+    "vocal": [
+      "鳴花ヒメ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/8_nipbC9hLk/hqdefault.jpg",
+    "publishDate": "2020-07-04T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37136620",
+    "youtube_id": "8Sd5uo4IiD8",
+    "duration": 210,
+    "max_bpm": 115.0,
+    "min_bpm": 115.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 270310,
+    "title": "买买买",
+    "rank": 53,
+    "score": 180,
+    "producer": [
+      "Mitchie M"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/uaUp71oQO9I/hqdefault.jpg",
+    "publishDate": "2020-01-24T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "68RwPBBBQDI",
+    "niconico_id": "sm36284596",
+    "duration": 242,
+    "max_bpm": 145.0,
+    "min_bpm": 145.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 271693,
+    "title": "孤独の宗教",
+    "rank": 54,
+    "score": 180,
+    "producer": [
+      "syudou"
+    ],
+    "vocal": [
+      "初音ミク Append (Soft)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/EP_3-Qkrq60/hqdefault.jpg",
+    "publishDate": "2020-02-03T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "vzdYGzrBKx4",
+    "niconico_id": "sm36314325",
+    "duration": 191,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 303273,
+    "title": "モア！ジャンプ！モア！",
+    "rank": 55,
+    "score": 178,
+    "producer": [
+      "ナユタン星人"
+    ],
+    "vocal": [
+      "桃井愛莉",
+      "花里みのり",
+      "桐谷遥",
+      "日野森雫",
+      "初音ミク NT (Unknown)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/SKbutknpQ_I/hqdefault.jpg",
+    "publishDate": "2020-11-19T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "5lmjLaK77h0",
+    "niconico_id": "so40968817",
+    "duration": 184,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 294946,
+    "title": "アンチジョーカー",
+    "rank": 56,
+    "score": 178,
+    "producer": [
+      "マイキP"
+    ],
+    "vocal": [
+      "初音ミク V4X (Original)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/L9Amln_KTxg/hqdefault.jpg",
+    "publishDate": "2020-09-06T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37478808",
+    "youtube_id": "j7TDCXlVvas",
+    "duration": 249,
+    "max_bpm": 136.0,
+    "min_bpm": 136.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 306839,
+    "title": "ことばのおばけがまどからみている",
+    "rank": 57,
+    "score": 174,
+    "producer": [
+      "フロクロ"
+    ],
+    "vocal": [
+      "重音テト"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/YBgzkksLURU/hqdefault.jpg",
+    "publishDate": "2020-12-13T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37956838",
+    "youtube_id": "yUp3gPrNv2s",
+    "duration": 185,
+    "max_bpm": 160.0,
+    "min_bpm": 160.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 281902,
+    "title": "一角獣",
+    "rank": 58,
+    "score": 174,
+    "producer": [
+      "てにをは"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/jBXbmql5JCU/hqdefault.jpg",
+    "publishDate": "2020-05-15T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36865070",
+    "youtube_id": "zrY95D08TMg",
+    "duration": 217,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 282018,
+    "title": "アングレイデイズ",
+    "rank": 59,
+    "score": 172,
+    "producer": [
+      "ツミキ"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/UvF3Mwj5d4E/hqdefault.jpg",
+    "publishDate": "2020-05-16T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36869337",
+    "youtube_id": "UvF3Mwj5d4E",
+    "duration": 180,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 290822,
+    "title": "マフィア",
+    "rank": 60,
+    "score": 167,
+    "producer": [
+      "wotaku"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/43gCuHxQDy0/hqdefault.jpg",
+    "publishDate": "2020-08-07T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37292594",
+    "youtube_id": "Obr90Jytxzs",
+    "duration": 187,
+    "max_bpm": 105.0,
+    "min_bpm": 105.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 302866,
+    "title": "ステラ",
+    "rank": 61,
+    "score": 162,
+    "producer": [
+      "じん"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/2I27Dm0WAwY/hqdefault.jpg",
+    "publishDate": "2020-11-16T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37828296",
+    "duration": 325,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 294038,
+    "title": "勘違い性反希望症",
+    "rank": 62,
+    "score": 162,
+    "producer": [
+      "DECO*27",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク",
+      "しほ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/KgczJh0uX5o/hqdefault.jpg",
+    "publishDate": "2020-09-04T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "r6sTVMwJcrg",
+    "duration": 219,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 299406,
+    "title": "PaⅢ.REVOLUTION",
+    "rank": 63,
+    "score": 161,
+    "producer": [
+      "雄之助",
+      "攻"
+    ],
+    "vocal": [
+      "初音ミク",
+      "GUMI",
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/gHx5hGtQkks/hqdefault.jpg",
+    "publishDate": "2020-11-01T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "Q0YS30gH38M",
+    "niconico_id": "sm37777064",
+    "duration": 257,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 274885,
+    "title": "ポプリさん",
+    "rank": 64,
+    "score": 161,
+    "producer": [
+      "いよわ"
+    ],
+    "vocal": [
+      "初音ミク",
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/I1kPD4gHMaw/hqdefault.jpg",
+    "publishDate": "2020-03-13T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36503255",
+    "youtube_id": "uDnZSA2ss_Y",
+    "duration": 185,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 285860,
+    "title": "イヱスマン",
+    "rank": 65,
+    "score": 160,
+    "producer": [
+      "煮ル果実",
+      "端倉鑛",
+      "栗山夕璃"
+    ],
+    "vocal": [
+      "初音ミク",
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/iZ6lpTC16_Q/hqdefault.jpg",
+    "publishDate": "2020-06-24T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "1kYfH_sbHcc",
+    "niconico_id": "sm37083473",
+    "duration": 244,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 301697,
+    "title": "最後の灯火",
+    "rank": 66,
+    "score": 153,
+    "producer": [
+      "オカメP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/X4ALZILRnPg/hqdefault.jpg",
+    "publishDate": "2020-11-09T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "X4ALZILRnPg",
+    "niconico_id": "sm37794869",
+    "duration": 293,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 296388,
+    "title": "さよならジャックポット",
+    "rank": 67,
+    "score": 152,
+    "producer": [
+      "いよわ"
+    ],
+    "vocal": [
+      "v flower",
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/xym6yLUncNY/hqdefault.jpg",
+    "publishDate": "2020-09-27T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37583954",
+    "youtube_id": "XMCrhSXf8cQ",
+    "duration": 271,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 285250,
+    "title": "彗星になれたなら",
+    "rank": 68,
+    "score": 150,
+    "producer": [
+      "はるまきごはん"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Rl70qYy8S2Y/hqdefault.jpg",
+    "publishDate": "2020-06-18T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37052227",
+    "youtube_id": "5Q_UJJ4qwiw",
+    "duration": 234,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 300416,
+    "title": "ネオネオン",
+    "rank": 69,
+    "score": 141,
+    "producer": [
+      "DECO*27",
+      "TeddyLoid"
+    ],
+    "vocal": [
+      "しほ",
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/D7HH-3wkCJc/hqdefault.jpg",
+    "publishDate": "2020-11-27T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "U1fu4nVwH7E",
+    "duration": 191,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 300008,
+    "title": "パラレルレイヤー",
+    "rank": 70,
+    "score": 138,
+    "producer": [
+      "lumo"
+    ],
+    "vocal": [
+      "初音ミク",
+      "VY2"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/AegqO851dwY/hqdefault.jpg",
+    "publishDate": "2020-10-28T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37728658",
+    "youtube_id": "HwA2mdcA7tk",
+    "duration": 240,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 308148,
+    "title": "ナイトルール",
+    "rank": 71,
+    "score": 136,
+    "producer": [
+      "煮ル果実"
+    ],
+    "vocal": [
+      "可不"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/MLE6Fvg7ci0/hqdefault.jpg",
+    "publishDate": "2020-12-25T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm38006740",
+    "youtube_id": "H2D0fNBpvgA",
+    "duration": 249,
+    "max_bpm": 145.0,
+    "min_bpm": 145.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 270469,
+    "title": "Penguin's Detour",
+    "rank": 72,
+    "score": 136,
+    "producer": [
+      "林田匠"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ruoF8QQQcoU/hqdefault.jpg",
+    "publishDate": "2020-01-25T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "ruoF8QQQcoU",
+    "niconico_id": "sm36271857",
+    "duration": 217,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 280527,
+    "title": "ビーバー",
+    "rank": 73,
+    "score": 135,
+    "producer": [
+      "すりぃ"
+    ],
+    "vocal": [
+      "初音ミク V4X (Original)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/NArXe-Wg2D0/hqdefault.jpg",
+    "publishDate": "2020-05-01T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "kl2o7cS_igo",
+    "niconico_id": "sm36943298",
+    "duration": 234,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 307658,
+    "title": "ニジイロストーリーズ",
+    "rank": 74,
+    "score": 134,
+    "producer": [
+      "OSTER project"
+    ],
+    "vocal": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/WztzykQSkgM/hqdefault.jpg",
+    "publishDate": "2020-12-19T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "WztzykQSkgM",
+    "niconico_id": "sm37987111",
+    "duration": 240,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 306252,
+    "title": "Forward",
+    "rank": 75,
+    "score": 133,
+    "producer": [
+      "R Sound Design"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/crCS77wqxTI/hqdefault.jpg",
+    "publishDate": "2020-12-11T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37937383",
+    "youtube_id": "crCS77wqxTI",
+    "duration": 193,
+    "max_bpm": 140.0,
+    "min_bpm": 140.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 274624,
+    "title": "2000年3月9日",
+    "rank": 76,
+    "score": 131,
+    "producer": [
+      "鬱P"
+    ],
+    "vocal": [
+      "初音ミク V4X (Unknown)",
+      "初音ミク V4 (English)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/vO-DciIkNrE/hqdefault.jpg",
+    "publishDate": "2020-03-09T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "vO-DciIkNrE",
+    "niconico_id": "sm36487351",
+    "duration": 148,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 295177,
+    "title": "シェーマ",
+    "rank": 77,
+    "score": 130,
+    "producer": [
+      "Chinozo"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/dH4b59syDYs/hqdefault.jpg",
+    "publishDate": "2020-09-14T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37511248",
+    "youtube_id": "Y3iL5v7hUxk",
+    "duration": 207,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 306272,
+    "title": "LIMITED QUEEN",
+    "rank": 78,
+    "score": 128,
+    "producer": [
+      "きさら"
+    ],
+    "vocal": [
+      "鳴花ミコト",
+      "鳴花ヒメ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/OHcNQHbWrFY/hqdefault.jpg",
+    "publishDate": "2020-12-11T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37947261",
+    "youtube_id": "JyOjTBhqzqY",
+    "duration": 155,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 279843,
+    "title": "秘密",
+    "rank": 79,
+    "score": 123,
+    "producer": [
+      "はるまきごはん"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/vC9qBYqqv7I/hqdefault.jpg",
+    "publishDate": "2020-04-26T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36748469",
+    "youtube_id": "81B6qx4Tm2k",
+    "duration": 285,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 280465,
+    "title": "惡王",
+    "rank": 80,
+    "score": 123,
+    "producer": [
+      "SOOOO"
+    ],
+    "vocal": [
+      "鏡音レン V4X (Power)",
+      "鏡音レン V4 (English)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/RUIelJYMO4U/hqdefault.jpg",
+    "publishDate": "2020-05-02T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36781825",
+    "youtube_id": "Z--LMwGlMpo",
+    "duration": 349,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 284994,
+    "title": "きみとぼくのレゾナンス",
+    "rank": 81,
+    "score": 123,
+    "producer": [
+      "斜め上P"
+    ],
+    "vocal": [
+      "MEIKO V3 (Straight)",
+      "MEIKO V3 (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/n4N3h4iuovs/hqdefault.jpg",
+    "publishDate": "2020-08-06T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "j-S_y_bV9DY",
+    "niconico_id": "sm37280092",
+    "duration": 274,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 329177,
+    "title": "あなたはヒーロー",
+    "rank": 82,
+    "score": 121,
+    "producer": [
+      "citrus"
+    ],
+    "vocal": [
+      "罪告ナエ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/W9pYRs-6XOE/hqdefault.jpg",
+    "publishDate": "2020-05-10T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "W9pYRs-6XOE",
+    "niconico_id": "sm36797977",
+    "duration": 388,
+    "max_bpm": 160.0,
+    "min_bpm": 160.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 281401,
+    "title": "大地の閾を探して",
+    "rank": 83,
+    "score": 120,
+    "producer": [
+      "かめりあ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/QDadz5JZCw8/hqdefault.jpg",
+    "publishDate": "2020-05-09T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "DRw0lxvvkRQ",
+    "duration": 509,
+    "max_bpm": 174.0,
+    "min_bpm": 174.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 305371,
+    "title": "バケモノ信者",
+    "rank": 84,
+    "score": 118,
+    "producer": [
+      "マイキP"
+    ],
+    "vocal": [
+      "初音ミク V4X (Unknown)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/0wcZPlA9MrU/hqdefault.jpg",
+    "publishDate": "2020-12-05T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37918839",
+    "youtube_id": "9LCsW-hAGhI",
+    "duration": 194,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 306358,
+    "title": "じゃあ君の思想が死ねばいい",
+    "rank": 85,
+    "score": 116,
+    "producer": [
+      "椎乃味醂"
+    ],
+    "vocal": [
+      "結月ゆかり",
+      "初音ミク",
+      "Google Text to Speech",
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/zKZyXgcCrXQ/hqdefault.jpg",
+    "publishDate": "2020-12-12T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "zKZyXgcCrXQ",
+    "niconico_id": "sm37949071",
+    "duration": 180,
+    "max_bpm": 172.0,
+    "min_bpm": 172.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 290492,
+    "title": "エモーションを捨てる",
+    "rank": 86,
+    "score": 116,
+    "producer": [
+      "R.I.P"
+    ],
+    "vocal": [
+      "初音ミク V4X (Original)",
+      "初音ミク V4X (Soft)",
+      "鏡音リン V4X (Warm)",
+      "鏡音レン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/eGq06gQmCs8/hqdefault.jpg",
+    "publishDate": "2020-08-03T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "eGq06gQmCs8",
+    "niconico_id": "sm37292350",
+    "duration": 285,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 294873,
+    "title": "サイコパスラヴ",
+    "rank": 87,
+    "score": 115,
+    "producer": [
+      "cosMo@暴走P"
+    ],
+    "vocal": [
+      "初音ミク",
+      "結月ゆかり"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/CTPlzhJTdY4/hqdefault.jpg",
+    "publishDate": "2020-09-11T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "g3svG9VXo34",
+    "niconico_id": "sm37502212",
+    "duration": 151,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 299140,
+    "title": "デッドマンズバラッド",
+    "rank": 88,
+    "score": 115,
+    "producer": [
+      "cosMo@暴走P"
+    ],
+    "vocal": [
+      "初音ミク",
+      "音街ウナ Spicy"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/irp13ainb0E/hqdefault.jpg",
+    "publishDate": "2020-10-20T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "TzcxBRjrRJA",
+    "niconico_id": "sm37697231",
+    "duration": 171,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 299403,
+    "title": "Ziqqurat",
+    "rank": 89,
+    "score": 112,
+    "producer": [
+      "雄之助",
+      "攻"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/eu02EtwzYog/hqdefault.jpg",
+    "publishDate": "2020-10-23T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37707244",
+    "youtube_id": "yIJbPCDjDs8",
+    "duration": 234,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 286251,
+    "title": "she",
+    "rank": 90,
+    "score": 110,
+    "producer": [
+      "keeno"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/MVPI78UgFsI/hqdefault.jpg",
+    "publishDate": "2020-06-28T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37104384",
+    "youtube_id": "MVPI78UgFsI",
+    "duration": 335,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 283582,
+    "title": "フィフティキャリバーパニッシュメント",
+    "rank": 91,
+    "score": 110,
+    "producer": [
+      "八王子P"
+    ],
+    "vocal": [
+      "鏡音リン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/DySAi2jsbzA/hqdefault.jpg",
+    "publishDate": "2020-05-31T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "t9IEn9GCwAw",
+    "niconico_id": "sm36954494",
+    "duration": 223,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 293857,
+    "title": "或世界消失",
+    "rank": 92,
+    "score": 109,
+    "producer": [
+      "柊マグネタイト"
+    ],
+    "vocal": [
+      "初音ミク",
+      "Delay Lama"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/UgXJBoqbC78/hqdefault.jpg",
+    "publishDate": "2020-09-03T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37462050",
+    "youtube_id": "CNhD9XScnIs",
+    "duration": 692,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 284541,
+    "title": "比較症候群",
+    "rank": 93,
+    "score": 108,
+    "producer": [
+      "葵木ゴウ"
+    ],
+    "vocal": [
+      "音街ウナ Spicy"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/SdDV9ZlafYM/hqdefault.jpg",
+    "publishDate": "2020-06-10T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37008048",
+    "youtube_id": "Fyal2ZggD98",
+    "duration": 286,
+    "max_bpm": 200.0,
+    "min_bpm": 200.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 284540,
+    "title": "羞恥心に殺される",
+    "rank": 94,
+    "score": 108,
+    "producer": [
+      "れるりり"
+    ],
+    "vocal": [
+      "れりす",
+      "Fukase (Normal)",
+      "Fukase (Soft)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/zTsjmwNSAkA/hqdefault.jpg",
+    "publishDate": "2020-06-10T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37001107",
+    "youtube_id": "zTsjmwNSAkA",
+    "duration": 261,
+    "max_bpm": 180.0,
+    "min_bpm": 180.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 450962,
+    "title": "キャスタスペル",
+    "rank": 95,
+    "score": 106,
+    "producer": [
+      "ぐちり"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/NgsW6BSls_s/hqdefault.jpg",
+    "publishDate": "2020-11-15T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "NJfE1qR-GO8",
+    "niconico_id": "sm41321056",
+    "duration": 271,
+    "max_bpm": 128.0,
+    "min_bpm": 128.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 289980,
+    "title": "Wonder Style",
+    "rank": 96,
+    "score": 106,
+    "producer": [
+      "colate"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/3iMdlFaiO4s/hqdefault.jpg",
+    "publishDate": "2020-07-29T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "HV8x-wK51c4",
+    "niconico_id": "so37261106",
+    "duration": 221,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 290619,
+    "title": "インサニティブルー",
+    "rank": 97,
+    "score": 104,
+    "producer": [
+      "香椎モイミ"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/SMrYUa7c3oo/hqdefault.jpg",
+    "publishDate": "2020-08-03T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm37316669",
+    "youtube_id": "FMjAU_Q7BlY",
+    "duration": 234,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 285801,
+    "title": "ムーンライトダンサー",
+    "rank": 98,
+    "score": 104,
+    "producer": [
+      "r-906"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/qwqe8i1O_qo/hqdefault.jpg",
+    "publishDate": "2020-06-20T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm39507874",
+    "youtube_id": "qwqe8i1O_qo",
+    "duration": 258,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 281190,
+    "title": "ユダ",
+    "rank": 99,
+    "score": 104,
+    "producer": [
+      "虻瀬犬"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/MegN7P0Pfg8/hqdefault.jpg",
+    "publishDate": "2020-05-07T00:00:00Z",
+    "year": 2020,
+    "niconico_id": "sm36818941",
+    "youtube_id": "WkRe4hakcpg",
+    "duration": 225,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 303534,
+    "title": "裸装",
+    "rank": 100,
+    "score": 103,
+    "producer": [
+      "SOOOO"
+    ],
+    "vocal": [
+      "鏡音レン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/7IUi0htUnuE/hqdefault.jpg",
+    "publishDate": "2020-11-21T00:00:00Z",
+    "year": 2020,
+    "youtube_id": "iWvB1uh2fAg",
+    "niconico_id": "sm37848157",
+    "duration": 226,
+    "max_bpm": 116.0,
+    "min_bpm": 116.0,
+    "bpm_source": "vocadb"
+  }
+]

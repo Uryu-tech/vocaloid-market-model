@@ -1,0 +1,2145 @@
+[
+  {
+    "song_id": 192291,
+    "title": "劣等上等",
+    "rank": 1,
+    "score": 1357,
+    "producer": [
+      "Giga"
+    ],
+    "vocal": [
+      "MEIKO",
+      "鏡音リン",
+      "鏡音レン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/oEkGC2HV7rc/hqdefault.jpg",
+    "publishDate": "2018-07-13T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33510542",
+    "youtube_id": "IdekFd3D6q8",
+    "duration": 235,
+    "max_bpm": 160.0,
+    "min_bpm": 160.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 185363,
+    "title": "ロキ",
+    "rank": 2,
+    "score": 1019,
+    "producer": [
+      "みきとP"
+    ],
+    "vocal": [
+      "鏡音リン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Xg-qfsKN2_E/hqdefault.jpg",
+    "publishDate": "2018-02-27T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32798041",
+    "youtube_id": "A2BkdDG_vo4",
+    "duration": 230,
+    "max_bpm": 150.0,
+    "min_bpm": 150.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 198286,
+    "title": "あなぐらぐらし",
+    "rank": 3,
+    "score": 1006,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク V3 (Sweet)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/I15sK7dNMOM/hqdefault.jpg",
+    "publishDate": "2018-07-20T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "5ujYkp-axv8",
+    "niconico_id": "sm33556145",
+    "duration": 369,
+    "max_bpm": 96.5,
+    "min_bpm": 96.5,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 197929,
+    "title": "少女レイ",
+    "rank": 4,
+    "score": 994,
+    "producer": [
+      "みきとP"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/JW3N-HvU0MA/hqdefault.jpg",
+    "publishDate": "2018-07-17T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33546451",
+    "youtube_id": "b6abJ4NlzsE",
+    "duration": 289,
+    "max_bpm": 150.0,
+    "min_bpm": 150.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 199209,
+    "title": "ベノム",
+    "rank": 5,
+    "score": 952,
+    "producer": [
+      "かいりきベア"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/oRJBwaZ59fQ/hqdefault.jpg",
+    "publishDate": "2018-08-02T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33624822",
+    "youtube_id": "7ZfOcMF4siI",
+    "duration": 203,
+    "max_bpm": 152.0,
+    "min_bpm": 152.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 185364,
+    "title": "ロストアンブレラ",
+    "rank": 6,
+    "score": 823,
+    "producer": [
+      "稲葉曇"
+    ],
+    "vocal": [
+      "歌愛ユキ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/DeKLpgzh-qQ/hqdefault.jpg",
+    "publishDate": "2018-02-27T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32801250",
+    "youtube_id": "FA3a-HQtiAE",
+    "duration": 202,
+    "max_bpm": 137.0,
+    "min_bpm": 137.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 183014,
+    "title": "天使だと思っていたのに",
+    "rank": 7,
+    "score": 541,
+    "producer": [
+      "鬱P"
+    ],
+    "vocal": [
+      "初音ミク V4X (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/UvUJbhxUKT8/hqdefault.jpg",
+    "publishDate": "2018-02-01T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "mbZgyr9l2vw",
+    "niconico_id": "sm32672006",
+    "duration": 313,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 187408,
+    "title": "SNOBBISM",
+    "rank": 8,
+    "score": 537,
+    "producer": [
+      "Neru"
+    ],
+    "vocal": [
+      "鏡音レン V4X (Power)",
+      "鏡音リン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/f5jDVFmEIVQ/hqdefault.jpg",
+    "publishDate": "2018-03-21T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32921516",
+    "youtube_id": "BnNlonb0UaE",
+    "duration": 212,
+    "max_bpm": 121.0,
+    "min_bpm": 121.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 184133,
+    "title": "だれかの心臓になれたなら",
+    "rank": 9,
+    "score": 511,
+    "producer": [
+      "ユリイ・カノン"
+    ],
+    "vocal": [
+      "V4 GUMI (Power)",
+      "初音ミク V4X (Original)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/hZFBTnzKa54/hqdefault.jpg",
+    "publishDate": "2018-02-12T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32727744",
+    "youtube_id": "rBDt_49fGjE",
+    "duration": 230,
+    "max_bpm": 145.0,
+    "min_bpm": 145.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 215140,
+    "title": "ジグソーパズル",
+    "rank": 10,
+    "score": 460,
+    "producer": [
+      "まふまふ"
+    ],
+    "vocal": [
+      "鏡音レン V4X (Power)",
+      "鏡音リン V4X (Unknown)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ta9zslmSRqg/hqdefault.jpg",
+    "publishDate": "2018-11-23T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm34214810",
+    "youtube_id": "ta9zslmSRqg",
+    "duration": 209,
+    "max_bpm": 172.0,
+    "min_bpm": 172.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 203241,
+    "title": "エゴイスト",
+    "rank": 11,
+    "score": 435,
+    "producer": [
+      "大沼パセリ"
+    ],
+    "vocal": [
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/QprnVxCveSY/hqdefault.jpg",
+    "publishDate": "2018-09-12T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33844537",
+    "youtube_id": "QprnVxCveSY",
+    "duration": 220,
+    "max_bpm": 180.0,
+    "min_bpm": 180.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 203445,
+    "title": "アディショナルメモリー",
+    "rank": 12,
+    "score": 410,
+    "producer": [
+      "じん",
+      "ぐっしー",
+      "魚"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/q2QfH1JqtkY/hqdefault.jpg",
+    "publishDate": "2018-09-14T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33854807",
+    "youtube_id": "Uffa2HdMlgM",
+    "duration": 240,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 182628,
+    "title": "Happppy song",
+    "rank": 13,
+    "score": 405,
+    "producer": [
+      "SOOOO"
+    ],
+    "vocal": [
+      "鏡音レン V4X (Power)",
+      "鏡音レン V4 (English)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/uGZ0I71Yawo/hqdefault.jpg",
+    "publishDate": "2018-01-28T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32648193",
+    "youtube_id": "oClP3l7hz6o",
+    "duration": 324,
+    "max_bpm": 113.0,
+    "min_bpm": 113.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 199952,
+    "title": "アカリがやってきたぞっ",
+    "rank": 14,
+    "score": 402,
+    "producer": [
+      "GYARI"
+    ],
+    "vocal": [
+      "紲星あかり"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/tyneiz9FRMw/hqdefault.jpg",
+    "publishDate": "2018-08-10T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "GyYXImOwxQk",
+    "niconico_id": "sm33897535",
+    "duration": 302,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 217889,
+    "title": "ラッキー☆オーブ",
+    "rank": 15,
+    "score": 398,
+    "producer": [
+      "emon(Tes.)"
+    ],
+    "vocal": [
+      "初音ミク",
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/tsYOZj9qOHQ/hqdefault.jpg",
+    "publishDate": "2018-12-14T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "VKNzKsh9t5w",
+    "duration": 249,
+    "max_bpm": 126.0,
+    "min_bpm": 126.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 186868,
+    "title": "コウカツ",
+    "rank": 16,
+    "score": 384,
+    "producer": [
+      "MARETU"
+    ],
+    "vocal": [
+      "初音ミク",
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/oEexpf-arg4/hqdefault.jpg",
+    "publishDate": "2018-03-16T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "yk07-ipM9eY",
+    "niconico_id": "sm32891453",
+    "duration": 227,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 186877,
+    "title": "グリーンライツ・セレナーデ",
+    "rank": 17,
+    "score": 354,
+    "producer": [
+      "Kimura",
+      "Sakurai"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/XSLhsjepelI/hqdefault.jpg",
+    "publishDate": "2018-07-05T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33480697",
+    "youtube_id": "Ium_7HDVT_Y",
+    "duration": 245,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 199492,
+    "title": "ぼかろころしあむ",
+    "rank": 18,
+    "score": 347,
+    "producer": [
+      "DIVELA"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/5kIeUb5AE4s/hqdefault.jpg",
+    "publishDate": "2018-08-05T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33639476",
+    "youtube_id": "Lfs2anbm9ko",
+    "duration": 153,
+    "max_bpm": 130.0,
+    "min_bpm": 130.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 191838,
+    "title": "METEOR",
+    "rank": 19,
+    "score": 345,
+    "producer": [
+      "DIVELA"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/2kZVEUGLgy4/hqdefault.jpg",
+    "publishDate": "2018-03-28T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33334184",
+    "youtube_id": "-Ia2VwZsw9w",
+    "duration": 270,
+    "max_bpm": 170.0,
+    "min_bpm": 170.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 194055,
+    "title": "ガランド",
+    "rank": 20,
+    "score": 334,
+    "producer": [
+      "ピコン"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/SXC2wO1XdMI/hqdefault.jpg",
+    "publishDate": "2018-05-11T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33189938",
+    "youtube_id": "SXC2wO1XdMI",
+    "duration": 171,
+    "max_bpm": 93.0,
+    "min_bpm": 93.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 207152,
+    "title": "紗痲",
+    "rank": 21,
+    "score": 330,
+    "producer": [
+      "煮ル果実"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/tQWMArNo9F0/hqdefault.jpg",
+    "publishDate": "2018-10-08T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "bBRhKexNz9Y",
+    "niconico_id": "sm33974546",
+    "duration": 208,
+    "max_bpm": 160.0,
+    "min_bpm": 160.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 213374,
+    "title": "トゥール",
+    "rank": 22,
+    "score": 329,
+    "producer": [
+      "MARETU"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/7pirFsqx9H8/hqdefault.jpg",
+    "publishDate": "2018-11-11T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm34158146",
+    "youtube_id": "TQP3Zr_I5XU",
+    "duration": 49,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 180185,
+    "title": "マシュマリー",
+    "rank": 23,
+    "score": 322,
+    "producer": [
+      "MIMI"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/qtuX4cHk-vE/hqdefault.jpg",
+    "publishDate": "2018-01-04T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32528864",
+    "youtube_id": "anQfyvFBIZM",
+    "duration": 212,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 207153,
+    "title": "愛言葉Ⅲ",
+    "rank": 24,
+    "score": 317,
+    "producer": [
+      "DECO*27",
+      "Rockwell"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/WptXk39wiIQ/hqdefault.jpg",
+    "publishDate": "2018-10-08T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33965071",
+    "youtube_id": "ETpXVh54ZBw",
+    "duration": 245,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 188906,
+    "title": "ヨヅリナ",
+    "rank": 25,
+    "score": 307,
+    "producer": [
+      "ピノキオピー"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/qrm-kGEA6jA/hqdefault.jpg",
+    "publishDate": "2018-04-02T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "HUbOrhyA5wg",
+    "niconico_id": "sm32985430",
+    "duration": 219,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 195220,
+    "title": "ハローディストピア",
+    "rank": 26,
+    "score": 301,
+    "producer": [
+      "まふまふ"
+    ],
+    "vocal": [
+      "鏡音レン V4X (Power)",
+      "鏡音リン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ye2J__KE9Yg/hqdefault.jpg",
+    "publishDate": "2018-05-25T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33260180",
+    "youtube_id": "ye2J__KE9Yg",
+    "duration": 206,
+    "max_bpm": 200.0,
+    "min_bpm": 150.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 197072,
+    "title": "猫の食卓",
+    "rank": 27,
+    "score": 299,
+    "producer": [
+      "きくお"
+    ],
+    "vocal": [
+      "初音ミク V3 (Sweet)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/KRSM3WEowJE/hqdefault.jpg",
+    "publishDate": "2018-06-29T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "Ikn1iHhV9bg",
+    "niconico_id": "sm33442655",
+    "duration": 275,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 197165,
+    "title": "スロウダウナー",
+    "rank": 28,
+    "score": 297,
+    "producer": [
+      "ろくろ"
+    ],
+    "vocal": [
+      "初音ミク",
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ZMj07n9PDxk/hqdefault.jpg",
+    "publishDate": "2018-07-01T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33454146",
+    "youtube_id": "C0iUoejr85w",
+    "duration": 224,
+    "max_bpm": 194.0,
+    "min_bpm": 194.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 183095,
+    "title": "メリーバッドエンド",
+    "rank": 29,
+    "score": 296,
+    "producer": [
+      "まふまふ"
+    ],
+    "vocal": [
+      "初音ミク Append (Unknown)",
+      "初音ミク Append (Sweet)",
+      "初音ミク Append (Solid)",
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/kffrKgAN7tI/hqdefault.jpg",
+    "publishDate": "2018-02-02T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32673722",
+    "youtube_id": "kffrKgAN7tI",
+    "duration": 179,
+    "max_bpm": 200.0,
+    "min_bpm": 200.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 179853,
+    "title": "トウテツ",
+    "rank": 30,
+    "score": 288,
+    "producer": [
+      "MARETU"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/tMOLbTL8uBI/hqdefault.jpg",
+    "publishDate": "2018-01-01T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "MmnFiPbmqOA",
+    "niconico_id": "sm32516487",
+    "duration": 249,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 191674,
+    "title": "悪魔の踊り方",
+    "rank": 31,
+    "score": 277,
+    "producer": [
+      "キタニタツヤ"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/IfL-bmSrueE/hqdefault.jpg",
+    "publishDate": "2018-04-27T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33115376",
+    "youtube_id": "IfL-bmSrueE",
+    "duration": 237,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 177923,
+    "title": "歌の棲む家～メゾン初音～",
+    "rank": 32,
+    "score": 270,
+    "producer": [
+      "Mitchie M",
+      "OSTER project"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/buRFjDSIu4o/hqdefault.jpg",
+    "publishDate": "2018-01-06T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32540853",
+    "youtube_id": "_fTOR9LZnvs",
+    "duration": 246,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 186227,
+    "title": "flos",
+    "rank": 33,
+    "score": 268,
+    "producer": [
+      "R Sound Design"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/bUbOc97FpUA/hqdefault.jpg",
+    "publishDate": "2018-03-08T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32852412",
+    "youtube_id": "bUbOc97FpUA",
+    "duration": 275,
+    "max_bpm": 118.0,
+    "min_bpm": 118.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 219144,
+    "title": "バイオレンストリガー",
+    "rank": 34,
+    "score": 267,
+    "producer": [
+      "八王子P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/iKdHiLzBf34/hqdefault.jpg",
+    "publishDate": "2018-12-23T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "pfQHiN9JeCA",
+    "niconico_id": "sm34359096",
+    "duration": 213,
+    "max_bpm": 196.0,
+    "min_bpm": 196.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 206497,
+    "title": "Misery",
+    "rank": 35,
+    "score": 259,
+    "producer": [
+      "ゆよゆっぺ"
+    ],
+    "vocal": [
+      "巡音ルカ V4X (Soft)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/mkkCadgzUfk/hqdefault.jpg",
+    "publishDate": "2018-10-05T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33967156",
+    "youtube_id": "mkkCadgzUfk",
+    "duration": 223,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 199566,
+    "title": "アスター",
+    "rank": 36,
+    "score": 239,
+    "producer": [
+      "はるまきごはん"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Tq49NR_HzfY/hqdefault.jpg",
+    "publishDate": "2018-08-06T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "qVRRp7P1gc4",
+    "niconico_id": "sm33643870",
+    "duration": 229,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 183093,
+    "title": "Decade",
+    "rank": 37,
+    "score": 232,
+    "producer": [
+      "Dixie Flatline"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/nf9RjiHG_dY/hqdefault.jpg",
+    "publishDate": "2018-03-09T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "IqfgioxVeIU",
+    "duration": 218,
+    "max_bpm": 127.0,
+    "min_bpm": 127.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 197685,
+    "title": "Mei Mei",
+    "rank": 38,
+    "score": 230,
+    "producer": [
+      "ピノキオピー"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/MKrVBS6pX9I/hqdefault.jpg",
+    "publishDate": "2018-07-09T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "q74bMTnwIII",
+    "niconico_id": "sm33465330",
+    "duration": 235,
+    "max_bpm": 140.0,
+    "min_bpm": 140.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 199955,
+    "title": "幾望の月",
+    "rank": 39,
+    "score": 227,
+    "producer": [
+      "なきゃむりゃ"
+    ],
+    "vocal": [
+      "結月ゆかり"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/z4k9fPvw_LQ/hqdefault.jpg",
+    "publishDate": "2018-08-10T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33897675",
+    "youtube_id": "T5ungWQPeYE",
+    "duration": 291,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 184982,
+    "title": "バラバラココロ",
+    "rank": 40,
+    "score": 226,
+    "producer": [
+      "かいりきベア"
+    ],
+    "vocal": [
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/RhJEHIRcx4U/hqdefault.jpg",
+    "publishDate": "2018-02-23T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32783623",
+    "youtube_id": "qI2hKRfWZAA",
+    "duration": 224,
+    "max_bpm": 152.0,
+    "min_bpm": 152.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 196579,
+    "title": "PLATONIC GIRL",
+    "rank": 41,
+    "score": 222,
+    "producer": [
+      "みきとP"
+    ],
+    "vocal": [
+      "V4 GUMI (Unknown)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/5nSThlXtc4k/hqdefault.jpg",
+    "publishDate": "2018-06-20T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33392870",
+    "youtube_id": "FjC6IGoVWgQ",
+    "duration": 241,
+    "max_bpm": 90.0,
+    "min_bpm": 90.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 181400,
+    "title": "マイナスレッテル",
+    "rank": 42,
+    "score": 215,
+    "producer": [
+      "かいりきベア"
+    ],
+    "vocal": [
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/gF9vwjSinsU/hqdefault.jpg",
+    "publishDate": "2018-01-16T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32592371",
+    "youtube_id": "59QoLo8PWNM",
+    "duration": 201,
+    "max_bpm": 190.0,
+    "min_bpm": 190.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 217299,
+    "title": "撥条少女時計",
+    "rank": 43,
+    "score": 214,
+    "producer": [
+      "Drop"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/sB1e_0jkvE8/hqdefault.jpg",
+    "publishDate": "2018-12-09T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "sWZPys7Ayn4",
+    "niconico_id": "sm34294264",
+    "duration": 246,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 214054,
+    "title": "Gerbera",
+    "rank": 44,
+    "score": 212,
+    "producer": [
+      "ゆよゆっぺ"
+    ],
+    "vocal": [
+      "巡音ルカ V4X (Soft)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/jinsZiKpPhg/hqdefault.jpg",
+    "publishDate": "2018-11-16T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "jinsZiKpPhg",
+    "niconico_id": "sm34181590",
+    "duration": 239,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 201338,
+    "title": "セパレイト",
+    "rank": 45,
+    "score": 200,
+    "producer": [
+      "ポリスピカデリー"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/gz_hUjcj1ww/hqdefault.jpg",
+    "publishDate": "2018-08-21T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33721407",
+    "youtube_id": "X231L58DeDY",
+    "duration": 213,
+    "max_bpm": 176.0,
+    "min_bpm": 176.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 211984,
+    "title": "Canvas",
+    "rank": 46,
+    "score": 199,
+    "producer": [
+      "ゆよゆっぺ"
+    ],
+    "vocal": [
+      "巡音ルカ V4X (Soft)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ZkiZ8tShfpw/hqdefault.jpg",
+    "publishDate": "2018-11-03T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm34119341",
+    "youtube_id": "ZkiZ8tShfpw",
+    "duration": 211,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 201282,
+    "title": "閻魔さまのいうとおり",
+    "rank": 47,
+    "score": 195,
+    "producer": [
+      "ピノキオピー"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Tg5z_8286ms/hqdefault.jpg",
+    "publishDate": "2018-08-20T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "Gq8Krp1x5p4",
+    "niconico_id": "sm33721009",
+    "duration": 240,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 207476,
+    "title": "僕が夢を捨てて大人になるまで",
+    "rank": 48,
+    "score": 192,
+    "producer": [
+      "傘村トータ"
+    ],
+    "vocal": [
+      "初音ミク V4X (Original)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/sjGK_jWADRE/hqdefault.jpg",
+    "publishDate": "2018-10-10T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33997610",
+    "youtube_id": "Imt3wcvyyQk",
+    "duration": 216,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 215004,
+    "title": "ビューティフルなフィクション",
+    "rank": 49,
+    "score": 187,
+    "producer": [
+      "ピノキオピー"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/9kRa_S1G4Ok/hqdefault.jpg",
+    "publishDate": "2018-11-20T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm34200478",
+    "youtube_id": "nhrsKpXczvg",
+    "duration": 235,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 201903,
+    "title": "ディザーチューン",
+    "rank": 50,
+    "score": 183,
+    "producer": [
+      "DIVELA"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/hc8rQr-R-bA/hqdefault.jpg",
+    "publishDate": "2018-08-31T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33770519",
+    "youtube_id": "ka-vn8bAZN0",
+    "duration": 223,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 174944,
+    "title": "ぼんじんパレード",
+    "rank": 51,
+    "score": 183,
+    "producer": [
+      "和田たけあき"
+    ],
+    "vocal": [
+      "音街ウナ Spicy"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Xado2CYTq9A/hqdefault.jpg",
+    "publishDate": "2018-01-20T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32613536",
+    "youtube_id": "u7jrK2WW684",
+    "duration": 225,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 209106,
+    "title": "Booo!",
+    "rank": 52,
+    "score": 182,
+    "producer": [
+      "TOKOTOKO"
+    ],
+    "vocal": [
+      "音街ウナ Spicy"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/PcoWIZVaBNc/hqdefault.jpg",
+    "publishDate": "2018-10-24T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm34067662",
+    "youtube_id": "PcoWIZVaBNc",
+    "duration": 173,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 207432,
+    "title": "ウシノヒ☆アブダクション",
+    "rank": 53,
+    "score": 173,
+    "producer": [
+      "cosMo@暴走P"
+    ],
+    "vocal": [
+      "音街ウナ Spicy"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/zPp2GraE6LU/hqdefault.jpg",
+    "publishDate": "2018-10-24T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "CS7TQMNFKXo",
+    "niconico_id": "sm35009595",
+    "duration": 230,
+    "max_bpm": 234.0,
+    "min_bpm": 234.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 180197,
+    "title": "絶滅志願偽装種",
+    "rank": 54,
+    "score": 173,
+    "producer": [
+      "EZFG"
+    ],
+    "vocal": [
+      "V4 神威がくぽ (Power)",
+      "V4 神威がくぽ (Whisper)",
+      "V4 GUMI (Power)",
+      "V4 GUMI (Sweet)",
+      "V4 GUMI (Whisper)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/h-2ccK437Io/hqdefault.jpg",
+    "publishDate": "2018-01-04T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32532522",
+    "youtube_id": "h-2ccK437Io",
+    "duration": 224,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 191348,
+    "title": "アイオライトに",
+    "rank": 55,
+    "score": 172,
+    "producer": [
+      "GHOST"
+    ],
+    "vocal": [
+      "LUMi"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/vWblq1QE2gg/hqdefault.jpg",
+    "publishDate": "2018-04-25T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "ORs2hzMU050",
+    "duration": 279,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 211061,
+    "title": "セブンティーナ",
+    "rank": 56,
+    "score": 169,
+    "producer": [
+      "はるまきごはん"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/uSX7jj4-NNE/hqdefault.jpg",
+    "publishDate": "2018-10-29T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "a36ES57j0-U",
+    "niconico_id": "sm34093697",
+    "duration": 220,
+    "max_bpm": 93.0,
+    "min_bpm": 93.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 218509,
+    "title": "浮遊月光街",
+    "rank": 57,
+    "score": 168,
+    "producer": [
+      "稲葉曇"
+    ],
+    "vocal": [
+      "歌愛ユキ"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Jhw7Hum-eLw/hqdefault.jpg",
+    "publishDate": "2018-12-19T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "7rMsodiGxqU",
+    "niconico_id": "sm34342743",
+    "duration": 215,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 218621,
+    "title": "インヤンカンケイ",
+    "rank": 58,
+    "score": 168,
+    "producer": [
+      "和田たけあき"
+    ],
+    "vocal": [
+      "音街ウナ Spicy"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/SiiMSar5Lwo/hqdefault.jpg",
+    "publishDate": "2018-12-30T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "xKT8UjQ6Twk",
+    "niconico_id": "sm34742711",
+    "duration": 215,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 186984,
+    "title": "地球をあげる",
+    "rank": 59,
+    "score": 165,
+    "producer": [
+      "はるまきごはん"
+    ],
+    "vocal": [
+      "LUMi"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/GDV32AUXgsw/hqdefault.jpg",
+    "publishDate": "2018-03-17T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32899091",
+    "youtube_id": "GrQJC9CYh2w",
+    "duration": 277,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 183340,
+    "title": "懺悔参り",
+    "rank": 60,
+    "score": 164,
+    "producer": [
+      "羽生まゐご"
+    ],
+    "vocal": [
+      "v flower",
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/wM4phGebR4o/hqdefault.jpg",
+    "publishDate": "2018-02-04T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32688081",
+    "youtube_id": "gsHT5JkioLY",
+    "duration": 202,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 182313,
+    "title": "邪魔",
+    "rank": 61,
+    "score": 160,
+    "producer": [
+      "syudou"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/GTgMgxtl0Eg/hqdefault.jpg",
+    "publishDate": "2018-01-24T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32633575",
+    "youtube_id": "RXKzNu4Wcuc",
+    "duration": 209,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 197392,
+    "title": "トーキョーゲットー",
+    "rank": 62,
+    "score": 159,
+    "producer": [
+      "Eve",
+      "沼能友樹"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/wFFRAPFHTF0/hqdefault.jpg",
+    "publishDate": "2018-07-05T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33475587",
+    "youtube_id": "K-Npu9yCUtI",
+    "duration": 254,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 198807,
+    "title": "シャリューゲ",
+    "rank": 63,
+    "score": 155,
+    "producer": [
+      "*Luna",
+      "びび"
+    ],
+    "vocal": [
+      "音街ウナ Spicy",
+      "Rana V4"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/Yjjl1_8A4HU/hqdefault.jpg",
+    "publishDate": "2018-07-28T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "Yjjl1_8A4HU",
+    "niconico_id": "sm33596424",
+    "duration": 257,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 195142,
+    "title": "ANIMAる",
+    "rank": 64,
+    "score": 155,
+    "producer": [
+      "梅とら",
+      "Giga"
+    ],
+    "vocal": [
+      "鏡音リン",
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/yQxspP3RNv4/hqdefault.jpg",
+    "publishDate": "2018-05-23T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33249485",
+    "youtube_id": "zrkSdOyFp-c",
+    "duration": 194,
+    "max_bpm": 136.0,
+    "min_bpm": 136.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 199152,
+    "title": "魔法みたいなミュージック！",
+    "rank": 65,
+    "score": 152,
+    "producer": [
+      "OSTER project"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/jrBzSRiXuvo/hqdefault.jpg",
+    "publishDate": "2018-08-01T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "DpeMXAFWA_s",
+    "duration": 268,
+    "max_bpm": 105.0,
+    "min_bpm": 105.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 201588,
+    "title": "感傷マゾヒスト",
+    "rank": 66,
+    "score": 150,
+    "producer": [
+      "cosMo@暴走P"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/MoyBi5SM7XI/hqdefault.jpg",
+    "publishDate": "2018-08-25T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33747740",
+    "youtube_id": "TQRijc1uCu8",
+    "duration": 224,
+    "max_bpm": 114.0,
+    "min_bpm": 114.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 199313,
+    "title": "Horizon",
+    "rank": 67,
+    "score": 149,
+    "producer": [
+      "Clean Tears"
+    ],
+    "vocal": [
+      "初音ミク V3 (Original)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/CMjXsuabeuo/hqdefault.jpg",
+    "publishDate": "2018-07-28T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "HCbfB0LrRXE",
+    "niconico_id": "sm33597778",
+    "duration": 253,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 184761,
+    "title": "Corruption",
+    "rank": 68,
+    "score": 148,
+    "producer": [
+      "大沼パセリ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/t0B6QJFJ0LM/hqdefault.jpg",
+    "publishDate": "2018-02-20T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32764624",
+    "youtube_id": "Ti01THLVPjg",
+    "duration": 192,
+    "max_bpm": 120.0,
+    "min_bpm": 120.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 197509,
+    "title": "8.32",
+    "rank": 69,
+    "score": 147,
+    "producer": [
+      "*Luna",
+      "びび"
+    ],
+    "vocal": [
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/rpEObcGvxP4/hqdefault.jpg",
+    "publishDate": "2018-07-07T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "rpEObcGvxP4",
+    "niconico_id": "sm33485782",
+    "duration": 257,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 196112,
+    "title": "ハングリーニコル",
+    "rank": 70,
+    "score": 147,
+    "producer": [
+      "煮ル果実"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/N4MEB95GRe0/hqdefault.jpg",
+    "publishDate": "2018-06-10T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33342655",
+    "youtube_id": "pgm8zbiEEn0",
+    "duration": 287,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 198472,
+    "title": "0人ぼっちのワルツ",
+    "rank": 71,
+    "score": 141,
+    "producer": [
+      "ばぶちゃん"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/oTh45OT3QiI/hqdefault.jpg",
+    "publishDate": "2018-08-05T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "oTh45OT3QiI",
+    "niconico_id": "sm33642273",
+    "duration": 228,
+    "max_bpm": 119.0,
+    "min_bpm": 119.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 200988,
+    "title": "アイアルの勘違い",
+    "rank": 72,
+    "score": 140,
+    "producer": [
+      "煮ル果実"
+    ],
+    "vocal": [
+      "v4 flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/sAHYQ8TrCWQ/hqdefault.jpg",
+    "publishDate": "2018-08-18T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33706364",
+    "youtube_id": "r0VrTsMYGco",
+    "duration": 237,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 201191,
+    "title": "廃墟の国のアリス",
+    "rank": 73,
+    "score": 135,
+    "producer": [
+      "まふまふ"
+    ],
+    "vocal": [
+      "初音ミク Append (Unknown)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/BBM1sOhElrA/hqdefault.jpg",
+    "publishDate": "2018-08-19T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33715008",
+    "youtube_id": "BBM1sOhElrA",
+    "duration": 248,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 217828,
+    "title": "クレイジー・ビート",
+    "rank": 74,
+    "score": 135,
+    "producer": [
+      "さつき が てんこもり"
+    ],
+    "vocal": [
+      "初音ミク",
+      "鏡音レン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/A2CLaPzWypk/hqdefault.jpg",
+    "publishDate": "2018-12-13T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "35SlRIqN5AA",
+    "niconico_id": "sm34312814",
+    "duration": 228,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 190242,
+    "title": "スーパーヒーロー",
+    "rank": 75,
+    "score": 134,
+    "producer": [
+      "Guiano"
+    ],
+    "vocal": [
+      "IA"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/3Yp-oxOGdHA/hqdefault.jpg",
+    "publishDate": "2018-04-14T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33051243",
+    "youtube_id": "Ji7H-nSgG7Y",
+    "duration": 167,
+    "max_bpm": 132.0,
+    "min_bpm": 132.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 220223,
+    "title": "無限にホメてくれる桜乃そら先生",
+    "rank": 76,
+    "score": 131,
+    "producer": [
+      "GYARI"
+    ],
+    "vocal": [
+      "桜乃そら ナチュラル",
+      "弦巻マキ",
+      "桜乃そら",
+      "桜乃そら クール"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/M20SfPdzlQ0/hqdefault.jpg",
+    "publishDate": "2018-12-28T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "9VMBeBhms3w",
+    "niconico_id": "sm34388038",
+    "duration": 301,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 215014,
+    "title": "ブラスノイズフラメンコ",
+    "rank": 77,
+    "score": 131,
+    "producer": [
+      "MASA WORKS DESIGN"
+    ],
+    "vocal": [
+      "初音ミク",
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/X7PtXt1fRjk/hqdefault.jpg",
+    "publishDate": "2018-11-20T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm35667957",
+    "youtube_id": "oDuw2Q4lEK4",
+    "duration": 183,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 200958,
+    "title": "404：虚像",
+    "rank": 78,
+    "score": 130,
+    "producer": [
+      "蟹木しとお"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)",
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/GP72zM75hug/hqdefault.jpg",
+    "publishDate": "2018-08-18T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33709097",
+    "youtube_id": "gkYtNbNN6W8",
+    "duration": 179,
+    "max_bpm": 130.0,
+    "min_bpm": 130.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 189387,
+    "title": "アウトサイダー",
+    "rank": 79,
+    "score": 130,
+    "producer": [
+      "Eve",
+      "沼能友樹"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/L4EWQ_B9xEA/hqdefault.jpg",
+    "publishDate": "2018-04-06T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33009959",
+    "youtube_id": "diXrGb7QBo8",
+    "duration": 208,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 208894,
+    "title": "はらぺこのルベル",
+    "rank": 80,
+    "score": 129,
+    "producer": [
+      "koyori"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/dmA2Od7J6ic/hqdefault.jpg",
+    "publishDate": "2018-10-19T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm34040571",
+    "youtube_id": "hRwK0hARXtw",
+    "duration": 203,
+    "max_bpm": 140.0,
+    "min_bpm": 140.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 197517,
+    "title": "リコレクションエンドロウル",
+    "rank": 81,
+    "score": 128,
+    "producer": [
+      "ツミキ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/A2Pk5-o019k/hqdefault.jpg",
+    "publishDate": "2018-07-07T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33477835",
+    "youtube_id": "4rEcVxeCxy4",
+    "duration": 204,
+    "max_bpm": 151.0,
+    "min_bpm": 151.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 177925,
+    "title": "ハッピーホロウと神様倶楽部",
+    "rank": 82,
+    "score": 128,
+    "producer": [
+      "ナノウ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/ROaxpL6qK_c/hqdefault.jpg",
+    "publishDate": "2018-01-10T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33777675",
+    "youtube_id": "TC6ihY0EV0g",
+    "duration": 327,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 185003,
+    "title": "いつまでも",
+    "rank": 83,
+    "score": 125,
+    "producer": [
+      "Crusher",
+      "Fruutella"
+    ],
+    "vocal": [
+      "LUMi"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/V_XpLREWgmw/hqdefault.jpg",
+    "publishDate": "2018-02-23T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "V_XpLREWgmw",
+    "niconico_id": "sm32797885",
+    "duration": 289,
+    "max_bpm": 170.0,
+    "min_bpm": 170.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 219997,
+    "title": "カタストロフ",
+    "rank": 84,
+    "score": 125,
+    "producer": [
+      "Dios/シグナルP"
+    ],
+    "vocal": [
+      "初音ミク V4X (Unknown)",
+      "KAITO V3 (Straight)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/fBLkfdQsXLw/hqdefault.jpg",
+    "publishDate": "2018-12-30T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "h3TRbtYa4oo",
+    "niconico_id": "sm35006998",
+    "duration": 241,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 211534,
+    "title": "わいふぁい暴想ボーイ",
+    "rank": 85,
+    "score": 124,
+    "producer": [
+      "れるりり"
+    ],
+    "vocal": [
+      "鏡音レン",
+      "Fukase (Normal)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/7eFkQpduUzw/hqdefault.jpg",
+    "publishDate": "2018-11-01T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm34107048",
+    "youtube_id": "7eFkQpduUzw",
+    "duration": 237,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 205352,
+    "title": "デレレレ",
+    "rank": 86,
+    "score": 124,
+    "producer": [
+      "DIVELA"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/0nJ5zkJayCg/hqdefault.jpg",
+    "publishDate": "2018-09-28T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33931096",
+    "youtube_id": "SONwECUu6ho",
+    "duration": 190,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 190457,
+    "title": "ひとりぼっちクラブ",
+    "rank": 87,
+    "score": 124,
+    "producer": [
+      "ムシぴ"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/eEYPU0IKiEQ/hqdefault.jpg",
+    "publishDate": "2018-04-28T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "W0QD3_2VUlE",
+    "duration": 221,
+    "max_bpm": 140.0,
+    "min_bpm": 140.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 200289,
+    "title": "あの夏が飽和する。",
+    "rank": 88,
+    "score": 123,
+    "producer": [
+      "カンザキイオリ"
+    ],
+    "vocal": [
+      "鏡音レン V4X (Power)",
+      "鏡音リン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/mKaRxty1j7g/hqdefault.jpg",
+    "publishDate": "2018-08-12T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33677965",
+    "youtube_id": "mKaRxty1j7g",
+    "duration": 385,
+    "max_bpm": 90.0,
+    "min_bpm": 90.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 214844,
+    "title": "たいせつなこと",
+    "rank": 89,
+    "score": 123,
+    "producer": [
+      "ふわりP"
+    ],
+    "vocal": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "重音テト",
+      "KAITO V3 (Unknown)",
+      "MEIKO V3 (Unknown)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/bU4XXHnyM_4/hqdefault.jpg",
+    "publishDate": "2018-11-19T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm34190562",
+    "youtube_id": "IOsan3ZndrU",
+    "duration": 369,
+    "max_bpm": 82.0,
+    "min_bpm": 82.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 199210,
+    "title": "ミント",
+    "rank": 90,
+    "score": 122,
+    "producer": [
+      "ATOLS"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/3dzj-DKG8-k/hqdefault.jpg",
+    "publishDate": "2018-08-02T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33624491",
+    "youtube_id": "XsiQmb3DIco",
+    "duration": 188,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 208890,
+    "title": "マーシーキリング",
+    "rank": 91,
+    "score": 121,
+    "producer": [
+      "いよわ"
+    ],
+    "vocal": [
+      "初音ミク",
+      "v flower"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/BJoL1U52ebc/hqdefault.jpg",
+    "publishDate": "2018-10-19T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm34043723",
+    "youtube_id": "BJoL1U52ebc",
+    "duration": 163,
+    "max_bpm": 115.0,
+    "min_bpm": 115.0,
+    "bpm_source": "vocadb"
+  },
+  {
+    "song_id": 187852,
+    "title": "ゴールデンジパング",
+    "rank": 92,
+    "score": 119,
+    "producer": [
+      "MASA WORKS DESIGN"
+    ],
+    "vocal": [
+      "初音ミク",
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/1toZnYWU7X8/hqdefault.jpg",
+    "publishDate": "2018-03-24T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "ipimF5ZUhHU",
+    "niconico_id": "sm35230691",
+    "duration": 218,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 212802,
+    "title": "ねぇ、どろどろさん",
+    "rank": 93,
+    "score": 116,
+    "producer": [
+      "YASUHIRO"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/DOCy49mTGTE/hqdefault.jpg",
+    "publishDate": "2018-11-09T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm34145146",
+    "youtube_id": "DOCy49mTGTE",
+    "duration": 256,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 189093,
+    "title": "ワスレナグサ",
+    "rank": 94,
+    "score": 114,
+    "producer": [
+      "オカメP"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/rhjctyq8dQ8/hqdefault.jpg",
+    "publishDate": "2018-04-03T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32995098",
+    "youtube_id": "rhjctyq8dQ8",
+    "duration": 229,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 180301,
+    "title": "他人事の音がする",
+    "rank": 95,
+    "score": 114,
+    "producer": [
+      "あめのむらくもP"
+    ],
+    "vocal": [
+      "GUMI"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/akVa4UDbJUc/hqdefault.jpg",
+    "publishDate": "2018-01-05T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm32537934",
+    "youtube_id": "pwoUKPLCZsE",
+    "duration": 255,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 217902,
+    "title": "ラストダンス",
+    "rank": 96,
+    "score": 113,
+    "producer": [
+      "Eve",
+      "沼能友樹"
+    ],
+    "vocal": [
+      "初音ミク"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/7eB98gt90Eo/hqdefault.jpg",
+    "publishDate": "2018-12-14T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm34317927",
+    "youtube_id": "tmHlkjotNpo",
+    "duration": 239,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 174946,
+    "title": "わたしの未成年観測",
+    "rank": 97,
+    "score": 112,
+    "producer": [
+      "和田たけあき"
+    ],
+    "vocal": [
+      "鏡音リン"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/fF_yQsBRfJ8/hqdefault.jpg",
+    "publishDate": "2018-03-10T00:00:00Z",
+    "year": 2018,
+    "youtube_id": "fF_yQsBRfJ8",
+    "niconico_id": "sm32862825",
+    "duration": 279,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 202936,
+    "title": "エゴロック",
+    "rank": 98,
+    "score": 111,
+    "producer": [
+      "すりぃ"
+    ],
+    "vocal": [
+      "鏡音レン V4X (Power)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/pAgnrvo-hb4/hqdefault.jpg",
+    "publishDate": "2018-09-07T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33817538",
+    "youtube_id": "pAgnrvo-hb4",
+    "duration": 60,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 189940,
+    "title": "ディカディズム",
+    "rank": 99,
+    "score": 109,
+    "producer": [
+      "ぬゆり"
+    ],
+    "vocal": [
+      "v flower",
+      "心華 V4 日本語版 (Unknown)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/rMSCXxdsoPc/hqdefault.jpg",
+    "publishDate": "2018-04-11T00:00:00Z",
+    "year": 2018,
+    "niconico_id": "sm33182045",
+    "youtube_id": "UuLXKlRNuBI",
+    "duration": 228,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  },
+  {
+    "song_id": 282773,
+    "title": "ゆめすさび",
+    "rank": 100,
+    "score": 109,
+    "producer": [
+      "MARETU"
+    ],
+    "vocal": [
+      "初音ミク Append (Dark)"
+    ],
+    "thumbnail": "https://i1.ytimg.com/vi/udz8H3m60UQ/hqdefault.jpg",
+    "publishDate": "2018-05-08T00:00:00Z",
+    "year": 2018,
+    "duration": 212,
+    "max_bpm": null,
+    "min_bpm": null,
+    "bpm_source": "missing"
+  }
+]

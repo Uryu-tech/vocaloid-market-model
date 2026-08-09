@@ -10,12 +10,10 @@ class Song:
         score: int, 
         producer: List[str],
         vocal: List[str], 
-        thumbnail_url: Optional[str], 
+        audio_path: Optional[str],
+        thumbnail_path: Optional[str], 
         publish_date: datetime, 
         year: int, 
-        niconico_id: Optional[str], 
-        duration: int, 
-        youtube_id: Optional[str],
         ):
         self.song_id = song_id
         self.title = title
@@ -23,12 +21,10 @@ class Song:
         self.score = score
         self.producer = producer
         self.vocal = vocal
-        self.thumbnail_url = thumbnail_url
+        self.audio_path = audio_path
+        self.thumbnail_path = thumbnail_path
         self.publish_date = publish_date
         self.year = year
-        self.niconico_id = niconico_id
-        self.duration = duration
-        self.youtube_id = youtube_id
 
 if __name__ == "__main__":
     song = Song(
@@ -38,15 +34,12 @@ if __name__ == "__main__":
         score=1710,
         producer=["ryo"],
         vocal=["初音ミク"],
-        thumbnail_url="https://i1.ytimg.com/vi/BDDYKsNRW3k/hqdefault.jpg",
+        audio_path="data/raw/audio/2007/メルト.wav",
+        thumbnail_url="data/raw/thumbnail/2007/メルト.jpg",
         publish_date=datetime.fromisoformat("2007-12-07T00:00:00+00:00"),
         year=2007,
-        niconico_id="sm1715919",
-        duration=256,
-        youtube_id=None,
     )
     print(song.title)
     print(song.producer)
     print(song.vocal)
     print(song.publish_date)
-    print(song.youtube_id)
